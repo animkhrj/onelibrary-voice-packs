@@ -1,0 +1,2309 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-01",
+  "entries": [
+    {
+      "id": "gutenberg:1342",
+      "title": "Pride and Prejudice",
+      "author": "Austen, Jane",
+      "source": "Project Gutenberg",
+      "downloads": 208430,
+      "language": "en",
+      "tags": [
+        "Courtship -- Fiction",
+        "Domestic fiction",
+        "England -- Fiction",
+        "Love stories",
+        "Sisters -- Fiction",
+        "Social classes -- Fiction",
+        "Young women -- Fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:84",
+      "title": "Frankenstein; or, The modern Prometheus",
+      "author": "Shelley, Mary Wollstonecraft",
+      "source": "Project Gutenberg",
+      "downloads": 182729,
+      "language": "en",
+      "tags": [
+        "Frankenstein's monster (Fictitious character) -- Fiction",
+        "Frankenstein, Victor (Fictitious character) -- Fiction",
+        "Gothic fiction",
+        "Horror tales",
+        "Monsters -- Fiction",
+        "Science fiction",
+        "Scientists -- Fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:2701",
+      "title": "Moby Dick; Or, The Whale",
+      "author": "Melville, Herman",
+      "source": "Project Gutenberg",
+      "downloads": 172569,
+      "language": "en",
+      "tags": [
+        "Adventure stories",
+        "Ahab, Captain (Fictitious character) -- Fiction",
+        "Mentally ill -- Fiction",
+        "Psychological fiction",
+        "Sea stories",
+        "Ship captains -- Fiction",
+        "Whales -- Fiction",
+        "Whaling -- Fiction",
+        "Whaling ships -- Fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:11",
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Carroll, Lewis",
+      "source": "Project Gutenberg",
+      "downloads": 121623,
+      "language": "en",
+      "tags": [
+        "Alice (Fictitious character from Carroll) -- Juvenile fiction",
+        "Children's stories",
+        "Fantasy fiction",
+        "Imaginary places -- Juvenile fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:1661",
+      "title": "The Adventures of Sherlock Holmes",
+      "author": "Doyle, Arthur Conan",
+      "source": "Project Gutenberg",
+      "downloads": 96353,
+      "language": "en",
+      "tags": [
+        "Detective and mystery stories, English",
+        "Holmes, Sherlock (Fictitious character) -- Fiction",
+        "Private investigators -- England -- Fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:37683",
+      "title": "Chambers's Twentieth Century Dictionary (part 1 of 4: A-D)",
+      "author": "",
+      "source": "Project Gutenberg",
+      "downloads": 94005,
+      "language": "en",
+      "tags": [
+        "English language -- Dictionaries"
+      ]
+    },
+    {
+      "id": "gutenberg:1513",
+      "title": "Romeo and Juliet",
+      "author": "Shakespeare, William",
+      "source": "Project Gutenberg",
+      "downloads": 81893,
+      "language": "en",
+      "tags": [
+        "Conflict of generations -- Drama",
+        "Juliet (Fictitious character) -- Drama",
+        "Romeo (Fictitious character) -- Drama",
+        "Tragedies (Drama)",
+        "Vendetta -- Drama",
+        "Verona (Italy) -- Drama",
+        "Youth -- Drama"
+      ]
+    },
+    {
+      "id": "gutenberg:345",
+      "title": "Dracula",
+      "author": "Stoker, Bram",
+      "source": "Project Gutenberg",
+      "downloads": 78131,
+      "language": "en",
+      "tags": [
+        "Dracula, Count (Fictitious character) -- Fiction",
+        "Epistolary fiction",
+        "Gothic fiction",
+        "Horror tales",
+        "Transylvania (Romania) -- Fiction",
+        "Vampires -- Fiction",
+        "Whitby (England) -- Fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:100",
+      "title": "The Complete Works of William Shakespeare",
+      "author": "Shakespeare, William",
+      "source": "Project Gutenberg",
+      "downloads": 76146,
+      "language": "en",
+      "tags": [
+        "English drama -- Early modern and Elizabethan, 1500-1600"
+      ]
+    },
+    {
+      "id": "gutenberg:43",
+      "title": "The strange case of Dr. Jekyll and Mr. Hyde",
+      "author": "Stevenson, Robert Louis",
+      "source": "Project Gutenberg",
+      "downloads": 71859,
+      "language": "en",
+      "tags": [
+        "Horror tales",
+        "London (England) -- Fiction",
+        "Multiple personality -- Fiction",
+        "Physicians -- Fiction",
+        "Psychological fiction",
+        "Science fiction",
+        "Self-experimentation in medicine -- Fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:145",
+      "title": "Middlemarch",
+      "author": "Eliot, George",
+      "source": "Project Gutenberg",
+      "downloads": 70535,
+      "language": "en",
+      "tags": [
+        "Bildungsromans",
+        "City and town life -- Fiction",
+        "Didactic fiction",
+        "Domestic fiction",
+        "England -- Fiction",
+        "Love stories",
+        "Married people -- Fiction",
+        "Young women -- Fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:49297",
+      "title": "The Works of William Shakespeare [Cambridge Edition] [Vol. 5 of 9]",
+      "author": "Shakespeare, William",
+      "source": "Project Gutenberg",
+      "downloads": 67762,
+      "language": "en",
+      "tags": [
+        "English drama"
+      ]
+    },
+    {
+      "id": "gutenberg:67979",
+      "title": "The Blue Castle: a novel",
+      "author": "Montgomery, L. M. (Lucy Maud)",
+      "source": "Project Gutenberg",
+      "downloads": 62659,
+      "language": "en",
+      "tags": [
+        "Canada -- History -- 1914-1945 -- Fiction",
+        "Choice (Psychology) -- Fiction",
+        "Love -- Fiction",
+        "Romance fiction",
+        "Self-actualization (Psychology) -- Fiction",
+        "Single women -- Fiction",
+        "Young adult fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:2554",
+      "title": "Crime and Punishment",
+      "author": "Dostoyevsky, Fyodor",
+      "source": "Project Gutenberg",
+      "downloads": 62172,
+      "language": "en",
+      "tags": [
+        "Crime -- Psychological aspects -- Fiction",
+        "Detective and mystery stories",
+        "Murder -- Fiction",
+        "Psychological fiction",
+        "Saint Petersburg (Russia) -- Fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:1260",
+      "title": "Jane Eyre: An Autobiography",
+      "author": "Brontë, Charlotte",
+      "source": "Project Gutenberg",
+      "downloads": 57519,
+      "language": "en",
+      "tags": [
+        "Bildungsromans",
+        "Charity-schools -- Fiction",
+        "Country homes -- Fiction",
+        "England -- Fiction",
+        "Fathers and daughters -- Fiction",
+        "Governesses -- Fiction",
+        "Love stories",
+        "Married people -- Fiction",
+        "Mentally ill women -- Fiction",
+        "Orphans -- Fiction",
+        "Young women -- Fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:5200",
+      "title": "Metamorphosis",
+      "author": "Kafka, Franz",
+      "source": "Project Gutenberg",
+      "downloads": 53906,
+      "language": "en",
+      "tags": [
+        "Metamorphosis -- Fiction",
+        "Psychological fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:2680",
+      "title": "Meditations",
+      "author": "Marcus Aurelius, Emperor of Rome",
+      "source": "Project Gutenberg",
+      "downloads": 53383,
+      "language": "en",
+      "tags": [
+        "Ethics",
+        "Life",
+        "Stoics"
+      ]
+    },
+    {
+      "id": "gutenberg:1184",
+      "title": "The Count of Monte Cristo",
+      "author": "Dumas, Alexandre; Maquet, Auguste",
+      "source": "Project Gutenberg",
+      "downloads": 53145,
+      "language": "en",
+      "tags": [
+        "Adventure stories",
+        "Dantès, Edmond (Fictitious character) -- Fiction",
+        "France -- History -- 19th century -- Fiction",
+        "Historical fiction",
+        "Pirates -- Fiction",
+        "Prisoners -- Fiction",
+        "Revenge -- Fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:2641",
+      "title": "A Room with a View",
+      "author": "Forster, E. M. (Edward Morgan)",
+      "source": "Project Gutenberg",
+      "downloads": 52959,
+      "language": "en",
+      "tags": [
+        "British -- Italy -- Fiction",
+        "England -- Fiction",
+        "Florence (Italy) -- Fiction",
+        "Humorous stories",
+        "Young women -- Fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:174",
+      "title": "The Picture of Dorian Gray",
+      "author": "Wilde, Oscar",
+      "source": "Project Gutenberg",
+      "downloads": 52851,
+      "language": "en",
+      "tags": [
+        "Appearance (Philosophy) -- Fiction",
+        "Conduct of life -- Fiction",
+        "Didactic fiction",
+        "Great Britain -- History -- Victoria, 1837-1901 -- Fiction",
+        "London (England) -- History -- 1800-1950 -- Fiction",
+        "Paranormal fiction",
+        "Portraits -- Fiction",
+        "Supernatural -- Fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:37106",
+      "title": "Little Women; Or, Meg, Jo, Beth, and Amy",
+      "author": "Alcott, Louisa May",
+      "source": "Project Gutenberg",
+      "downloads": 51164,
+      "language": "en",
+      "tags": [
+        "Autobiographical fiction",
+        "Bildungsromans",
+        "Domestic fiction",
+        "Family life -- New England -- Fiction",
+        "March family (Fictitious characters) -- Fiction",
+        "Mothers and daughters -- Fiction",
+        "New England -- Fiction",
+        "Sisters -- Fiction",
+        "Young women -- Fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:98",
+      "title": "A Tale of Two Cities",
+      "author": "Dickens, Charles",
+      "source": "Project Gutenberg",
+      "downloads": 50704,
+      "language": "en",
+      "tags": [
+        "British -- France -- Paris -- Fiction",
+        "Executions and executioners -- Fiction",
+        "France -- History -- Revolution, 1789-1799 -- Fiction",
+        "French -- England -- London -- Fiction",
+        "Historical fiction",
+        "London (England) -- History -- 18th century -- Fiction",
+        "Lookalikes -- Fiction",
+        "Paris (France) -- History -- 1789-1799 -- Fiction",
+        "War stories"
+      ]
+    },
+    {
+      "id": "gutenberg:64317",
+      "title": "The Great Gatsby",
+      "author": "Fitzgerald, F. Scott (Francis Scott)",
+      "source": "Project Gutenberg",
+      "downloads": 50662,
+      "language": "en",
+      "tags": [
+        "First loves -- Fiction",
+        "Long Island (N.Y.) -- Fiction",
+        "Married women -- Fiction",
+        "Psychological fiction",
+        "Rich people -- Fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:65238",
+      "title": "The Secret of Chimneys",
+      "author": "Christie, Agatha",
+      "source": "Project Gutenberg",
+      "downloads": 50307,
+      "language": "en",
+      "tags": [
+        "Battle, Superintendent (Fictitious character) -- Fiction",
+        "Detective and mystery stories",
+        "Police -- England -- Fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:2600",
+      "title": "War and Peace",
+      "author": "Tolstoy, Leo, graf",
+      "source": "Project Gutenberg",
+      "downloads": 48773,
+      "language": "en",
+      "tags": [
+        "Aristocracy (Social class) -- Russia -- Fiction",
+        "Historical fiction",
+        "Napoleonic Wars, 1800-1815 -- Campaigns -- Russia -- Fiction",
+        "Russia -- History -- Alexander I, 1801-1825 -- Fiction",
+        "War stories"
+      ]
+    },
+    {
+      "id": "gutenberg:1952",
+      "title": "The Yellow Wallpaper",
+      "author": "Gilman, Charlotte Perkins",
+      "source": "Project Gutenberg",
+      "downloads": 46806,
+      "language": "en",
+      "tags": [
+        "Feminist fiction",
+        "Married women -- Psychology -- Fiction",
+        "Mentally ill women -- Fiction",
+        "Psychological fiction",
+        "Sex role -- Fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:1259",
+      "title": "Twenty years after",
+      "author": "Dumas, Alexandre; Maquet, Auguste",
+      "source": "Project Gutenberg",
+      "downloads": 46606,
+      "language": "en",
+      "tags": [
+        "France -- History -- Louis XIV, 1643-1715 -- Fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:1727",
+      "title": "The Odyssey: Rendered into English prose for the use of those who cannot read the original",
+      "author": "Homer",
+      "source": "Project Gutenberg",
+      "downloads": 46518,
+      "language": "en",
+      "tags": [
+        "Epic poetry, Greek -- Translations into English",
+        "Homer -- Translations into English",
+        "Odysseus, King of Ithaca (Mythological character)"
+      ]
+    },
+    {
+      "id": "gutenberg:1232",
+      "title": "The Prince",
+      "author": "Machiavelli, Niccolò",
+      "source": "Project Gutenberg",
+      "downloads": 45102,
+      "language": "en",
+      "tags": [
+        "Political ethics -- Early works to 1800",
+        "Political science -- Philosophy -- Early works to 1800",
+        "State, The -- Early works to 1800"
+      ]
+    },
+    {
+      "id": "gutenberg:394",
+      "title": "Cranford",
+      "author": "Gaskell, Elizabeth Cleghorn",
+      "source": "Project Gutenberg",
+      "downloads": 44534,
+      "language": "en",
+      "tags": [
+        "England -- Fiction",
+        "Female friendship -- Fiction",
+        "Older women -- Fiction",
+        "Pastoral fiction",
+        "Sisters -- Fiction",
+        "Villages -- Fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:2160",
+      "title": "The Expedition of Humphry Clinker",
+      "author": "Smollett, T. (Tobias)",
+      "source": "Project Gutenberg",
+      "downloads": 43773,
+      "language": "en",
+      "tags": [
+        "Epistolary fiction",
+        "Great Britain -- Fiction",
+        "Travelers -- Fiction"
+      ]
+    },
+    {
+      "id": "gutenberg:16389",
+      "title": "The Enchanted April",
+      "author": "Von Arnim, Elizabeth",
+      "source": "Project Gutenberg",
+      "downloads": 42814,
+      "language": "en",
+      "tags": [
+        "British -- Italy -- Fiction",
+        "Domestic fiction",
+        "Female friendship -- Fiction",
+        "Italy -- Fiction",
+        "Love stories"
+      ]
+    },
+    {
+      "id": "archive:art_of_war_librivox",
+      "title": "The Art of War",
+      "author": "Sun Tzu",
+      "source": "Internet Archive recording",
+      "downloads": 24492504,
+      "rating": 4.57,
+      "ratingCount": 36,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature",
+        "war",
+        "Sun Tzu",
+        "Sunzi",
+        "Lionel Giles"
+      ]
+    },
+    {
+      "id": "archive:alice_in_wonderland_librivox",
+      "title": "Alice's Adventures in Wonderland, by Lewis Carroll",
+      "author": "Lewis Carroll",
+      "source": "Internet Archive recording",
+      "downloads": 24149410,
+      "rating": 4.15,
+      "ratingCount": 13,
+      "language": "eng",
+      "tags": [
+        "literature",
+        "children",
+        "audiobook",
+        "librivox"
+      ]
+    },
+    {
+      "id": "archive:tom_sawyer_librivox",
+      "title": "The Adventures of Tom Sawyer",
+      "author": "Mark Twain",
+      "source": "Internet Archive recording",
+      "downloads": 18401598,
+      "rating": 4.9,
+      "ratingCount": 29,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature"
+      ]
+    },
+    {
+      "id": "archive:adventures_holmes",
+      "title": "The Adventures of Sherlock Holmes",
+      "author": "Sir Arthur Conan Doyle",
+      "source": "Internet Archive recording",
+      "downloads": 17689462,
+      "rating": 3.89,
+      "ratingCount": 36,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature",
+        "Holmes",
+        "adventure",
+        "Doyle"
+      ]
+    },
+    {
+      "id": "archive:moby_dick_librivox",
+      "title": "Moby Dick, or the Whale",
+      "author": "Herman Melville",
+      "source": "Internet Archive recording",
+      "downloads": 12562945,
+      "rating": 4.74,
+      "ratingCount": 31,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature"
+      ]
+    },
+    {
+      "id": "archive:huck_finn_librivox",
+      "title": "Adventures of Huckleberry Finn",
+      "author": "Mark Twain",
+      "source": "Internet Archive recording",
+      "downloads": 11648669,
+      "rating": 4.73,
+      "ratingCount": 15,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature",
+        "twain",
+        "huckleberry",
+        "finn"
+      ]
+    },
+    {
+      "id": "archive:pride_and_prejudice_librivox",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "source": "Internet Archive recording",
+      "downloads": 10320031,
+      "rating": 4.89,
+      "ratingCount": 9,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature"
+      ]
+    },
+    {
+      "id": "archive:dracula_librivox",
+      "title": "Dracula",
+      "author": "Bram Stoker",
+      "source": "Internet Archive recording",
+      "downloads": 9610788,
+      "rating": 3.65,
+      "ratingCount": 24,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature"
+      ]
+    },
+    {
+      "id": "archive:adventures_sherlockholmes_1007_librivox",
+      "title": "The Adventures of Sherlock Holmes",
+      "author": "Sir Arthur Conan Doyle",
+      "source": "Internet Archive recording",
+      "downloads": 8768752,
+      "rating": 4.82,
+      "ratingCount": 13,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "doyle",
+        "mystery",
+        "sherlock holmes",
+        "literature",
+        "adventure"
+      ]
+    },
+    {
+      "id": "archive:count_monte_cristo_0711_librivox",
+      "title": "The Count of Monte Cristo",
+      "author": "Alexandre Dumas",
+      "source": "Internet Archive recording",
+      "downloads": 7956920,
+      "rating": 3.47,
+      "ratingCount": 19,
+      "language": "eng",
+      "tags": [
+        "monte cristo",
+        "dumas",
+        "librivox",
+        "audiobook",
+        "adventure",
+        "romance"
+      ]
+    },
+    {
+      "id": "archive:pride_prejudice_krs_librivox",
+      "title": "Pride and Prejudice (version 3)",
+      "author": "Jane Austen",
+      "source": "Internet Archive recording",
+      "downloads": 7380039,
+      "rating": 4.25,
+      "ratingCount": 17,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobook",
+        "austen",
+        "romance",
+        "humour"
+      ]
+    },
+    {
+      "id": "archive:peter_pan_0707_librivox",
+      "title": "Peter Pan",
+      "author": "J. M. Barrie",
+      "source": "Internet Archive recording",
+      "downloads": 6861402,
+      "rating": 5,
+      "ratingCount": 3,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "Peter Pan",
+        "James Matthew Barrie",
+        "children",
+        "fantasy",
+        "Neverland",
+        "Tinkerbell",
+        "adventure"
+      ]
+    },
+    {
+      "id": "archive:secret_garden_librivox",
+      "title": "The Secret Garden",
+      "author": "Frances Hodgson Burnett",
+      "source": "Internet Archive recording",
+      "downloads": 6762869,
+      "rating": 4.88,
+      "ratingCount": 8,
+      "language": "eng",
+      "tags": [
+        "literature",
+        "audiobook",
+        "children",
+        "librivox"
+      ]
+    },
+    {
+      "id": "archive:solo_pride_librivox",
+      "title": "Pride and Prejudice (version 2)",
+      "author": "Jane Austen",
+      "source": "Internet Archive recording",
+      "downloads": 6272959,
+      "rating": 4.8,
+      "ratingCount": 5,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature"
+      ]
+    },
+    {
+      "id": "archive:odyssey_butler_librivox",
+      "title": "The Odyssey",
+      "author": "Homer",
+      "source": "Internet Archive recording",
+      "downloads": 6148071,
+      "rating": 4.4,
+      "ratingCount": 6,
+      "language": "eng",
+      "tags": [
+        "LibriVox",
+        "literature",
+        "audiobook",
+        "homer",
+        "classics",
+        "adventure",
+        "poetry"
+      ]
+    },
+    {
+      "id": "archive:grimms_english_librivox",
+      "title": "Grimms' Fairy Tales",
+      "author": "Jacob and Wilhelm Grimm",
+      "source": "Internet Archive recording",
+      "downloads": 5637041,
+      "rating": 4.33,
+      "ratingCount": 5,
+      "language": "eng",
+      "tags": [
+        "literature",
+        "audiobook",
+        "children",
+        "librivox"
+      ]
+    },
+    {
+      "id": "archive:1891_collection_bt_librivox",
+      "title": "1891 Collection",
+      "author": "Various",
+      "source": "Internet Archive recording",
+      "downloads": 5542974,
+      "rating": null,
+      "ratingCount": null,
+      "language": "eng",
+      "tags": [
+        "Romance",
+        "mystery",
+        "commentary",
+        "Max O'Rell",
+        "Arthur Conan Doyle, Sarah Orne Jewett",
+        "A J Payne",
+        "Edith Wharton",
+        "Brander Matthews",
+        "Oscar Wilde",
+        "Mary E Wilkins",
+        "J P Mahaffy",
+        "Lafcadio Hearn",
+        "1891",
+        "librivox",
+        "audiobook"
+      ]
+    },
+    {
+      "id": "archive:prideandprejudice_1005_librivox",
+      "title": "Pride and Prejudice (version 4)",
+      "author": "Jane Austen",
+      "source": "Internet Archive recording",
+      "downloads": 5482528,
+      "rating": 4.92,
+      "ratingCount": 13,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audio",
+        "austen",
+        "pride",
+        "prejudice",
+        "literature",
+        "romance"
+      ]
+    },
+    {
+      "id": "archive:alices_adventures_1003",
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "source": "Internet Archive recording",
+      "downloads": 5375382,
+      "rating": 5,
+      "ratingCount": 6,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobooks",
+        "children",
+        "fantasy",
+        "adventure",
+        "carroll",
+        "fiction"
+      ]
+    },
+    {
+      "id": "archive:uncle_toms_cabin_librivox",
+      "title": "Uncle Tom's Cabin",
+      "author": "Harriet Beecher Stowe",
+      "source": "Internet Archive recording",
+      "downloads": 5127003,
+      "rating": 4.92,
+      "ratingCount": 14,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature",
+        "stowe",
+        "uncle tom"
+      ]
+    },
+    {
+      "id": "archive:tale_two_cities_librivox",
+      "title": "A Tale of Two Cities",
+      "author": "Charles Dickens",
+      "source": "Internet Archive recording",
+      "downloads": 5091249,
+      "rating": 3,
+      "ratingCount": 6,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature",
+        "dickens"
+      ]
+    },
+    {
+      "id": "archive:adventures_sherlock_holmes_rg_librivox",
+      "title": "The Adventures of Sherlock Holmes (Version 2)",
+      "author": "Sir Arthur Conan Doyle",
+      "source": "Internet Archive recording",
+      "downloads": 5086910,
+      "rating": 5,
+      "ratingCount": 5,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audio book",
+        "mystery",
+        "sherlock holmes",
+        "crime",
+        "detective",
+        "short stories"
+      ]
+    },
+    {
+      "id": "archive:adventures_pinocchio_librivox",
+      "title": "The Adventures of Pinocchio",
+      "author": "C. Collodi",
+      "source": "Internet Archive recording",
+      "downloads": 4968449,
+      "rating": 4,
+      "ratingCount": 1,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature"
+      ]
+    },
+    {
+      "id": "archive:treasure_island_ap_librivox",
+      "title": "Treasure Island",
+      "author": "Robert Louis Stevenson",
+      "source": "Internet Archive recording",
+      "downloads": 4946807,
+      "rating": 4.83,
+      "ratingCount": 23,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobooks",
+        "pirates",
+        "Stevenson",
+        "treasure",
+        "children's literature"
+      ]
+    },
+    {
+      "id": "archive:emma_solo_librivox",
+      "title": "Emma",
+      "author": "Jane Austen",
+      "source": "Internet Archive recording",
+      "downloads": 4906318,
+      "rating": 4,
+      "ratingCount": 2,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobook",
+        "austen",
+        "emma",
+        "comedy",
+        "regency",
+        "england"
+      ]
+    },
+    {
+      "id": "archive:huckleberry_mfs_librivox",
+      "title": "Adventures of Huckleberry Finn (version 02)",
+      "author": "Mark Twain",
+      "source": "Internet Archive recording",
+      "downloads": 4839578,
+      "rating": 4,
+      "ratingCount": 9,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobooks",
+        "twain",
+        "adventure",
+        "satire",
+        "finn",
+        "humor"
+      ]
+    },
+    {
+      "id": "archive:memoirs_holmes_0709_librivox",
+      "title": "The Memoirs of Sherlock Holmes",
+      "author": "Sir Arthur Conan Doyle",
+      "source": "Internet Archive recording",
+      "downloads": 4829073,
+      "rating": 3.25,
+      "ratingCount": 4,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature",
+        "adventure",
+        "mystery",
+        "doyle",
+        "sherlock holmes"
+      ]
+    },
+    {
+      "id": "archive:aesop_fables_volume_one_librivox",
+      "title": "Aesop's Fables, Volume 1 (Fables 1-25)",
+      "author": "Aesop",
+      "source": "Internet Archive recording",
+      "downloads": 4758513,
+      "rating": 3.4,
+      "ratingCount": 6,
+      "language": "eng",
+      "tags": [
+        "literature",
+        "audiobook",
+        "librivox"
+      ]
+    },
+    {
+      "id": "archive:andersensfairy_1307_librivox",
+      "title": "Andersen's Fairy Tales (Version 2)",
+      "author": "Hans Christian Andersen",
+      "source": "Internet Archive recording",
+      "downloads": 4714188,
+      "rating": null,
+      "ratingCount": null,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "children",
+        "fiction",
+        "fairy tales",
+        "myths"
+      ]
+    },
+    {
+      "id": "archive:jane_eyre_ver03_0809_librivox",
+      "title": "Jane Eyre (version 3)",
+      "author": "Charlotte Brontë",
+      "source": "Internet Archive recording",
+      "downloads": 4654578,
+      "rating": 5,
+      "ratingCount": 22,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "classic",
+        "romance"
+      ]
+    },
+    {
+      "id": "archive:swiss_family_robinson_librivox",
+      "title": "The Swiss Family Robinson",
+      "author": "Johann David Wyss",
+      "source": "Internet Archive recording",
+      "downloads": 4354902,
+      "rating": 5,
+      "ratingCount": 4,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "swiss family robinson",
+        "wyss",
+        "audiobook",
+        "literature"
+      ]
+    },
+    {
+      "id": "archive:andersens_fairytales_librivox",
+      "title": "Andersen's Fairy Tales",
+      "author": "Hans Christian Andersen",
+      "source": "Internet Archive recording",
+      "downloads": 4273244,
+      "rating": null,
+      "ratingCount": null,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobook",
+        "fiction",
+        "fairy tales"
+      ]
+    },
+    {
+      "id": "archive:return_holmes_0708_librivox",
+      "title": "The Return of Sherlock Holmes",
+      "author": "Sir Arthur Conan Doyle",
+      "source": "Internet Archive recording",
+      "downloads": 4225255,
+      "rating": 4.5,
+      "ratingCount": 2,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobooks",
+        "mystery",
+        "detective",
+        "holmes",
+        "doyle",
+        "short story"
+      ]
+    },
+    {
+      "id": "archive:great_expectations_mfs_0812_librivox",
+      "title": "Great Expectations",
+      "author": "Charles Dickens",
+      "source": "Internet Archive recording",
+      "downloads": 3983452,
+      "rating": 4.75,
+      "ratingCount": 8,
+      "language": "eng",
+      "tags": [
+        "Audiobook",
+        "LibriVox",
+        "Fiction",
+        "England"
+      ]
+    },
+    {
+      "id": "archive:robinson_crusoe_librivox",
+      "title": "The Life and Strange Surprising Adventures of Robinson Crusoe of York, Mariner",
+      "author": "Daniel Defoe",
+      "source": "Internet Archive recording",
+      "downloads": 3976082,
+      "rating": 4.75,
+      "ratingCount": 4,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobook",
+        "adventure"
+      ]
+    },
+    {
+      "id": "archive:game_of_life_0911_librivox",
+      "title": "The Game of Life and How to Play It",
+      "author": "Florence Scovel Shinn",
+      "source": "Internet Archive recording",
+      "downloads": 3877612,
+      "rating": 4.88,
+      "ratingCount": 26,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "self help",
+        "new thought",
+        "prosperity",
+        "karma",
+        "love",
+        "intuition",
+        "affirmations"
+      ]
+    },
+    {
+      "id": "archive:bleak_house_cl_librivox",
+      "title": "Bleak House",
+      "author": "Charles Dickens",
+      "source": "Internet Archive recording",
+      "downloads": 3825399,
+      "rating": 2.5,
+      "ratingCount": 4,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobook",
+        "Bleak House",
+        "Charles Dickens",
+        "Esther Summerson",
+        "Tulkinghorn",
+        "John Jarndyce",
+        "Harold Skimpole"
+      ]
+    },
+    {
+      "id": "archive:anthem_librivox",
+      "title": "Anthem",
+      "author": "Ayn Rand",
+      "source": "Internet Archive recording",
+      "downloads": 3795585,
+      "rating": 4.2,
+      "ratingCount": 5,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobooks",
+        "literature",
+        "philosophy",
+        "science fiction"
+      ]
+    },
+    {
+      "id": "archive:anne_greengables_librivox",
+      "title": "Anne of Green Gables (version 3)",
+      "author": "Lucy Maud Montgomery",
+      "source": "Internet Archive recording",
+      "downloads": 3689222,
+      "rating": 5,
+      "ratingCount": 5,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "anne",
+        "green gables",
+        "fiction"
+      ]
+    },
+    {
+      "id": "archive:romeo_and_juliet_librivox",
+      "title": "Romeo and Juliet",
+      "author": "William Shakespeare",
+      "source": "Internet Archive recording",
+      "downloads": 3676709,
+      "rating": null,
+      "ratingCount": null,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "drama"
+      ]
+    },
+    {
+      "id": "archive:invisible_man_librivox",
+      "title": "The Invisible Man",
+      "author": "H.G. Wells",
+      "source": "Internet Archive recording",
+      "downloads": 3645239,
+      "rating": 4.79,
+      "ratingCount": 15,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature",
+        "science fiction"
+      ]
+    },
+    {
+      "id": "archive:grimm_fairy_tales_1202_librivox",
+      "title": "Grimm's Fairy Tales (version 2)",
+      "author": "Jacob & Wilhelm Grimm",
+      "source": "Internet Archive recording",
+      "downloads": 3629945,
+      "rating": 5,
+      "ratingCount": 2,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "children",
+        "fairy tales",
+        "fiction",
+        "short stories",
+        "Grimm",
+        "Grimms' Fairy Tales"
+      ]
+    },
+    {
+      "id": "archive:walden_librivox",
+      "title": "Walden",
+      "author": "Henry David Thoreau",
+      "source": "Internet Archive recording",
+      "downloads": 3592505,
+      "rating": 5,
+      "ratingCount": 11,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature"
+      ]
+    },
+    {
+      "id": "archive:timemachine_sjm_librivox",
+      "title": "The Time Machine (version 3)",
+      "author": "H. G. Wells",
+      "source": "Internet Archive recording",
+      "downloads": 3569411,
+      "rating": 5,
+      "ratingCount": 5,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobook",
+        "adventure",
+        "fantasy",
+        "fiction",
+        "science fiction",
+        "teen/young adult"
+      ]
+    },
+    {
+      "id": "archive:wizard_of_oz",
+      "title": "The Wonderful Wizard of Oz",
+      "author": "L. Frank Baum",
+      "source": "Internet Archive recording",
+      "downloads": 3533559,
+      "rating": 5,
+      "ratingCount": 4,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature",
+        "children",
+        "Oz",
+        "Dorothy"
+      ]
+    },
+    {
+      "id": "archive:jane_eyre_librivox",
+      "title": "Jane Eyre",
+      "author": "Charlotte Brontë",
+      "source": "Internet Archive recording",
+      "downloads": 3524613,
+      "rating": 4.57,
+      "ratingCount": 8,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "classic",
+        "audiobook",
+        "romance"
+      ]
+    },
+    {
+      "id": "archive:don_quijote_vol1_0706_librivox",
+      "title": "Don Quijote, Volume 1",
+      "author": "Miguel de Cervantes Saavedra",
+      "source": "Internet Archive recording",
+      "downloads": 3475902,
+      "rating": 4,
+      "ratingCount": 2,
+      "language": "spa",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobook",
+        "adventure",
+        "spanish"
+      ]
+    },
+    {
+      "id": "archive:fabulas_esopo_01_librivox",
+      "title": "Las Fábulas de Esopo, vol. 01",
+      "author": "Townsend, George Fyler; tr. Jorge R. Rodríguez",
+      "source": "Internet Archive recording",
+      "downloads": 3474610,
+      "rating": 3,
+      "ratingCount": 2,
+      "language": "spa",
+      "tags": [
+        "librivox",
+        "literature",
+        "children",
+        "audiobook",
+        "Aesop",
+        "Spanish",
+        "animals"
+      ]
+    },
+    {
+      "id": "archive:english_fairy_tales_joy_librivox",
+      "title": "English Fairy Tales",
+      "author": "Joseph Jacobs",
+      "source": "Internet Archive recording",
+      "downloads": 3453453,
+      "rating": null,
+      "ratingCount": null,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature",
+        "jacobs",
+        "children",
+        "fairy tales",
+        "england"
+      ]
+    },
+    {
+      "id": "archive:anne_of_green_gables_librivox",
+      "title": "Anne of Green Gables",
+      "author": "Lucy Maud Montgomery",
+      "source": "Internet Archive recording",
+      "downloads": 3442194,
+      "rating": 4,
+      "ratingCount": 3,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature"
+      ]
+    },
+    {
+      "id": "archive:penguin_island_ms_librivox",
+      "title": "Penguin Island",
+      "author": "Anatole France",
+      "source": "Internet Archive recording",
+      "downloads": 3377077,
+      "rating": 4.5,
+      "ratingCount": 2,
+      "language": "eng",
+      "tags": [
+        "LibriVox",
+        "literature",
+        "audiobook",
+        "satire"
+      ]
+    },
+    {
+      "id": "archive:beyond_good_and_evil_librivox",
+      "title": "Beyond Good and Evil",
+      "author": "Friedrich Nietzsche (transl. Helen Zimmern)",
+      "source": "Internet Archive recording",
+      "downloads": 3300932,
+      "rating": 3,
+      "ratingCount": 4,
+      "language": "eng",
+      "tags": [
+        "Librivox",
+        "audiobook",
+        "philosophy",
+        "Nietzsche"
+      ]
+    },
+    {
+      "id": "archive:romeoandjuliet_ss_0901_librivox",
+      "title": "Romeo and Juliet",
+      "author": "William Shakespeare",
+      "source": "Internet Archive recording",
+      "downloads": 3281395,
+      "rating": null,
+      "ratingCount": null,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobook",
+        "William Shakespeare",
+        "Romeo",
+        "Juliet",
+        "drama",
+        "play",
+        "tragedy",
+        "tragic drama",
+        "vendetta",
+        "Verona",
+        "conflict of generations",
+        "romance"
+      ]
+    },
+    {
+      "id": "archive:1601_0903_librivox",
+      "title": "1601: Conversation, as it was by the Social Fireside, in the Time of the Tudors",
+      "author": "Mark Twain",
+      "source": "Internet Archive recording",
+      "downloads": 3229287,
+      "rating": 4.5,
+      "ratingCount": 2,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "satire",
+        "Great Britain",
+        "Elizabeth I",
+        "fiction"
+      ]
+    },
+    {
+      "id": "archive:railway_children_librivox",
+      "title": "Railway Children",
+      "author": "E. Nesbit",
+      "source": "Internet Archive recording",
+      "downloads": 3209244,
+      "rating": 4.91,
+      "ratingCount": 11,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature",
+        "children",
+        "trains"
+      ]
+    },
+    {
+      "id": "archive:divine_comedy_librivox",
+      "title": "The Divine Comedy",
+      "author": "Dante Alighieri",
+      "source": "Internet Archive recording",
+      "downloads": 3154968,
+      "rating": 4.33,
+      "ratingCount": 3,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "poetry",
+        "religion",
+        "afterlife",
+        "christianity"
+      ]
+    },
+    {
+      "id": "archive:frankenstein_shelley",
+      "title": "Frankenstein",
+      "author": "Mary W. Shelley",
+      "source": "Internet Archive recording",
+      "downloads": 3146060,
+      "rating": 3,
+      "ratingCount": 10,
+      "language": "eng",
+      "tags": [
+        "audiobook",
+        "literature",
+        "librivox",
+        "horror"
+      ]
+    },
+    {
+      "id": "archive:heart_of_darkness",
+      "title": "Heart of Darkness",
+      "author": "Joseph Conrad",
+      "source": "Internet Archive recording",
+      "downloads": 3132062,
+      "rating": 3.43,
+      "ratingCount": 7,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobook",
+        "classic"
+      ]
+    },
+    {
+      "id": "archive:adventuressherlockholmes_v4_1501_librivox",
+      "title": "The Adventures of Sherlock Holmes (version 4)",
+      "author": "Sir Arthur Conan Doyle",
+      "source": "Internet Archive recording",
+      "downloads": 3128255,
+      "rating": 5,
+      "ratingCount": 4,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobooks",
+        "Sherlock Holmes",
+        "Detective",
+        "Crime"
+      ]
+    },
+    {
+      "id": "archive:letters_brides_0709_librivox",
+      "title": "Letters of Two Brides",
+      "author": "Honore de Balzac",
+      "source": "Internet Archive recording",
+      "downloads": 3122359,
+      "rating": 5,
+      "ratingCount": 1,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobooks",
+        "epistolary",
+        "letters",
+        "balzac"
+      ]
+    },
+    {
+      "id": "archive:beowulf_te_librivox",
+      "title": "Beowulf",
+      "author": "Unknown",
+      "source": "Internet Archive recording",
+      "downloads": 2984675,
+      "rating": null,
+      "ratingCount": null,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobooks",
+        "poetry",
+        "poem",
+        "epic poetry",
+        "Anglo-saxon"
+      ]
+    },
+    {
+      "id": "archive:your_invisible_power_2104_librivox",
+      "title": "Your Invisible Power",
+      "author": "Genevieve Behrend",
+      "source": "Internet Archive recording",
+      "downloads": 2938601,
+      "rating": 4.88,
+      "ratingCount": 48,
+      "language": "eng",
+      "tags": [
+        "LibriVox",
+        "audio book",
+        "philosophy",
+        "psychology"
+      ]
+    },
+    {
+      "id": "archive:alexander_great_ld_librivox",
+      "title": "Alexander the Great",
+      "author": "Jacob Abbott",
+      "source": "Internet Archive recording",
+      "downloads": 2884480,
+      "rating": 4.25,
+      "ratingCount": 4,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobook",
+        "History",
+        "biography",
+        "alexander"
+      ]
+    },
+    {
+      "id": "archive:secret_garden_version2_librivox",
+      "title": "The Secret Garden",
+      "author": "Frances Hodgson Burnett",
+      "source": "Internet Archive recording",
+      "downloads": 2767294,
+      "rating": 5,
+      "ratingCount": 11,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "children",
+        "mystery",
+        "gardens"
+      ]
+    },
+    {
+      "id": "archive:city_worlds_end_1203_librivox",
+      "title": "The City at World's End",
+      "author": "Edmond Hamilton",
+      "source": "Internet Archive recording",
+      "downloads": 2729679,
+      "rating": 4.07,
+      "ratingCount": 16,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobook",
+        "adventure",
+        "fantasy",
+        "fiction",
+        "science fiction"
+      ]
+    },
+    {
+      "id": "archive:king_solomon_librivox",
+      "title": "King Solomon's Mines",
+      "author": "H. Rider Haggard",
+      "source": "Internet Archive recording",
+      "downloads": 2679457,
+      "rating": 4.83,
+      "ratingCount": 6,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "adventure",
+        "Africa",
+        "mines",
+        "diamonds"
+      ]
+    },
+    {
+      "id": "archive:8thanniversary_1308_librivox",
+      "title": "LibriVox 8th Anniversary Collection",
+      "author": "Various",
+      "source": "Internet Archive recording",
+      "downloads": 2659520,
+      "rating": null,
+      "ratingCount": null,
+      "language": "mul",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "anniversary",
+        "eight",
+        "short stories",
+        "poetry",
+        "magazine articles",
+        "science fiction",
+        "poem",
+        "poetry",
+        "bible",
+        "song",
+        "songs",
+        "humor",
+        "humour",
+        "memoirs",
+        "adventure",
+        "history",
+        "romance",
+        "travel",
+        "science",
+        "self help",
+        "eclipse",
+        "relativity",
+        "motoring",
+        "car",
+        "pirate",
+        "gardening",
+        "letters",
+        "Henry VIII",
+        "politics",
+        "diplomacy",
+        "taxes",
+        "Punch",
+        "French",
+        "German",
+        "Yiddish",
+        "Polish",
+        "Dutch",
+        "Japanese",
+        "deutsch",
+        "nederlands",
+        "français",
+        "język polski",
+        "日本語",
+        "にほんご",
+        "ייִדיש ייִדיש"
+      ]
+    },
+    {
+      "id": "archive:count_montecristo_1308_librivox",
+      "title": "The Count of Monte Cristo",
+      "author": "Alexandre Dumas",
+      "source": "Internet Archive recording",
+      "downloads": 2607596,
+      "rating": 4.82,
+      "ratingCount": 24,
+      "language": "eng",
+      "tags": [
+        "LibriVox",
+        "audiobook",
+        "Fiction",
+        "Historical",
+        "Adventure",
+        "Swashbuckling",
+        "Revenge",
+        "Forgiveness",
+        "Napoleon",
+        "Louis-Phillipe",
+        "Edmond Dantes"
+      ]
+    },
+    {
+      "id": "archive:12_creepytales_1206_librivox",
+      "title": "12 Creepy Tales by Edgar Allan Poe",
+      "author": "Edgar Allan Poe",
+      "source": "Internet Archive recording",
+      "downloads": 2561683,
+      "rating": 3,
+      "ratingCount": 8,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "horror",
+        "poe",
+        "creepy"
+      ]
+    },
+    {
+      "id": "archive:dracula_1006_librivox",
+      "title": "Dracula (version 2)",
+      "author": "Bram Stoker",
+      "source": "Internet Archive recording",
+      "downloads": 2542106,
+      "rating": 4.67,
+      "ratingCount": 9,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audio",
+        "dracula",
+        "drama",
+        "vampire"
+      ]
+    },
+    {
+      "id": "archive:terror_mystery_0707_librivox",
+      "title": "Tales of Terror and Mystery",
+      "author": "Sir Arthur Conan Doyle",
+      "source": "Internet Archive recording",
+      "downloads": 2531963,
+      "rating": 2,
+      "ratingCount": 3,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobooks",
+        "mystery",
+        "horror",
+        "doyle",
+        "stories"
+      ]
+    },
+    {
+      "id": "archive:ghost_stories_001_librivox",
+      "title": "Ghost Story Collection 001",
+      "author": "Various",
+      "source": "Internet Archive recording",
+      "downloads": 2526889,
+      "rating": 5,
+      "ratingCount": 1,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobooks",
+        "ghost stories",
+        "literature"
+      ]
+    },
+    {
+      "id": "archive:beowulf",
+      "title": "Beowulf",
+      "author": "Anonymous",
+      "source": "Internet Archive recording",
+      "downloads": 2526744,
+      "rating": 5,
+      "ratingCount": 2,
+      "language": "eng",
+      "tags": [
+        "LibriVox",
+        "audiobook",
+        "old English",
+        "poetry",
+        "hero",
+        "Grendel",
+        "Dane"
+      ]
+    },
+    {
+      "id": "archive:bequest_jg_librivox",
+      "title": "The $30,000 Bequest and Other Stories",
+      "author": "Mark Twain",
+      "source": "Internet Archive recording",
+      "downloads": 2524778,
+      "rating": 5,
+      "ratingCount": 1,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audio",
+        "twain",
+        "stories",
+        "humor"
+      ]
+    },
+    {
+      "id": "archive:love_freindship_cs_librivox",
+      "title": "Love and Freindship",
+      "author": "Jane Austen",
+      "source": "Internet Archive recording",
+      "downloads": 2478995,
+      "rating": null,
+      "ratingCount": null,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobooks",
+        "austen",
+        "satire",
+        "romance",
+        "parody"
+      ]
+    },
+    {
+      "id": "archive:call_of_the_wild",
+      "title": "The Call of the Wild",
+      "author": "Jack London",
+      "source": "Internet Archive recording",
+      "downloads": 2477847,
+      "rating": 4.67,
+      "ratingCount": 10,
+      "language": "eng",
+      "tags": [
+        "literature",
+        "audiobook",
+        "librivox"
+      ]
+    },
+    {
+      "id": "archive:little_princess_krs",
+      "title": "A Little Princess",
+      "author": "Frances Hodgson Burnett",
+      "source": "Internet Archive recording",
+      "downloads": 2437874,
+      "rating": 4.25,
+      "ratingCount": 14,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobook",
+        "children",
+        "boarding school"
+      ]
+    },
+    {
+      "id": "archive:les_mis_vol01_0810_librivox",
+      "title": "Les Misérables, Vol. 1",
+      "author": "Victor Hugo",
+      "source": "Internet Archive recording",
+      "downloads": 2393478,
+      "rating": 2.2,
+      "ratingCount": 5,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "steal",
+        "romance",
+        "ex-convict",
+        "French Revolution"
+      ]
+    },
+    {
+      "id": "archive:as_a_man_thinketh_mc_librivox",
+      "title": "As a Man Thinketh",
+      "author": "James Allen",
+      "source": "Internet Archive recording",
+      "downloads": 2335105,
+      "rating": 5,
+      "ratingCount": 1,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "non-fiction",
+        "philosophy",
+        "thought"
+      ]
+    },
+    {
+      "id": "archive:prince_librivox",
+      "title": "The Prince",
+      "author": "Nicolo Machiavelli; translated by W. K. Marriott",
+      "source": "Internet Archive recording",
+      "downloads": 2312635,
+      "rating": 4,
+      "ratingCount": 2,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobook",
+        "machiavelli",
+        "prince"
+      ]
+    },
+    {
+      "id": "archive:reluctant_dragon_librivox",
+      "title": "The Reluctant Dragon",
+      "author": "Kenneth Grahame",
+      "source": "Internet Archive recording",
+      "downloads": 2243930,
+      "rating": 5,
+      "ratingCount": 6,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobook",
+        "children",
+        "dragons",
+        "fantasy",
+        "grahame"
+      ]
+    },
+    {
+      "id": "archive:fanny_hill_librivox",
+      "title": "Fanny Hill: Memoirs of a Woman of Pleasure",
+      "author": "John Cleland",
+      "source": "Internet Archive recording",
+      "downloads": 2236681,
+      "rating": 4.33,
+      "ratingCount": 4,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobook",
+        "erotica",
+        "banned books"
+      ]
+    },
+    {
+      "id": "archive:amateur_cracksman_librivox",
+      "title": "The Amateur Cracksman",
+      "author": "E.W. Hornung",
+      "source": "Internet Archive recording",
+      "downloads": 2227593,
+      "rating": 4.25,
+      "ratingCount": 8,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobook",
+        "raffles",
+        "hornung",
+        "adventure",
+        "mystery"
+      ]
+    },
+    {
+      "id": "archive:2br02b_0801_librivox",
+      "title": "2 B R 0 2 B",
+      "author": "Kurt Vonnegut",
+      "source": "Internet Archive recording",
+      "downloads": 2226741,
+      "rating": 3.5,
+      "ratingCount": 5,
+      "language": "eng",
+      "tags": [
+        "Librivox",
+        "audiobook",
+        "Vonnegut",
+        "science fiction",
+        "short stories",
+        "dramatic reading"
+      ]
+    },
+    {
+      "id": "archive:art_war_ps_librivox",
+      "title": "The Art of War",
+      "author": "Sun Tzu",
+      "source": "Internet Archive recording",
+      "downloads": 2214165,
+      "rating": 0,
+      "ratingCount": 1,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "art war",
+        "sun tzu",
+        "sunzi",
+        "military strategy",
+        "Lionel Giles"
+      ]
+    },
+    {
+      "id": "archive:sense_sensibility_ver3_ek",
+      "title": "Sense and Sensibility (Version 3)",
+      "author": "Jane Austen",
+      "source": "Internet Archive recording",
+      "downloads": 2188270,
+      "rating": 4.8,
+      "ratingCount": 6,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobook",
+        "love",
+        "romance",
+        "Jane Austen",
+        "Elinor Dashwood",
+        "Marianne Dashwood",
+        "John Willoughby",
+        "Edward Ferrars",
+        "Colonel Brandon"
+      ]
+    },
+    {
+      "id": "archive:aliceinwonderland_1102_librivox",
+      "title": "Alice's Adventures in Wonderland (dramatic reading)",
+      "author": "Lewis Carroll",
+      "source": "Internet Archive recording",
+      "downloads": 2154115,
+      "rating": 5,
+      "ratingCount": 3,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audio",
+        "carroll",
+        "alice"
+      ]
+    },
+    {
+      "id": "archive:mysterious_island_ms_librivox",
+      "title": "The Mysterious Island",
+      "author": "Jules Verne",
+      "source": "Internet Archive recording",
+      "downloads": 2098270,
+      "rating": 4.67,
+      "ratingCount": 11,
+      "language": "eng",
+      "tags": [
+        "LibriVox",
+        "literature",
+        "audiobook",
+        "verne",
+        "sci-fi",
+        "adventure"
+      ]
+    },
+    {
+      "id": "archive:american_indian_tales_librivox",
+      "title": "American Indian Fairy Tales",
+      "author": "William Trowbridge Larned",
+      "source": "Internet Archive recording",
+      "downloads": 2038870,
+      "rating": 5,
+      "ratingCount": 3,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature",
+        "children"
+      ]
+    },
+    {
+      "id": "archive:franklin_autobio_gg_librivox",
+      "title": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin, ed. Frank Woodworth Pine",
+      "source": "Internet Archive recording",
+      "downloads": 2019496,
+      "rating": 4.5,
+      "ratingCount": 12,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobooks",
+        "autobiography",
+        "franklin",
+        "pine"
+      ]
+    },
+    {
+      "id": "archive:0_sense_and_sensibility_librivox",
+      "title": "Sense and Sensibility",
+      "author": "Jane Austen",
+      "source": "Internet Archive recording",
+      "downloads": 2019112,
+      "rating": 3,
+      "ratingCount": 3,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobook",
+        "romance",
+        "England"
+      ]
+    },
+    {
+      "id": "archive:fabulas_esopo_02_librivox",
+      "title": "Las Fábulas de Esopo, vol. 02",
+      "author": "Townsend, George Fyler; tr. Jorge R. Rodríguez",
+      "source": "Internet Archive recording",
+      "downloads": 2004734,
+      "rating": null,
+      "ratingCount": null,
+      "language": "spa",
+      "tags": [
+        "librivox",
+        "literature",
+        "children",
+        "audiobook",
+        "Aesop",
+        "Spanish",
+        "animals"
+      ]
+    },
+    {
+      "id": "archive:gods_of_mars_librivox",
+      "title": "The Gods of Mars",
+      "author": "Edgar Rice Burroughs",
+      "source": "Internet Archive recording",
+      "downloads": 1982726,
+      "rating": 4.15,
+      "ratingCount": 14,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "literature",
+        "sci-fi",
+        "burroughs",
+        "mars"
+      ]
+    },
+    {
+      "id": "archive:science_gettingrich_1005_librivox",
+      "title": "The Science of Getting Rich",
+      "author": "Wallace D. Wattles",
+      "source": "Internet Archive recording",
+      "downloads": 1962907,
+      "rating": 4.86,
+      "ratingCount": 9,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "wattles",
+        "rich",
+        "advice",
+        "getting rich"
+      ]
+    },
+    {
+      "id": "archive:war_worlds_solo_librivox",
+      "title": "War of the Worlds",
+      "author": "H.G. Wells",
+      "source": "Internet Archive recording",
+      "downloads": 1952993,
+      "rating": 4.83,
+      "ratingCount": 6,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "science fiction",
+        "aliens"
+      ]
+    },
+    {
+      "id": "archive:wuthering_heights_rg_librivox",
+      "title": "Wuthering Heights (Solo Version)",
+      "author": "Emily Bronte",
+      "source": "Internet Archive recording",
+      "downloads": 1950613,
+      "rating": 4.33,
+      "ratingCount": 13,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "literature",
+        "audiobook",
+        "bronte",
+        "Heathcliff",
+        "Brontë"
+      ]
+    },
+    {
+      "id": "archive:being_earnest_librivox",
+      "title": "The Importance of Being Earnest",
+      "author": "Oscar Wilde",
+      "source": "Internet Archive recording",
+      "downloads": 1950604,
+      "rating": 5,
+      "ratingCount": 2,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobooks",
+        "literature",
+        "comedy",
+        "performance"
+      ]
+    },
+    {
+      "id": "archive:alice_wonderland_0711_librivox",
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "source": "Internet Archive recording",
+      "downloads": 1860995,
+      "rating": 5,
+      "ratingCount": 1,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobook",
+        "fiction",
+        "children",
+        "fantasy"
+      ]
+    },
+    {
+      "id": "archive:gulliver_ld_librivox",
+      "title": "Gulliver's Travels",
+      "author": "Jonathan Swift",
+      "source": "Internet Archive recording",
+      "downloads": 1853540,
+      "rating": 4,
+      "ratingCount": 10,
+      "language": "eng",
+      "tags": [
+        "LibriVox",
+        "literature",
+        "audiobook",
+        "swift",
+        "gulliver",
+        "satire",
+        "parody"
+      ]
+    },
+    {
+      "id": "archive:memoirsofsherlockholmesv3_1502_librivox",
+      "title": "The Memoirs of Sherlock Holmes",
+      "author": "Sir Arthur Conan Doyle",
+      "source": "Internet Archive recording",
+      "downloads": 1844360,
+      "rating": 5,
+      "ratingCount": 7,
+      "language": "eng",
+      "tags": [
+        "librivox",
+        "audiobooks",
+        "fiction",
+        "Sherlock Holmes",
+        "Detective",
+        "Crime"
+      ]
+    }
+  ]
+}
