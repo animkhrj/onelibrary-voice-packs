@@ -1,0 +1,776 @@
+{
+  "version": 1,
+  "generated": "2026-12-10T14:53:27.679278+00:00",
+  "sources": {
+    "Book Riot": {
+      "ok": true,
+      "count": 10,
+      "checked": "2026-12-10T14:53:27.679278+00:00"
+    },
+    "Guardian Books": {
+      "ok": true,
+      "count": 27,
+      "checked": "2026-12-10T14:53:27.679278+00:00"
+    },
+    "NPR Books": {
+      "ok": true,
+      "count": 10,
+      "checked": "2026-12-10T14:53:27.679278+00:00"
+    },
+    "Literary Hub": {
+      "ok": true,
+      "count": 10,
+      "checked": "2026-12-10T14:53:27.679278+00:00"
+    },
+    "Global Voices": {
+      "ok": true,
+      "count": 2,
+      "checked": "2026-12-10T14:53:27.679278+00:00"
+    },
+    "The Conversation": {
+      "ok": true,
+      "count": 25,
+      "checked": "2026-12-10T14:53:27.679278+00:00"
+    }
+  },
+  "items": [
+    {
+      "id": "https://bookriot.com/december-2026-book-releases-video/",
+      "title": "9 Exciting December 2026 Book Releases You Won’t Want to Miss",
+      "source": "Book Riot",
+      "date": "2026-12-10T14:36:12+00:00",
+      "url": "https://bookriot.com/december-2026-book-releases-video/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+      "title": "Lost John le Carré novella featuring George Smiley ‘at his most subtle’ discovered in Oxford",
+      "source": "Guardian Books",
+      "date": "2026-12-10T14:00:29+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/lit-hub-daily-december-10-2026/",
+      "title": "Lit Hub Daily: December 10, 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-10T11:30:38+00:00",
+      "url": "https://lithub.com/lit-hub-daily-december-10-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/bestselling-books-december-10-2026/",
+      "title": "The Bestselling Books of the Week, According to All the Lists",
+      "source": "Book Riot",
+      "date": "2026-12-10T11:05:00+00:00",
+      "url": "https://bookriot.com/bestselling-books-december-10-2026/",
+      "category": "Bestsellers",
+      "art": "bestsellers"
+    },
+    {
+      "id": "https://bookriot.com/best-latine-books-2026/",
+      "title": "New Latine Books Out This Month + the Best Latine Books of 2026",
+      "source": "Book Riot",
+      "date": "2026-12-10T11:04:00+00:00",
+      "url": "https://bookriot.com/best-latine-books-2026/",
+      "category": "New releases",
+      "art": "new-releases"
+    },
+    {
+      "id": "https://bookriot.com/books-featuring-fantasy-clergy-and-religion/",
+      "title": "Best Books Featuring Fantasy Clergy and Religion",
+      "source": "Book Riot",
+      "date": "2026-12-10T11:03:00+00:00",
+      "url": "https://bookriot.com/books-featuring-fantasy-clergy-and-religion/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/2027-read-harder-challenge-romance-recommendations/",
+      "title": "Read Harder with Romance",
+      "source": "Book Riot",
+      "date": "2026-12-10T11:02:00+00:00",
+      "url": "https://bookriot.com/2027-read-harder-challenge-romance-recommendations/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/picture-book-biographies-of-black-women-trailblazers/",
+      "title": "Picture Book Biographies of Black Women Trailblazers",
+      "source": "Book Riot",
+      "date": "2026-12-10T11:01:00+00:00",
+      "url": "https://bookriot.com/picture-book-biographies-of-black-women-trailblazers/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/2027-ya-book-title-earworms/",
+      "title": "It’s Stuck In Your Head: 2027 YA Book Title Earworms",
+      "source": "Book Riot",
+      "date": "2026-12-10T11:00:00+00:00",
+      "url": "https://bookriot.com/2027-ya-book-title-earworms/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/every-year-is-a-bookish-year/",
+      "title": "📚 Every year is a bookish year",
+      "source": "Book Riot",
+      "date": "2026-12-10T10:30:00+00:00",
+      "url": "https://bookriot.com/every-year-is-a-bookish-year/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/time-travel-romances/",
+      "title": "Timeless Love: 3 of the Best Time-Travel Romance Novels",
+      "source": "Book Riot",
+      "date": "2026-12-10T10:00:00+00:00",
+      "url": "https://bookriot.com/time-travel-romances/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/10/nx-s1-6044788/best-cookbooks-2026",
+      "title": "10 creative cookbooks of 2026 — and a book of cocktails, too",
+      "source": "NPR Books",
+      "date": "2026-12-10T10:00:00+00:00",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6044788/best-cookbooks-2026",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/nine-essential-books-for-understanding-how-to-build-a-better-democracy/",
+      "title": "Nine Essential Books for Understanding How to Build a Better Democracy",
+      "source": "Literary Hub",
+      "date": "2026-12-10T09:00:21+00:00",
+      "url": "https://lithub.com/nine-essential-books-for-understanding-how-to-build-a-better-democracy/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/the-italians-who-revolutionized-the-food-scene-of-1960s-london/",
+      "title": "The Italians Who Revolutionized the Food Scene of 1960s London",
+      "source": "Literary Hub",
+      "date": "2026-12-10T08:50:35+00:00",
+      "url": "https://lithub.com/the-italians-who-revolutionized-the-food-scene-of-1960s-london/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/on-women-motherhood-and-the-freedom-to-write-perspectives-from-europe/",
+      "title": "On Women, Motherhood, and the Freedom to Write: Perspectives From Europe",
+      "source": "Literary Hub",
+      "date": "2026-12-10T08:40:21+00:00",
+      "url": "https://lithub.com/on-women-motherhood-and-the-freedom-to-write-perspectives-from-europe/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/what-are-the-top-ten-issues-surrounding-publishing-in-2026/",
+      "title": "What Are the Top Ten Issues Surrounding Publishing in 2026?",
+      "source": "Literary Hub",
+      "date": "2026-12-10T08:22:55+00:00",
+      "url": "https://lithub.com/what-are-the-top-ten-issues-surrounding-publishing-in-2026/",
+      "category": "Publishing",
+      "art": "publishing"
+    },
+    {
+      "id": "https://lithub.com/5-book-reviews-you-need-to-read-this-week-26/",
+      "title": "5 Book Reviews You Need to Read This Week",
+      "source": "Literary Hub",
+      "date": "2026-12-10T08:15:37+00:00",
+      "url": "https://lithub.com/5-book-reviews-you-need-to-read-this-week-26/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/krys-malcolm-belc-on-queer-domestic-life-youtube-chefs-and-what-i-made-for-dinner/",
+      "title": "Krys Malcolm Belc on Queer Domestic Life, YouTube Chefs, and What I Made for Dinner",
+      "source": "Literary Hub",
+      "date": "2026-12-10T08:14:04+00:00",
+      "url": "https://lithub.com/krys-malcolm-belc-on-queer-domestic-life-youtube-chefs-and-what-i-made-for-dinner/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/the-independent-press-top-40-bestsellers-fiction-45/",
+      "title": "The Independent Press Top 40 Bestsellers: Fiction",
+      "source": "Literary Hub",
+      "date": "2026-12-10T08:07:20+00:00",
+      "url": "https://lithub.com/the-independent-press-top-40-bestsellers-fiction-45/",
+      "category": "Bestsellers",
+      "art": "bestsellers"
+    },
+    {
+      "id": "https://lithub.com/the-independent-press-top-40-bestsellers-nonfiction-45/",
+      "title": "The Independent Press Top 40 Bestsellers: Nonfiction",
+      "source": "Literary Hub",
+      "date": "2026-12-10T08:05:19+00:00",
+      "url": "https://lithub.com/the-independent-press-top-40-bestsellers-nonfiction-45/",
+      "category": "Bestsellers",
+      "art": "bestsellers"
+    },
+    {
+      "id": "https://lithub.com/rabbit-rabbit/",
+      "title": "Rabbit Rabbit",
+      "source": "Literary Hub",
+      "date": "2026-12-10T08:00:15+00:00",
+      "url": "https://lithub.com/rabbit-rabbit/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/10/night-of-a-thousand-hells-by-intan-paramaditha-review-a-magical-tale-of-dark-horror-family-and-fate",
+      "title": "Night of a Thousand Hells by Intan Paramaditha review – a magical tale of dark horror, family and fate",
+      "source": "Guardian Books",
+      "date": "2026-12-10T07:00:21+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/10/night-of-a-thousand-hells-by-intan-paramaditha-review-a-magical-tale-of-dark-horror-family-and-fate",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/in-the-science-of-fire-john-kinsella-explores-the-difficulties-of-living-ethically-in-a-damaged-world-297824",
+      "title": "In The Science of Fire, John Kinsella explores the difficulties of living ethically in a damaged world",
+      "source": "The Conversation",
+      "date": "2026-12-10T00:47:53+00:00",
+      "url": "https://theconversation.com/in-the-science-of-fire-john-kinsella-explores-the-difficulties-of-living-ethically-in-a-damaged-world-297824",
+      "category": "Books & culture",
+      "art": "world-literature"
+    },
+    {
+      "id": "https://theconversation.com/coerced-forgetting-how-china-is-erasing-the-memory-of-the-tiananmen-massacre-in-hong-kong-298471",
+      "title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
+      "source": "The Conversation",
+      "date": "2026-12-09T18:26:01+00:00",
+      "url": "https://theconversation.com/coerced-forgetting-how-china-is-erasing-the-memory-of-the-tiananmen-massacre-in-hong-kong-298471",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/obamas-favorite-books-of-2026/",
+      "title": "Obama’s Favorite Books of 2026",
+      "source": "Book Riot",
+      "date": "2026-12-09T17:02:35+00:00",
+      "url": "https://bookriot.com/obamas-favorite-books-of-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/09/nx-s1-6070617/how-did-robert-prevost-from-the-south-side-of-chicago-become-pope-leo-xiv",
+      "title": "How did Robert Prevost, from the South Side of Chicago, become Pope Leo XIV?",
+      "source": "NPR Books",
+      "date": "2026-12-09T16:34:04+00:00",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070617/how-did-robert-prevost-from-the-south-side-of-chicago-become-pope-leo-xiv",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/09/nx-s1-6063509/best-books-of-2026",
+      "title": "Maureen Corrigan picks the 10 best books of 2026",
+      "source": "NPR Books",
+      "date": "2026-12-09T16:31:32+00:00",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6063509/best-books-of-2026",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/09/polar-gothic-muriel-spark-and-an-inspirational-teacher-guardian-readers-best-books-of-2026",
+      "title": "Polar gothic, Muriel Spark and an inspirational teacher: Guardian readers’ best books of 2026",
+      "source": "Guardian Books",
+      "date": "2026-12-09T16:30:12+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/09/polar-gothic-muriel-spark-and-an-inspirational-teacher-guardian-readers-best-books-of-2026",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/09/lena-dunham-announced-as-2027-booker-prize-judge",
+      "title": "Lena Dunham announced as 2027 Booker prize judge",
+      "source": "Guardian Books",
+      "date": "2026-12-09T09:00:03+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/09/lena-dunham-announced-as-2027-booker-prize-judge",
+      "category": "Awards",
+      "art": "awards"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/09/doppelganger-by-sam-riviere-review-takedown-of-the-creative-writing-industry",
+      "title": "Doppelgänger by Sam Riviere review – takedown of the creative writing industry",
+      "source": "Guardian Books",
+      "date": "2026-12-09T09:00:03+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/09/doppelganger-by-sam-riviere-review-takedown-of-the-creative-writing-industry",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/09/countertenor-by-anthony-roth-costanzo-review-queering-opera",
+      "title": "Countertenor by Anthony Roth Costanzo review – queering opera",
+      "source": "Guardian Books",
+      "date": "2026-12-09T07:00:01+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/09/countertenor-by-anthony-roth-costanzo-review-queering-opera",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/why-are-pauline-hansons-advisers-called-svengalis-the-answer-lies-in-an-antisemitic-novel-from-1894-298494",
+      "title": "Why are Pauline Hanson’s advisers called ‘svengalis’? The answer lies in an antisemitic novel from 1894",
+      "source": "The Conversation",
+      "date": "2026-12-09T01:07:26+00:00",
+      "url": "https://theconversation.com/why-are-pauline-hansons-advisers-called-svengalis-the-answer-lies-in-an-antisemitic-novel-from-1894-298494",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/kyle-maclachlan-was-always-drawn-to-disturbing-worlds-like-his-kindred-spirit-david-lynch-295755",
+      "title": "Kyle MacLachlan was always drawn to disturbing worlds – like his ‘kindred spirit’ David Lynch",
+      "source": "The Conversation",
+      "date": "2026-12-08T19:09:07+00:00",
+      "url": "https://theconversation.com/kyle-maclachlan-was-always-drawn-to-disturbing-worlds-like-his-kindred-spirit-david-lynch-295755",
+      "category": "Books & culture",
+      "art": "world-literature"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/08/nx-s1-6047660/best-author-book-debuts-2026",
+      "title": "Looking for new authors? Check out this collection of 2026 debuts",
+      "source": "NPR Books",
+      "date": "2026-12-08T13:31:18+00:00",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6047660/best-author-book-debuts-2026",
+      "category": "New releases",
+      "art": "new-releases"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/08/arendal-by-karl-ove-knausgard-review-a-tantalising-addition-to-the-morning-star-series",
+      "title": "Arendal by Karl Ove Knausgård review – a tantalising addition to the Morning Star series",
+      "source": "Guardian Books",
+      "date": "2026-12-08T07:00:52+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/08/arendal-by-karl-ove-knausgard-review-a-tantalising-addition-to-the-morning-star-series",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/07/nx-s1-6036134/nprs-books-we-love-thrillers-and-historical-fiction",
+      "title": "NPR's Books We Love: Thrillers and historical fiction",
+      "source": "NPR Books",
+      "date": "2026-12-07T22:01:05+00:00",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6036134/nprs-books-we-love-thrillers-and-historical-fiction",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/evan-gershkovichs-memoir-condemns-laughs-and-humanises-life-in-putins-prisons-295746",
+      "title": "Evan Gershkovich’s memoir condemns, laughs and humanises life in Putin’s prisons",
+      "source": "The Conversation",
+      "date": "2026-12-07T19:11:51+00:00",
+      "url": "https://theconversation.com/evan-gershkovichs-memoir-condemns-laughs-and-humanises-life-in-putins-prisons-295746",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/06/nx-s1-6061955/npr-staffers-share-their-favorite-fiction-reads-of-2026",
+      "title": "NPR staffers share their favorite fiction reads of 2026",
+      "source": "NPR Books",
+      "date": "2026-12-06T13:35:55+00:00",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6061955/npr-staffers-share-their-favorite-fiction-reads-of-2026",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/05/nx-s1-6057177/npr-staff-recommend-standout-fantasy-reads-from-this-years-books-we-love",
+      "title": "NPR staff recommend standout fantasy reads from this year's Books We Love",
+      "source": "NPR Books",
+      "date": "2026-12-05T12:39:44+00:00",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6057177/npr-staff-recommend-standout-fantasy-reads-from-this-years-books-we-love",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/05/nx-s1-6065799/netflix-pride-and-prejudice-review",
+      "title": "It's not easy being Mr. Darcy",
+      "source": "NPR Books",
+      "date": "2026-12-05T12:00:00+00:00",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6065799/netflix-pride-and-prejudice-review",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/a-sharp-flash-of-light-the-lost-memoir-of-a-hiroshima-survivor-vividly-recalls-the-blast-296512",
+      "title": "‘A sharp flash of light’: the lost memoir of a Hiroshima survivor vividly recalls the blast",
+      "source": "The Conversation",
+      "date": "2026-12-03T22:19:34+00:00",
+      "url": "https://theconversation.com/a-sharp-flash-of-light-the-lost-memoir-of-a-hiroshima-survivor-vividly-recalls-the-blast-296512",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/friday-essay-literary-feuds-are-often-personal-but-they-are-evidence-of-a-culture-that-takes-literature-seriously-280720",
+      "title": "Friday essay: literary feuds are often personal, but they are evidence of a culture that takes literature seriously",
+      "source": "The Conversation",
+      "date": "2026-12-03T19:14:49+00:00",
+      "url": "https://theconversation.com/friday-essay-literary-feuds-are-often-personal-but-they-are-evidence-of-a-culture-that-takes-literature-seriously-280720",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/03/vigil-by-george-saunders-audiobook-review-darkly-comic-tale-of-an-oil-tycoons-reckoning",
+      "title": "Vigil by George Saunders audiobook review – darkly comic tale of an oil tycoon’s reckoning",
+      "source": "Guardian Books",
+      "date": "2026-12-03T15:00:18+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/03/vigil-by-george-saunders-audiobook-review-darkly-comic-tale-of-an-oil-tycoons-reckoning",
+      "category": "Books & culture",
+      "art": "audiobooks"
+    },
+    {
+      "id": "https://theconversation.com/calls-to-remove-a-classic-novel-from-the-high-school-curriculum-misconstrue-the-meaning-of-its-violence-298137",
+      "title": "Calls to remove a classic novel from the high school curriculum misconstrue the meaning of its violence",
+      "source": "The Conversation",
+      "date": "2026-12-03T02:38:09+00:00",
+      "url": "https://theconversation.com/calls-to-remove-a-classic-novel-from-the-high-school-curriculum-misconstrue-the-meaning-of-its-violence-298137",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/02/nx-s1-6036583/nprs-books-we-love-romance-and-sci-fi",
+      "title": "NPR's Books We Love: Romance and sci-fi",
+      "source": "NPR Books",
+      "date": "2026-12-02T22:33:04+00:00",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6036583/nprs-books-we-love-romance-and-sci-fi",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/how-ancient-sanskrit-poem-the-ramaya-a-became-a-religious-and-political-epic-297518",
+      "title": "How ancient Sanskrit poem the Rāmāyaṇa became a religious and political epic",
+      "source": "The Conversation",
+      "date": "2026-12-02T18:54:21+00:00",
+      "url": "https://theconversation.com/how-ancient-sanskrit-poem-the-ramaya-a-became-a-religious-and-political-epic-297518",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
+      "title": "'The Havana Syndrome' authors detail mysterious attacks on U.S. diplomats and spies",
+      "source": "NPR Books",
+      "date": "2026-12-02T17:16:12+00:00",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
+      "category": "Author news",
+      "art": "authors"
+    },
+    {
+      "id": "https://theconversation.com/from-petrol-companies-to-biscuit-brands-how-marketers-once-infiltrated-kids-books-295161",
+      "title": "From petrol companies to biscuit brands: how marketers once infiltrated kids’ books",
+      "source": "The Conversation",
+      "date": "2026-12-01T19:15:10+00:00",
+      "url": "https://theconversation.com/from-petrol-companies-to-biscuit-brands-how-marketers-once-infiltrated-kids-books-295161",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/01/what-were-reading-min-jin-lee-benjamin-myers-yiyun-li-and-guardian-readers-on-the-books-they-enjoyed-in-november",
+      "title": "What we’re reading: Min Jin Lee, Benjamin Myers, Yiyun Li and Guardian readers on the books they enjoyed in November",
+      "source": "Guardian Books",
+      "date": "2026-12-01T15:30:46+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/01/what-were-reading-min-jin-lee-benjamin-myers-yiyun-li-and-guardian-readers-on-the-books-they-enjoyed-in-november",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/best-books-of-2026-our-expert-readers-share-their-picks-296493",
+      "title": "Best books of 2026: our expert readers share their picks",
+      "source": "The Conversation",
+      "date": "2026-11-30T19:10:00+00:00",
+      "url": "https://theconversation.com/best-books-of-2026-our-expert-readers-share-their-picks-296493",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/the-strangers-an-animal-consoles-a-grieving-author-in-this-gloriously-odd-mix-of-memoir-and-fiction-294242",
+      "title": "The Strangers: an animal consoles a grieving author in this gloriously odd mix of memoir and fiction",
+      "source": "The Conversation",
+      "date": "2026-11-30T00:13:47+00:00",
+      "url": "https://theconversation.com/the-strangers-an-animal-consoles-a-grieving-author-in-this-gloriously-odd-mix-of-memoir-and-fiction-294242",
+      "category": "Author news",
+      "art": "authors"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/nov/29/are-we-in-the-middle-of-a-crisis-of-relational-intelligence",
+      "title": "Are we in the middle of a crisis of relational intelligence?",
+      "source": "Guardian Books",
+      "date": "2026-11-29T12:00:08+00:00",
+      "url": "https://www.theguardian.com/books/2026/nov/29/are-we-in-the-middle-of-a-crisis-of-relational-intelligence",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/nov/27/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
+      "title": "Children’s and teens roundup – the best new picture books and novels",
+      "source": "Guardian Books",
+      "date": "2026-11-27T12:00:12+00:00",
+      "url": "https://www.theguardian.com/books/2026/nov/27/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
+      "category": "Books & culture",
+      "art": "children"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/nov/27/the-metaphor-zoo-by-jeremy-butterfield-review-how-animals-influence-our-language",
+      "title": "The Metaphor Zoo by Jeremy Butterfield review – how animals influence our language",
+      "source": "Guardian Books",
+      "date": "2026-11-27T07:00:56+00:00",
+      "url": "https://www.theguardian.com/books/2026/nov/27/the-metaphor-zoo-by-jeremy-butterfield-review-how-animals-influence-our-language",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/in-the-digital-age-the-abc-is-more-important-than-ever-margaret-simons-new-book-reveals-why-296838",
+      "title": "In the digital age, the ABC is more important than ever. Margaret Simons’ new book reveals why",
+      "source": "The Conversation",
+      "date": "2026-11-27T00:16:26+00:00",
+      "url": "https://theconversation.com/in-the-digital-age-the-abc-is-more-important-than-ever-margaret-simons-new-book-reveals-why-296838",
+      "category": "New releases",
+      "art": "new-releases"
+    },
+    {
+      "id": "https://theconversation.com/friday-essay-what-if-the-imaginative-adventure-of-reading-alternative-histories-286662",
+      "title": "Friday essay: What if …? The imaginative adventure of reading alternative histories",
+      "source": "The Conversation",
+      "date": "2026-11-26T19:15:02+00:00",
+      "url": "https://theconversation.com/friday-essay-what-if-the-imaginative-adventure-of-reading-alternative-histories-286662",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/nov/26/honey-by-elizabeth-jenkins-review-a-rediscovered-60s-classic-of-sex-money-and-power",
+      "title": "Honey by Elizabeth Jenkins review – a rediscovered 60s classic of sex, money and power",
+      "source": "Guardian Books",
+      "date": "2026-11-26T07:00:48+00:00",
+      "url": "https://www.theguardian.com/books/2026/nov/26/honey-by-elizabeth-jenkins-review-a-rediscovered-60s-classic-of-sex-money-and-power",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/memoir-of-a-troubled-jew-the-ghosts-of-the-holocaust-and-the-nakba-haunt-david-lesers-book-294257",
+      "title": "Memoir of a troubled Jew: the ghosts of the Holocaust and the Nakba haunt David Leser’s book",
+      "source": "The Conversation",
+      "date": "2026-11-25T19:07:55+00:00",
+      "url": "https://theconversation.com/memoir-of-a-troubled-jew-the-ghosts-of-the-holocaust-and-the-nakba-haunt-david-lesers-book-294257",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/nov/25/vaim-hotel-by-jon-fosse-review-not-your-typical-ghost-story",
+      "title": "Vaim Hotel by Jon Fosse review – not your typical ghost story",
+      "source": "Guardian Books",
+      "date": "2026-11-25T09:00:10+00:00",
+      "url": "https://www.theguardian.com/books/2026/nov/25/vaim-hotel-by-jon-fosse-review-not-your-typical-ghost-story",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/nov/25/secrets-by-bob-woodward-with-claire-mcmullen-review-the-worlds-most-famous-reporter-reveals-all",
+      "title": "Secrets by Bob Woodward review – the world’s most famous reporter reveals all",
+      "source": "Guardian Books",
+      "date": "2026-11-25T07:00:08+00:00",
+      "url": "https://www.theguardian.com/books/2026/nov/25/secrets-by-bob-woodward-with-claire-mcmullen-review-the-worlds-most-famous-reporter-reveals-all",
+      "category": "Books & culture",
+      "art": "world-literature"
+    },
+    {
+      "id": "https://theconversation.com/i-diagnose-human-cruelty-australian-and-nz-medical-workers-on-treating-palestinians-in-gaza-293222",
+      "title": "‘I diagnose human cruelty’: Australian and NZ medical workers on treating Palestinians in Gaza",
+      "source": "The Conversation",
+      "date": "2026-11-24T19:10:38+00:00",
+      "url": "https://theconversation.com/i-diagnose-human-cruelty-australian-and-nz-medical-workers-on-treating-palestinians-in-gaza-293222",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/nov/24/from-sovereigns-to-servants-by-alexandra-prokopenko-review-putin-and-his-yes-men",
+      "title": "From Sovereigns to Servants by Alexandra Prokopenko review – Putin and his yes men",
+      "source": "Guardian Books",
+      "date": "2026-11-24T09:00:11+00:00",
+      "url": "https://www.theguardian.com/books/2026/nov/24/from-sovereigns-to-servants-by-alexandra-prokopenko-review-putin-and-his-yes-men",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/nov/24/the-song-of-stork-and-dromedary-by-anjet-daanje-review-dont-miss-this-glorious-epic-inspired-by-emily-bronte",
+      "title": "The Song of Stork and Dromedary by Anjet Daanje review – don’t miss this glorious epic inspired by Emily Brontë",
+      "source": "Guardian Books",
+      "date": "2026-11-24T07:00:09+00:00",
+      "url": "https://www.theguardian.com/books/2026/nov/24/the-song-of-stork-and-dromedary-by-anjet-daanje-review-dont-miss-this-glorious-epic-inspired-by-emily-bronte",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/cold-comfort-on-copyright-for-australian-creatives-in-new-ai-committee-report-297291",
+      "title": "Cold comfort on copyright for Australian creatives in new AI committee report",
+      "source": "The Conversation",
+      "date": "2026-11-24T06:11:56+00:00",
+      "url": "https://theconversation.com/cold-comfort-on-copyright-for-australian-creatives-in-new-ai-committee-report-297291",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/guide-to-the-classics-how-andre-gides-the-counterfeiters-subverted-the-traditional-novel-277492",
+      "title": "Guide to the classics: how André Gide’s The Counterfeiters subverted the traditional novel",
+      "source": "The Conversation",
+      "date": "2026-11-23T19:18:33+00:00",
+      "url": "https://theconversation.com/guide-to-the-classics-how-andre-gides-the-counterfeiters-subverted-the-traditional-novel-277492",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/nov/23/bill-wymans-rock-roll-lists-review-greatest-hits-and-biggest-misses",
+      "title": "Bill Wyman’s Rock & Roll Lists review – greatest hits and biggest misses",
+      "source": "Guardian Books",
+      "date": "2026-11-23T09:24:18+00:00",
+      "url": "https://www.theguardian.com/books/2026/nov/23/bill-wymans-rock-roll-lists-review-greatest-hits-and-biggest-misses",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/how-is-gen-z-changing-what-we-eat-these-writers-found-out-by-asking-over-20-000-young-people-286243",
+      "title": "How is Gen Z changing what we eat? These writers found out by asking over 20,000 young people",
+      "source": "The Conversation",
+      "date": "2026-11-22T18:39:38+00:00",
+      "url": "https://theconversation.com/how-is-gen-z-changing-what-we-eat-these-writers-found-out-by-asking-over-20-000-young-people-286243",
+      "category": "Author news",
+      "art": "authors"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/nov/20/jodi-picoult-reading-ta-nehisi-coates-made-me-rethink-racism",
+      "title": "Jodi Picoult: ‘Reading Ta-Nehisi Coates made me rethink racism’",
+      "source": "Guardian Books",
+      "date": "2026-11-20T10:00:27+00:00",
+      "url": "https://www.theguardian.com/books/2026/nov/20/jodi-picoult-reading-ta-nehisi-coates-made-me-rethink-racism",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/nov/20/green-kingdom-by-ben-dark-review-a-luscious-natural-history-of-plant-life",
+      "title": "Green Kingdom by Ben Dark review – a luscious natural history of plant life",
+      "source": "Guardian Books",
+      "date": "2026-11-20T07:00:26+00:00",
+      "url": "https://www.theguardian.com/books/2026/nov/20/green-kingdom-by-ben-dark-review-a-luscious-natural-history-of-plant-life",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/friday-essay-nostalgia-or-neoliberal-collapse-john-birmingham-investigates-pauline-hansons-appeal-295662",
+      "title": "Friday essay: nostalgia or neoliberal collapse? – John Birmingham investigates Pauline Hanson’s appeal",
+      "source": "The Conversation",
+      "date": "2026-11-19T19:05:04+00:00",
+      "url": "https://theconversation.com/friday-essay-nostalgia-or-neoliberal-collapse-john-birmingham-investigates-pauline-hansons-appeal-295662",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/oil-100-years-ago-upton-sinclair-wrote-the-great-american-anti-capitalist-epic-277491",
+      "title": "Oil! – 100 years ago, Upton Sinclair wrote the great American anti-capitalist epic",
+      "source": "The Conversation",
+      "date": "2026-11-18T19:11:48+00:00",
+      "url": "https://theconversation.com/oil-100-years-ago-upton-sinclair-wrote-the-great-american-anti-capitalist-epic-277491",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/celebrity-ghostwriters-are-now-selling-points-not-secrets-is-ai-a-factor-296514",
+      "title": "Celebrity ghostwriters are now selling points, not secrets. Is AI a factor?",
+      "source": "The Conversation",
+      "date": "2026-11-17T19:09:29+00:00",
+      "url": "https://theconversation.com/celebrity-ghostwriters-are-now-selling-points-not-secrets-is-ai-a-factor-296514",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/sentinels-is-an-urgent-call-to-action-on-bird-flu-and-capitalism-gone-wild-its-also-a-joy-to-read-293348",
+      "title": "Sentinels is an urgent call to action on bird flu, and capitalism gone wild. It’s also a joy to read",
+      "source": "The Conversation",
+      "date": "2026-11-16T18:24:34+00:00",
+      "url": "https://theconversation.com/sentinels-is-an-urgent-call-to-action-on-bird-flu-and-capitalism-gone-wild-its-also-a-joy-to-read-293348",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/what-would-world-collapse-look-like-these-six-post-apocalyptic-novels-imagine-it-very-differently-295078",
+      "title": "What would world collapse look like? These six post-apocalyptic novels imagine it very differently",
+      "source": "The Conversation",
+      "date": "2026-11-15T23:39:36+00:00",
+      "url": "https://theconversation.com/what-would-world-collapse-look-like-these-six-post-apocalyptic-novels-imagine-it-very-differently-295078",
+      "category": "Books & culture",
+      "art": "world-literature"
+    },
+    {
+      "id": "https://www.theguardian.com/books/ng-interactive/2026/nov/13/the-best-books-to-read-in-november-and-december-new-paperbacks-from-benjamin-myers-jeanette-winterson-and-john-updike",
+      "title": "The best books to read in November and December: new paperbacks from Benjamin Myers, Jeanette Winterson and John Updike",
+      "source": "Guardian Books",
+      "date": "2026-11-13T09:30:14+00:00",
+      "url": "https://www.theguardian.com/books/ng-interactive/2026/nov/13/the-best-books-to-read-in-november-and-december-new-paperbacks-from-benjamin-myers-jeanette-winterson-and-john-updike",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/becoming-a-man-has-good-advice-but-as-a-manosphere-expert-i-wish-it-wasnt-so-gendered-294246",
+      "title": "Becoming a Man has good advice – but as a manosphere expert, I wish it wasn’t so gendered",
+      "source": "The Conversation",
+      "date": "2026-11-12T23:52:11+00:00",
+      "url": "https://theconversation.com/becoming-a-man-has-good-advice-but-as-a-manosphere-expert-i-wish-it-wasnt-so-gendered-294246",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/nov/11/m-john-harrison-booker-prize-winner-sci-fi-alien-invasion-kent",
+      "title": "‘We are dream-walking into a desperate situation’: the Booker prize winner on his sci-fi alien invasion wakeup call",
+      "source": "Guardian Books",
+      "date": "2026-11-11T05:00:30+00:00",
+      "url": "https://www.theguardian.com/books/2026/nov/11/m-john-harrison-booker-prize-winner-sci-fi-alien-invasion-kent",
+      "category": "Awards",
+      "art": "awards"
+    },
+    {
+      "id": "https://globalvoices.org/2026/11/09/the-dreamer-who-wants-the-world-to-read-nepali-literature/",
+      "title": "The dreamer who wants the world to read Nepali literature",
+      "source": "Global Voices",
+      "date": "2026-11-09T05:00:27+00:00",
+      "url": "https://globalvoices.org/2026/11/09/the-dreamer-who-wants-the-world-to-read-nepali-literature/",
+      "category": "Books & culture",
+      "art": "world-literature"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/nov/08/no-tech-no-texts-just-childhood-author-liz-pichon-on-the-secrets-behind-her-multi-million-selling-tom-gates-series",
+      "title": "‘No tech, no texts, just childhood’: author Liz Pichon on the secrets behind her multi-million selling Tom Gates series",
+      "source": "Guardian Books",
+      "date": "2026-11-08T12:00:39+00:00",
+      "url": "https://www.theguardian.com/books/2026/nov/08/no-tech-no-texts-just-childhood-author-liz-pichon-on-the-secrets-behind-her-multi-million-selling-tom-gates-series",
+      "category": "Author news",
+      "art": "authors"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/nov/05/where-to-start-with-john-berger",
+      "title": "Where to start with: John Berger",
+      "source": "Guardian Books",
+      "date": "2026-11-05T12:30:23+00:00",
+      "url": "https://www.theguardian.com/books/2026/nov/05/where-to-start-with-john-berger",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/oct/31/being-hated-is-very-bracing-helen-garner-on-surviving-three-marriages-and-being-called-a-rotten-feminist",
+      "title": "‘Being hated is very bracing’: Helen Garner on surviving three marriages and being called a ‘rotten feminist’",
+      "source": "Guardian Books",
+      "date": "2026-10-31T09:00:39+00:00",
+      "url": "https://www.theguardian.com/books/2026/oct/31/being-hated-is-very-bracing-helen-garner-on-surviving-three-marriages-and-being-called-a-rotten-feminist",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://globalvoices.org/2026/10/13/poetry-book-promotes-chabacano-asias-only-spanish-based-creole-language/",
+      "title": "Poetry book promotes Chabacano, Asia’s only Spanish-based creole language",
+      "source": "Global Voices",
+      "date": "2026-10-13T07:48:55+00:00",
+      "url": "https://globalvoices.org/2026/10/13/poetry-book-promotes-chabacano-asias-only-spanish-based-creole-language/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    }
+  ]
+}
