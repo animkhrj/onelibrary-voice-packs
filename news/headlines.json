@@ -1,39 +1,301 @@
 {
   "version": 1,
-  "generated": "2026-12-10T14:53:27.679278+00:00",
+  "generated": "2026-12-11T23:32:01.532272+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-10T14:53:27.679278+00:00"
+      "checked": "2026-12-11T23:32:01.532272+00:00"
     },
     "Guardian Books": {
       "ok": true,
-      "count": 27,
-      "checked": "2026-12-10T14:53:27.679278+00:00"
+      "count": 25,
+      "checked": "2026-12-11T23:32:01.532272+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-10T14:53:27.679278+00:00"
+      "checked": "2026-12-11T23:32:01.532272+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-10T14:53:27.679278+00:00"
+      "checked": "2026-12-11T23:32:01.532272+00:00"
     },
     "Global Voices": {
-      "ok": true,
-      "count": 2,
-      "checked": "2026-12-10T14:53:27.679278+00:00"
+      "ok": false,
+      "count": 0,
+      "checked": "2026-12-11T23:32:01.532272+00:00",
+      "error": "URLError"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-10T14:53:27.679278+00:00"
+      "checked": "2026-12-11T23:32:01.532272+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
+      "title": "Sports romance is scoring big right now — and real-life teams are trying to cash in",
+      "source": "NPR Books",
+      "date": "2026-12-11T19:02:25+00:00",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/ho-ho-ho-ckey-were-getting-a-heated-rivalry-christmas-movie/",
+      "title": "Ho, ho, ho…ckey! We’re getting a Heated Rivalry Christmas movie.",
+      "source": "Literary Hub",
+      "date": "2026-12-11T18:57:54+00:00",
+      "url": "https://lithub.com/ho-ho-ho-ckey-were-getting-a-heated-rivalry-christmas-movie/",
+      "category": "Adaptations",
+      "art": "adaptations"
+    },
+    {
+      "id": "https://lithub.com/sarah-chihaya-bibliophile-and-memoirist-has-died-at-44/",
+      "title": "Sarah Chihaya, bibliophile and memoirist, has died at 44.",
+      "source": "Literary Hub",
+      "date": "2026-12-11T17:55:05+00:00",
+      "url": "https://lithub.com/sarah-chihaya-bibliophile-and-memoirist-has-died-at-44/",
+      "category": "Author news",
+      "art": "authors"
+    },
+    {
+      "id": "https://lithub.com/the-literary-arts-fund-has-received-a-7-5-million-gift-from-mackenzie-scott/",
+      "title": "The Literary Arts Fund has received a $7.5 million gift from MacKenzie Scott.",
+      "source": "Literary Hub",
+      "date": "2026-12-11T17:53:54+00:00",
+      "url": "https://lithub.com/the-literary-arts-fund-has-received-a-7-5-million-gift-from-mackenzie-scott/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/thomas-meaney-is-leaving-his-position-as-the-editor-of-granta/",
+      "title": "Thomas Meaney is leaving his position as the editor of Granta.",
+      "source": "Literary Hub",
+      "date": "2026-12-11T17:36:38+00:00",
+      "url": "https://lithub.com/thomas-meaney-is-leaving-his-position-as-the-editor-of-granta/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-11-2026/",
+      "title": "Book Riot’s Deals of the Day for December 11, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-11T17:11:04+00:00",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-11-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/youtube-books-launch/",
+      "title": "Readers Get a Dedicated Hub With YouTube Books Launch",
+      "source": "Book Riot",
+      "date": "2026-12-11T17:09:07+00:00",
+      "url": "https://bookriot.com/youtube-books-launch/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/11/the-best-recent-science-fiction-fantasy-and-horror-review-roundup",
+      "title": "The best recent science fiction, fantasy and horror – review roundup",
+      "source": "Guardian Books",
+      "date": "2026-12-11T12:00:05+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/11/the-best-recent-science-fiction-fantasy-and-horror-review-roundup",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/lit-hub-daily-december-11-2026/",
+      "title": "Lit Hub Daily: December 11, 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-11T11:30:56+00:00",
+      "url": "https://lithub.com/lit-hub-daily-december-11-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/most-read-books-on-goodreads-december-11-2026/",
+      "title": "The Most Read Books on Goodreads This Week",
+      "source": "Book Riot",
+      "date": "2026-12-11T11:05:00+00:00",
+      "url": "https://bookriot.com/most-read-books-on-goodreads-december-11-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/graphic-novels-for-winter/",
+      "title": "Chill Reading: The Perfect Graphic Novels for Winter",
+      "source": "Book Riot",
+      "date": "2026-12-11T11:01:00+00:00",
+      "url": "https://bookriot.com/graphic-novels-for-winter/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/creepy-frankenstein-retellings/",
+      "title": "Read Harder with These Creepy FRANKENSTEIN Retellings",
+      "source": "Book Riot",
+      "date": "2026-12-11T11:00:00+00:00",
+      "url": "https://bookriot.com/creepy-frankenstein-retellings/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/a-critical-cog-in-the-book-business/",
+      "title": "📚 A critical cog in the book business",
+      "source": "Book Riot",
+      "date": "2026-12-11T10:30:00+00:00",
+      "url": "https://bookriot.com/a-critical-cog-in-the-book-business/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/11/gillian-slovo-hammett-and-chandler-made-me-want-to-get-a-woman-to-walk-those-mean-streets",
+      "title": "Gillian Slovo: ‘Hammett and Chandler made me want to get a woman to walk those mean streets’",
+      "source": "Guardian Books",
+      "date": "2026-12-11T10:00:02+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/11/gillian-slovo-hammett-and-chandler-made-me-want-to-get-a-woman-to-walk-those-mean-streets",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/library-ebook-legislation-and-the-freedom-to-read/",
+      "title": "Library eBook Legislation Is About The Freedom to Read: Book Censorship News, December 11, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-11T10:00:00+00:00",
+      "url": "https://bookriot.com/library-ebook-legislation-and-the-freedom-to-read/",
+      "category": "Publishing",
+      "art": "publishing"
+    },
+    {
+      "id": "https://bookriot.com/the-omegaverse-is-coming/",
+      "title": "The Omegaverse is Coming",
+      "source": "Book Riot",
+      "date": "2026-12-11T10:00:00+00:00",
+      "url": "https://bookriot.com/the-omegaverse-is-coming/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
+      "title": "Can the lessons of 1929 help us avert another economic crisis?",
+      "source": "NPR Books",
+      "date": "2026-12-11T10:00:00+00:00",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/i-love-my-broken-inefficient-writing-system/",
+      "title": "I Love My Broken, Inefficient Writing System",
+      "source": "Literary Hub",
+      "date": "2026-12-11T09:00:50+00:00",
+      "url": "https://lithub.com/i-love-my-broken-inefficient-writing-system/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/part-book-part-puzzle-six-great-works-of-ergodic-literature/",
+      "title": "Part Book, Part Puzzle: Six Great Works of Ergodic Literature",
+      "source": "Literary Hub",
+      "date": "2026-12-11T08:55:07+00:00",
+      "url": "https://lithub.com/part-book-part-puzzle-six-great-works-of-ergodic-literature/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/the-weird-and-wonderful-victorian-comedy-of-jerome-k-jerome/",
+      "title": "The Weird and Wonderful Victorian Comedy of Jerome K. Jerome",
+      "source": "Literary Hub",
+      "date": "2026-12-11T08:50:38+00:00",
+      "url": "https://lithub.com/the-weird-and-wonderful-victorian-comedy-of-jerome-k-jerome/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/how-to-start-a-small-press/",
+      "title": "How to Start a Small Press",
+      "source": "Literary Hub",
+      "date": "2026-12-11T08:40:34+00:00",
+      "url": "https://lithub.com/how-to-start-a-small-press/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/lonnie-johnson-and-eddie-lang-the-iconic-duo-of-1920s-blues-and-jazz-guitar/",
+      "title": "Lonnie Johnson and Eddie Lang: The Iconic Duo of 1920s Blues and Jazz Guitar",
+      "source": "Literary Hub",
+      "date": "2026-12-11T08:30:19+00:00",
+      "url": "https://lithub.com/lonnie-johnson-and-eddie-lang-the-iconic-duo-of-1920s-blues-and-jazz-guitar/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/11/objects-of-desire-by-celia-paul-review-an-artist-takes-stock-in-venice",
+      "title": "Objects of Desire by Celia Paul review – an artist takes stock in Venice",
+      "source": "Guardian Books",
+      "date": "2026-12-11T07:00:51+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/11/objects-of-desire-by-celia-paul-review-an-artist-takes-stock-in-venice",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/a-new-way-of-feeling-alive-in-book-of-hours-artists-and-writers-reflect-on-our-uncertain-moment-297529",
+      "title": "A new way of feeling alive: in Book of Hours, artists and writers reflect on our uncertain moment",
+      "source": "The Conversation",
+      "date": "2026-12-11T00:11:20+00:00",
+      "url": "https://theconversation.com/a-new-way-of-feeling-alive-in-book-of-hours-artists-and-writers-reflect-on-our-uncertain-moment-297529",
+      "category": "Author news",
+      "art": "authors"
+    },
+    {
+      "id": "https://theconversation.com/friday-essay-remembering-ballandella-a-child-kidnapped-away-by-a-conquering-white-hero-297396",
+      "title": "Friday essay: remembering Ballandella, a child ‘kidnapped away’ by a conquering white hero",
+      "source": "The Conversation",
+      "date": "2026-12-10T19:06:32+00:00",
+      "url": "https://theconversation.com/friday-essay-remembering-ballandella-a-child-kidnapped-away-by-a-conquering-white-hero-297396",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-10-2026/",
+      "title": "Book Riot’s Deals of the Day for December 10, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-10T16:56:38+00:00",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-10-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/10/nx-s1-6060307/secret-daughter-veronica-gonzalez-pena-review",
+      "title": "'Secret Daughter' is an intimate novel about a painful family past",
+      "source": "NPR Books",
+      "date": "2026-12-10T16:51:18+00:00",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6060307/secret-daughter-veronica-gonzalez-pena-review",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/10/nx-s1-6071618/how-evangelical-pop-culture-defines-what-it-means-to-be-a-white-christian-woman",
+      "title": "How Evangelical pop culture defines what it means to be a white Christian woman",
+      "source": "NPR Books",
+      "date": "2026-12-10T15:14:06+00:00",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6071618/how-evangelical-pop-culture-defines-what-it-means-to-be-a-white-christian-woman",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/10/sylvia-plath-on-writing-edited-by-maura-dooley-audiobook-review-essential-insights",
+      "title": "Sylvia Plath on Writing edited by Maura Dooley audiobook review – essential insights",
+      "source": "Guardian Books",
+      "date": "2026-12-10T15:00:30+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/10/sylvia-plath-on-writing-edited-by-maura-dooley-audiobook-review-essential-insights",
+      "category": "Books & culture",
+      "art": "audiobooks"
+    },
     {
       "id": "https://bookriot.com/december-2026-book-releases-video/",
       "title": "9 Exciting December 2026 Book Releases You Won’t Want to Miss",
@@ -341,6 +603,15 @@
       "art": "new-releases"
     },
     {
+      "id": "https://www.theguardian.com/books/2026/dec/08/in-romes-long-shadow-by-jamie-gianoutsos-review-the-surprising-afterlife-of-an-empire",
+      "title": "In Rome’s Long Shadow by Jamie Gianoutsos review – the surprising afterlife of an empire",
+      "source": "Guardian Books",
+      "date": "2026-12-08T09:00:55+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/08/in-romes-long-shadow-by-jamie-gianoutsos-review-the-surprising-afterlife-of-an-empire",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
       "id": "https://www.theguardian.com/books/2026/dec/08/arendal-by-karl-ove-knausgard-review-a-tantalising-addition-to-the-morning-star-series",
       "title": "Arendal by Karl Ove Knausgård review – a tantalising addition to the Morning Star series",
       "source": "Guardian Books",
@@ -364,6 +635,24 @@
       "source": "The Conversation",
       "date": "2026-12-07T19:11:51+00:00",
       "url": "https://theconversation.com/evan-gershkovichs-memoir-condemns-laughs-and-humanises-life-in-putins-prisons-295746",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/07/high-tide-by-livia-franchini-review-a-90s-art-scene-noir-that-pays-tribute-to-literary-titans",
+      "title": "High Tide by Livia Franchini review – a 90s art-scene noir that pays tribute to literary titans",
+      "source": "Guardian Books",
+      "date": "2026-12-07T09:00:19+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/07/high-tide-by-livia-franchini-review-a-90s-art-scene-noir-that-pays-tribute-to-literary-titans",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear",
+      "title": "Magnifica Humanitas by Pope Leo review – an urgent message on AI that everyone should hear",
+      "source": "Guardian Books",
+      "date": "2026-12-07T07:00:18+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear",
       "category": "Books & culture",
       "art": "literary-news"
     },
@@ -751,6 +1040,15 @@
       "source": "Guardian Books",
       "date": "2026-11-05T12:30:23+00:00",
       "url": "https://www.theguardian.com/books/2026/nov/05/where-to-start-with-john-berger",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/nov/02/pay-attention-by-laura-kuenssberg-review-a-bbc-reporters-howl-of-frustration",
+      "title": "Pay Attention by Laura Kuenssberg review – a BBC reporter’s howl of frustration",
+      "source": "Guardian Books",
+      "date": "2026-11-02T07:00:35+00:00",
+      "url": "https://www.theguardian.com/books/2026/nov/02/pay-attention-by-laura-kuenssberg-review-a-bbc-reporters-howl-of-frustration",
       "category": "Books & culture",
       "art": "literary-news"
     },
