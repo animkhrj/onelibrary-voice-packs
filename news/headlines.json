@@ -1,40 +1,75 @@
 {
   "version": 1,
-  "generated": "2026-12-11T23:32:01.532272+00:00",
+  "generated": "2026-12-12T22:13:04.628914+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-11T23:32:01.532272+00:00"
+      "checked": "2026-12-12T22:13:04.628914+00:00"
     },
     "Guardian Books": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-11T23:32:01.532272+00:00"
+      "checked": "2026-12-12T22:13:04.628914+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-11T23:32:01.532272+00:00"
+      "checked": "2026-12-12T22:13:04.628914+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-11T23:32:01.532272+00:00"
+      "checked": "2026-12-12T22:13:04.628914+00:00"
     },
     "Global Voices": {
-      "ok": false,
-      "count": 0,
-      "checked": "2026-12-11T23:32:01.532272+00:00",
-      "error": "URLError"
+      "ok": true,
+      "count": 2,
+      "checked": "2026-12-12T22:13:04.628914+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-11T23:32:01.532272+00:00"
+      "checked": "2026-12-12T22:13:04.628914+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://www.npr.org/2026/12/12/nx-s1-6070866/george-getschow-of-the-larry-mcmurtry-literary-center-on-lonesome-dove",
+      "title": "George Getschow of the Larry McMurtry Literary Center on 'Lonesome Dove'",
+      "source": "NPR Books",
+      "date": "2026-12-12T12:40:33+00:00",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6070866/george-getschow-of-the-larry-mcmurtry-literary-center-on-lonesome-dove",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/lit-hub-weekly-december-7-11-2026/",
+      "title": "Lit Hub Weekly: December 7 – 11, 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-12T11:30:03+00:00",
+      "url": "https://lithub.com/lit-hub-weekly-december-7-11-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-12-2026/",
+      "title": "Book Riot’s Deals of the Day for December 12, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-12T11:00:00+00:00",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-12-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/12/want-to-read-the-next-big-thing-the-indie-trailblazers-publishing-the-most-exciting-new-writers",
+      "title": "Want to read the next big thing? The indie trailblazers publishing the most exciting new writers",
+      "source": "Guardian Books",
+      "date": "2026-12-12T09:00:30+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/12/want-to-read-the-next-big-thing-the-indie-trailblazers-publishing-the-most-exciting-new-writers",
+      "category": "Author news",
+      "art": "authors"
+    },
     {
       "id": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
       "title": "Sports romance is scoring big right now — and real-life teams are trying to cash in",
@@ -1058,15 +1093,6 @@
       "source": "Guardian Books",
       "date": "2026-10-31T09:00:39+00:00",
       "url": "https://www.theguardian.com/books/2026/oct/31/being-hated-is-very-bracing-helen-garner-on-surviving-three-marriages-and-being-called-a-rotten-feminist",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://globalvoices.org/2026/10/13/poetry-book-promotes-chabacano-asias-only-spanish-based-creole-language/",
-      "title": "Poetry book promotes Chabacano, Asia’s only Spanish-based creole language",
-      "source": "Global Voices",
-      "date": "2026-10-13T07:48:55+00:00",
-      "url": "https://globalvoices.org/2026/10/13/poetry-book-promotes-chabacano-asias-only-spanish-based-creole-language/",
       "category": "Books & culture",
       "art": "literary-news"
     }
