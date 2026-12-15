@@ -1,39 +1,219 @@
 {
   "version": 1,
-  "generated": "2026-12-13T21:39:11.511208+00:00",
+  "generated": "2026-12-15T01:46:28.298220+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-13T21:39:11.511208+00:00"
+      "checked": "2026-12-15T01:46:28.298220+00:00"
     },
     "Guardian Books": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-13T21:39:11.511208+00:00"
+      "checked": "2026-12-15T01:46:28.298220+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-13T21:39:11.511208+00:00"
+      "checked": "2026-12-15T01:46:28.298220+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-13T21:39:11.511208+00:00"
+      "checked": "2026-12-15T01:46:28.298220+00:00"
     },
     "Global Voices": {
       "ok": true,
       "count": 2,
-      "checked": "2026-12-13T21:39:11.511208+00:00"
+      "checked": "2026-12-15T01:46:28.298220+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-13T21:39:11.511208+00:00"
+      "checked": "2026-12-15T01:46:28.298220+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://theconversation.com/from-tim-winton-to-fiona-stanley-writers-rally-for-scott-reef-297991",
+      "title": "From Tim Winton to Fiona Stanley, writers rally for Scott Reef",
+      "source": "The Conversation",
+      "date": "2026-12-15T01:16:08+00:00",
+      "url": "https://theconversation.com/from-tim-winton-to-fiona-stanley-writers-rally-for-scott-reef-297991",
+      "category": "Author news",
+      "art": "authors"
+    },
+    {
+      "id": "https://theconversation.com/emergency-medicine-is-in-crisis-a-doctors-memoir-reveals-the-human-cost-296834",
+      "title": "Emergency medicine is in crisis – a doctor’s memoir reveals the human cost",
+      "source": "The Conversation",
+      "date": "2026-12-14T18:55:46+00:00",
+      "url": "https://theconversation.com/emergency-medicine-is-in-crisis-a-doctors-memoir-reveals-the-human-cost-296834",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/meta-is-destroying-books-to-train-ai/",
+      "title": "Meta is Destroying Books to Train AI",
+      "source": "Book Riot",
+      "date": "2026-12-14T15:20:17+00:00",
+      "url": "https://bookriot.com/meta-is-destroying-books-to-train-ai/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/gifts-for-book-lovers-video/",
+      "title": "13 Best Gifts for Book Lovers That Aren’t Books – Video",
+      "source": "Book Riot",
+      "date": "2026-12-14T14:06:56+00:00",
+      "url": "https://bookriot.com/gifts-for-book-lovers-video/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-14-2026/",
+      "title": "Book Riot’s Deals of the Day for December 14, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-14T14:00:00+00:00",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-14-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/lit-hub-daily-december-14-2026/",
+      "title": "Lit Hub Daily: December 14, 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-14T11:30:00+00:00",
+      "url": "https://lithub.com/lit-hub-daily-december-14-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/best-fiction-of-thecentury-so-far-bipoc-edition/",
+      "title": "The Best Fiction of the Century (So Far), BIPOC Edition",
+      "source": "Book Riot",
+      "date": "2026-12-14T11:10:00+00:00",
+      "url": "https://bookriot.com/best-fiction-of-thecentury-so-far-bipoc-edition/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/your-favorite-books-of-the-2026-read-harder-challenge/",
+      "title": "Your Favorite Books of the 2026 Read Harder Challenge",
+      "source": "Book Riot",
+      "date": "2026-12-14T11:03:00+00:00",
+      "url": "https://bookriot.com/your-favorite-books-of-the-2026-read-harder-challenge/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/short-mystery-thriller-books-2026/",
+      "title": "Don’t Give Up!: Short Mystery/Thriller Books to Help Complete Your 2026 Reading Goal",
+      "source": "Book Riot",
+      "date": "2026-12-14T11:02:00+00:00",
+      "url": "https://bookriot.com/short-mystery-thriller-books-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/under-the-radar-indie-romances-2026/",
+      "title": "Under-the-Radar Indie Romances of 2026 That You Might Have Missed",
+      "source": "Book Riot",
+      "date": "2026-12-14T11:01:00+00:00",
+      "url": "https://bookriot.com/under-the-radar-indie-romances-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/this-is-really-our-prologue/",
+      "title": "📚This is really our prologue",
+      "source": "Book Riot",
+      "date": "2026-12-14T10:30:00+00:00",
+      "url": "https://bookriot.com/this-is-really-our-prologue/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/reality-tv-romance-books/",
+      "title": "Lights, Camera, Action: Reality TV Romance Books",
+      "source": "Book Riot",
+      "date": "2026-12-14T10:00:00+00:00",
+      "url": "https://bookriot.com/reality-tv-romance-books/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/the-50-biggest-literary-news-stories-of-2026/",
+      "title": "The 50 Biggest Literary News Stories of 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-14T09:00:19+00:00",
+      "url": "https://lithub.com/the-50-biggest-literary-news-stories-of-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/the-best-reviewed-fiction-of-2026/",
+      "title": "The Best Reviewed Fiction of 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-14T08:58:39+00:00",
+      "url": "https://lithub.com/the-best-reviewed-fiction-of-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/what-dr-seusss-the-grinch-tells-us-about-the-meaning-of-christmas/",
+      "title": "What Dr. Seuss’s the Grinch Tells Us About the Meaning of Christmas",
+      "source": "Literary Hub",
+      "date": "2026-12-14T08:50:30+00:00",
+      "url": "https://lithub.com/what-dr-seusss-the-grinch-tells-us-about-the-meaning-of-christmas/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/how-the-food-of-the-philippines-helped-me-write-my-novel/",
+      "title": "How the Food of the Philippines Helped Me Write My Novel",
+      "source": "Literary Hub",
+      "date": "2026-12-14T08:45:43+00:00",
+      "url": "https://lithub.com/how-the-food-of-the-philippines-helped-me-write-my-novel/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/interview-with-a-bookstore-athenaeum-boekhandel/",
+      "title": "Interview With a Bookstore: Athenaeum Boekhandel",
+      "source": "Literary Hub",
+      "date": "2026-12-14T08:35:41+00:00",
+      "url": "https://lithub.com/interview-with-a-bookstore-athenaeum-boekhandel/",
+      "category": "Author news",
+      "art": "authors"
+    },
+    {
+      "id": "https://lithub.com/this-week-in-literary-history-norman-mailer-headbutts-gore-vidal-at-the-dick-cavett-show/",
+      "title": "This Week in Literary History: Norman Mailer Headbutts Gore Vidal at The Dick Cavett Show",
+      "source": "Literary Hub",
+      "date": "2026-12-14T08:15:36+00:00",
+      "url": "https://lithub.com/this-week-in-literary-history-norman-mailer-headbutts-gore-vidal-at-the-dick-cavett-show/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/four-poems-by-colin-drohan/",
+      "title": "Four Poems by Colin Drohan",
+      "source": "Literary Hub",
+      "date": "2026-12-14T08:10:48+00:00",
+      "url": "https://lithub.com/four-poems-by-colin-drohan/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/14/the-comets-by-eoin-mcnamee-review-powerful-tales-from-northern-ireland",
+      "title": "The Comets by Eoin McNamee review – powerful tales from Northern Ireland",
+      "source": "Guardian Books",
+      "date": "2026-12-14T07:00:27+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/14/the-comets-by-eoin-mcnamee-review-powerful-tales-from-northern-ireland",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
     {
       "id": "https://www.theguardian.com/books/picture/2026/dec/13/tom-gauld-on-the-readers-guide-to-prepping-for-an-emergency-cartoon",
       "title": "Tom Gauld on the reader’s guide to prepping for an emergency – cartoon",
