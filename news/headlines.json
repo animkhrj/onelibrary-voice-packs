@@ -1,39 +1,237 @@
 {
   "version": 1,
-  "generated": "2026-12-15T01:46:28.298220+00:00",
+  "generated": "2026-12-16T02:20:45.140914+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-15T01:46:28.298220+00:00"
+      "checked": "2026-12-16T02:20:45.140914+00:00"
     },
     "Guardian Books": {
       "ok": true,
-      "count": 25,
-      "checked": "2026-12-15T01:46:28.298220+00:00"
+      "count": 26,
+      "checked": "2026-12-16T02:20:45.140914+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-15T01:46:28.298220+00:00"
+      "checked": "2026-12-16T02:20:45.140914+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-15T01:46:28.298220+00:00"
+      "checked": "2026-12-16T02:20:45.140914+00:00"
     },
     "Global Voices": {
       "ok": true,
       "count": 2,
-      "checked": "2026-12-15T01:46:28.298220+00:00"
+      "checked": "2026-12-16T02:20:45.140914+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-15T01:46:28.298220+00:00"
+      "checked": "2026-12-16T02:20:45.140914+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://www.npr.org/2026/12/15/nx-s1-6019645/rabbit-rabbit-will-she-be-her-own-happily-ever-after",
+      "title": "In 'Rabbit Rabbit,' what if a woman is her own happily ever after?",
+      "source": "NPR Books",
+      "date": "2026-12-15T23:57:03+00:00",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6019645/rabbit-rabbit-will-she-be-her-own-happily-ever-after",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/national-book-critics-circle-longlist-for-biography-2026/",
+      "title": "The National Book Critics Circle Longlist for Biography",
+      "source": "Book Riot",
+      "date": "2026-12-15T20:40:17+00:00",
+      "url": "https://bookriot.com/national-book-critics-circle-longlist-for-biography-2026/",
+      "category": "Awards",
+      "art": "awards"
+    },
+    {
+      "id": "https://bookriot.com/national-book-critics-circle-longlist-for-fiction/",
+      "title": "The National Book Critics Circle Longlist for Fiction",
+      "source": "Book Riot",
+      "date": "2026-12-15T19:36:23+00:00",
+      "url": "https://bookriot.com/national-book-critics-circle-longlist-for-fiction/",
+      "category": "Awards",
+      "art": "awards"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+      "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+      "source": "NPR Books",
+      "date": "2026-12-15T19:10:20+00:00",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/australian-poetry-classics-gwen-harwoods-in-the-park-captures-one-moment-in-a-multitude-287870",
+      "title": "Australian poetry classics: Gwen Harwood’s In the Park captures one moment in a multitude",
+      "source": "The Conversation",
+      "date": "2026-12-15T19:05:00+00:00",
+      "url": "https://theconversation.com/australian-poetry-classics-gwen-harwoods-in-the-park-captures-one-moment-in-a-multitude-287870",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/national-book-critics-circle-longlist-for-criticism-2026/",
+      "title": "The National Book Critics Circle Longlist for Criticism",
+      "source": "Book Riot",
+      "date": "2026-12-15T18:13:37+00:00",
+      "url": "https://bookriot.com/national-book-critics-circle-longlist-for-criticism-2026/",
+      "category": "Awards",
+      "art": "awards"
+    },
+    {
+      "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-15-2026/",
+      "title": "Book Riot’s Deals of the Day for December 15, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-15T14:00:00+00:00",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-15-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/lit-hub-daily-december-15-2026/",
+      "title": "Lit Hub Daily: December 15, 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-15T11:30:43+00:00",
+      "url": "https://lithub.com/lit-hub-daily-december-15-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/the-national-book-critics-circle-longlist-for-autobiography-2026/",
+      "title": "The National Book Critics Circle Longlist for Autobiography",
+      "source": "Book Riot",
+      "date": "2026-12-15T11:23:01+00:00",
+      "url": "https://bookriot.com/the-national-book-critics-circle-longlist-for-autobiography-2026/",
+      "category": "Awards",
+      "art": "awards"
+    },
+    {
+      "id": "https://bookriot.com/whats-your-favorite-queer-book-of-2026-survey/",
+      "title": "What’s Your Favorite Queer Book of 2026? (Survey)",
+      "source": "Book Riot",
+      "date": "2026-12-15T11:05:00+00:00",
+      "url": "https://bookriot.com/whats-your-favorite-queer-book-of-2026-survey/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/the-most-popular-books-in-public-libraries-in-2026/",
+      "title": "The Most Popular Books in Public Libraries in 2026",
+      "source": "Book Riot",
+      "date": "2026-12-15T11:01:00+00:00",
+      "url": "https://bookriot.com/the-most-popular-books-in-public-libraries-in-2026/",
+      "category": "Publishing",
+      "art": "publishing"
+    },
+    {
+      "id": "https://bookriot.com/cozy-sci-fi-and-fantasy-books-2026/",
+      "title": "The Best Cozy Sci-Fi and Fantasy Books You Might’ve Missed in 2026",
+      "source": "Book Riot",
+      "date": "2026-12-15T11:00:00+00:00",
+      "url": "https://bookriot.com/cozy-sci-fi-and-fantasy-books-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/ripped-off-to-expedite-the-process/",
+      "title": "📚 Ripped off to expedite the process",
+      "source": "Book Riot",
+      "date": "2026-12-15T10:30:00+00:00",
+      "url": "https://bookriot.com/ripped-off-to-expedite-the-process/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/books-by-indigenous-queer-writers/",
+      "title": "All I Do is Read Work by Indigenous Queer Writers",
+      "source": "Book Riot",
+      "date": "2026-12-15T10:00:00+00:00",
+      "url": "https://bookriot.com/books-by-indigenous-queer-writers/",
+      "category": "Author news",
+      "art": "authors"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/15/afternoon-hours-of-a-hermit-by-patrick-cottrell-review-grief-gender-and-the-search-for-self-knowledge",
+      "title": "Afternoon Hours of a Hermit by Patrick Cottrell review – grief, gender and the search for self-knowledge",
+      "source": "Guardian Books",
+      "date": "2026-12-15T09:00:17+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/15/afternoon-hours-of-a-hermit-by-patrick-cottrell-review-grief-gender-and-the-search-for-self-knowledge",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/the-34-best-old-books-we-read-in-2026/",
+      "title": "The 34 Best (Old) Books We Read in 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-15T09:00:00+00:00",
+      "url": "https://lithub.com/the-34-best-old-books-we-read-in-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/the-best-reviewed-nonfiction-of-2026/",
+      "title": "The Best Reviewed Nonfiction of 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-15T08:55:43+00:00",
+      "url": "https://lithub.com/the-best-reviewed-nonfiction-of-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/the-bible-is-already-queer/",
+      "title": "The Bible is Already Queer",
+      "source": "Literary Hub",
+      "date": "2026-12-15T08:50:24+00:00",
+      "url": "https://lithub.com/the-bible-is-already-queer/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/the-primal-fantasy-of-the-shapeshifter/",
+      "title": "The Primal Fantasy of the Shapeshifter",
+      "source": "Literary Hub",
+      "date": "2026-12-15T08:40:26+00:00",
+      "url": "https://lithub.com/the-primal-fantasy-of-the-shapeshifter/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/tareq-baconi-on-imagining-palestinian-liberation/",
+      "title": "Tareq Baconi on Imagining Palestinian Liberation",
+      "source": "Literary Hub",
+      "date": "2026-12-15T08:30:34+00:00",
+      "url": "https://lithub.com/tareq-baconi-on-imagining-palestinian-liberation/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/on-the-importance-of-survivor-centered-approaches-to-fight-gender-based-violence/",
+      "title": "On the Importance of Survivor-Centered Approaches to Fight Gender-Based Violence",
+      "source": "Literary Hub",
+      "date": "2026-12-15T08:20:43+00:00",
+      "url": "https://lithub.com/on-the-importance-of-survivor-centered-approaches-to-fight-gender-based-violence/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/15/embargo-by-philip-delves-broughton-what-can-we-learn-from-the-70s-oil-shock",
+      "title": "Embargo by Philip Delves Broughton – what can we learn from the 70s oil shock?",
+      "source": "Guardian Books",
+      "date": "2026-12-15T07:00:15+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/15/embargo-by-philip-delves-broughton-what-can-we-learn-from-the-70s-oil-shock",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
     {
       "id": "https://theconversation.com/from-tim-winton-to-fiona-stanley-writers-rally-for-scott-reef-297991",
       "title": "From Tim Winton to Fiona Stanley, writers rally for Scott Reef",
