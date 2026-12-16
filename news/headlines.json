@@ -1,39 +1,183 @@
 {
   "version": 1,
-  "generated": "2026-12-16T02:20:45.140914+00:00",
+  "generated": "2026-12-16T17:15:22.645051+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-16T02:20:45.140914+00:00"
+      "checked": "2026-12-16T17:15:22.645051+00:00"
     },
     "Guardian Books": {
       "ok": true,
       "count": 26,
-      "checked": "2026-12-16T02:20:45.140914+00:00"
+      "checked": "2026-12-16T17:15:22.645051+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-16T02:20:45.140914+00:00"
+      "checked": "2026-12-16T17:15:22.645051+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-16T02:20:45.140914+00:00"
+      "checked": "2026-12-16T17:15:22.645051+00:00"
     },
     "Global Voices": {
       "ok": true,
       "count": 2,
-      "checked": "2026-12-16T02:20:45.140914+00:00"
+      "checked": "2026-12-16T17:15:22.645051+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-16T02:20:45.140914+00:00"
+      "checked": "2026-12-16T17:15:22.645051+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-16-2026/",
+      "title": "Book Riot’s Deals of the Day for December 16, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-16T16:09:55+00:00",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-16-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/16/nx-s1-6044791/nonfiction-biographies-memoirs",
+      "title": "Love a true story? Catch up on this year's nonfiction",
+      "source": "NPR Books",
+      "date": "2026-12-16T13:36:32+00:00",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6044791/nonfiction-biographies-memoirs",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/lit-hub-daily-december-16-2026/",
+      "title": "Lit Hub Daily: December 16, 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-16T11:30:37+00:00",
+      "url": "https://lithub.com/lit-hub-daily-december-16-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/completed-romance-manga-and-manhwa-series/",
+      "title": "Check Out The Best Completed Romance Manga and Manhwa Series",
+      "source": "Book Riot",
+      "date": "2026-12-16T11:02:00+00:00",
+      "url": "https://bookriot.com/completed-romance-manga-and-manhwa-series/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/epistolary-mysteries-and-thriller-audiobooks/",
+      "title": "These Modern Epistolary Crime Reads are Great on Audio",
+      "source": "Book Riot",
+      "date": "2026-12-16T11:01:00+00:00",
+      "url": "https://bookriot.com/epistolary-mysteries-and-thriller-audiobooks/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/new-ya-book-releases-for-december-16-2026/",
+      "title": "A Dark Game of Cat and Mouse, A Dude Ranch Romance, and More New YA Book Releases for December 16, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-16T11:00:00+00:00",
+      "url": "https://bookriot.com/new-ya-book-releases-for-december-16-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/tentpole-literary-adaptations/",
+      "title": "📚 Tentpole literary adaptations",
+      "source": "Book Riot",
+      "date": "2026-12-16T10:30:00+00:00",
+      "url": "https://bookriot.com/tentpole-literary-adaptations/",
+      "category": "Adaptations",
+      "art": "adaptations"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/16/nx-s1-5980418/former-mob-member-discusses-new-book-on-american-mafia",
+      "title": "Former mob member discusses new book on American mafia",
+      "source": "NPR Books",
+      "date": "2026-12-16T09:05:38+00:00",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-5980418/former-mob-member-discusses-new-book-on-american-mafia",
+      "category": "New releases",
+      "art": "new-releases"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/16/this-is-what-happens-when-women-read-by-julianna-glasse-review-the-evangelical-who-swapped-the-bible-for-de-beauvoir",
+      "title": "This Is What Happens When Women Read by Julianna Glasse review – the evangelical who swapped the Bible for De Beauvoir",
+      "source": "Guardian Books",
+      "date": "2026-12-16T09:00:33+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/16/this-is-what-happens-when-women-read-by-julianna-glasse-review-the-evangelical-who-swapped-the-bible-for-de-beauvoir",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/the-most-scathing-book-reviews-of-2026/",
+      "title": "The Most Scathing Book Reviews of 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-16T09:00:14+00:00",
+      "url": "https://lithub.com/the-most-scathing-book-reviews-of-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/what-its-like-to-find-the-true-south-pole/",
+      "title": "What It‘s Like to Find the True South Pole",
+      "source": "Literary Hub",
+      "date": "2026-12-16T08:55:16+00:00",
+      "url": "https://lithub.com/what-its-like-to-find-the-true-south-pole/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/what-the-archive-reveals-about-the-lover/",
+      "title": "What the Archive Reveals about The Lover",
+      "source": "Literary Hub",
+      "date": "2026-12-16T08:50:40+00:00",
+      "url": "https://lithub.com/what-the-archive-reveals-about-the-lover/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/the-weekend-winston-churchill-learned-of-the-attack-on-pearl-harbor/",
+      "title": "The Weekend Winston Churchill Learned of the Attack on Pearl Harbor",
+      "source": "Literary Hub",
+      "date": "2026-12-16T08:40:14+00:00",
+      "url": "https://lithub.com/the-weekend-winston-churchill-learned-of-the-attack-on-pearl-harbor/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/lipstick-a-poem-by-aseel-a-salama/",
+      "title": "“Lipstick,” a Poem by Aseel A. Salama",
+      "source": "Literary Hub",
+      "date": "2026-12-16T08:20:03+00:00",
+      "url": "https://lithub.com/lipstick-a-poem-by-aseel-a-salama/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/nick-abadzis-on-writing-a-graphic-memoir-of-marriage-race-and-family/",
+      "title": "Nick Abadzis on Writing a Graphic Memoir of Marriage, Race and Family",
+      "source": "Literary Hub",
+      "date": "2026-12-16T08:10:25+00:00",
+      "url": "https://lithub.com/nick-abadzis-on-writing-a-graphic-memoir-of-marriage-race-and-family/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/16/virtue-and-rosalind-by-anne-serre-review-thrilling-novel-of-dream-like-associations",
+      "title": "Virtue and Rosalind by Anne Serre review – thrilling novel of dream-like associations",
+      "source": "Guardian Books",
+      "date": "2026-12-16T07:00:32+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/16/virtue-and-rosalind-by-anne-serre-review-thrilling-novel-of-dream-like-associations",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
     {
       "id": "https://www.npr.org/2026/12/15/nx-s1-6019645/rabbit-rabbit-will-she-be-her-own-happily-ever-after",
       "title": "In 'Rabbit Rabbit,' what if a woman is her own happily ever after?",
