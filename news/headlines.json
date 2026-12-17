@@ -1,39 +1,273 @@
 {
   "version": 1,
-  "generated": "2026-12-16T17:15:22.645051+00:00",
+  "generated": "2026-12-17T13:07:36.982284+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-16T17:15:22.645051+00:00"
+      "checked": "2026-12-17T13:07:36.982284+00:00"
     },
     "Guardian Books": {
       "ok": true,
       "count": 26,
-      "checked": "2026-12-16T17:15:22.645051+00:00"
+      "checked": "2026-12-17T13:07:36.982284+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-16T17:15:22.645051+00:00"
+      "checked": "2026-12-17T13:07:36.982284+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-16T17:15:22.645051+00:00"
+      "checked": "2026-12-17T13:07:36.982284+00:00"
     },
     "Global Voices": {
       "ok": true,
       "count": 2,
-      "checked": "2026-12-16T17:15:22.645051+00:00"
+      "checked": "2026-12-17T13:07:36.982284+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-16T17:15:22.645051+00:00"
+      "checked": "2026-12-17T13:07:36.982284+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+      "title": "How to stop trying to fix yourself and unlock contentment",
+      "source": "NPR Books",
+      "date": "2026-12-17T12:00:00+00:00",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/lit-hub-daily-december-17-2026/",
+      "title": "Lit Hub Daily: December 17, 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-17T11:30:33+00:00",
+      "url": "https://lithub.com/lit-hub-daily-december-17-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/cozy-winter-romances/",
+      "title": "Get Cozy With These Winter Romances",
+      "source": "Book Riot",
+      "date": "2026-12-17T11:10:00+00:00",
+      "url": "https://bookriot.com/cozy-winter-romances/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/short-sff-reads-to-meet-your-2026-reading-goal/",
+      "title": "Complete the Quest: Short SFF Reads to Meet Your 2026 Reading Goal",
+      "source": "Book Riot",
+      "date": "2026-12-17T11:02:00+00:00",
+      "url": "https://bookriot.com/short-sff-reads-to-meet-your-2026-reading-goal/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/winter-solstice-picture-books/",
+      "title": "Celebrate the Longest Night of the Year With These Winter Solstice Picture Books",
+      "source": "Book Riot",
+      "date": "2026-12-17T11:01:00+00:00",
+      "url": "https://bookriot.com/winter-solstice-picture-books/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/the-best-ya-books-of-2026/",
+      "title": "The Best YA Books of 2026 According to All The Lists",
+      "source": "Book Riot",
+      "date": "2026-12-17T11:00:00+00:00",
+      "url": "https://bookriot.com/the-best-ya-books-of-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/bestselling-books-december-17-2026/",
+      "title": "The Bestselling Books of the Week, According to All the Lists",
+      "source": "Book Riot",
+      "date": "2026-12-17T11:00:00+00:00",
+      "url": "https://bookriot.com/bestselling-books-december-17-2026/",
+      "category": "Bestsellers",
+      "art": "bestsellers"
+    },
+    {
+      "id": "https://bookriot.com/finest-books-published-in-english/",
+      "title": "📚 The finest books published in English",
+      "source": "Book Riot",
+      "date": "2026-12-17T10:30:00+00:00",
+      "url": "https://bookriot.com/finest-books-published-in-english/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/fairy-tale-retellings-and-reinventions/",
+      "title": "Fairy Tale Retellings and Reinventions",
+      "source": "Book Riot",
+      "date": "2026-12-17T10:00:00+00:00",
+      "url": "https://bookriot.com/fairy-tale-retellings-and-reinventions/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/the-ultimate-best-books-of-2026-list/",
+      "title": "The Ultimate Best Books of 2026 List",
+      "source": "Literary Hub",
+      "date": "2026-12-17T09:00:16+00:00",
+      "url": "https://lithub.com/the-ultimate-best-books-of-2026-list/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/the-10-best-book-reviews-of-2026/",
+      "title": "The 10 Best Book Reviews of 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-17T08:55:37+00:00",
+      "url": "https://lithub.com/the-10-best-book-reviews-of-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/learning-to-be-chinese-in-america-from-a-chinese-restaurant/",
+      "title": "Learning to Be Chinese in America From a Chinese Restaurant",
+      "source": "Literary Hub",
+      "date": "2026-12-17T08:40:24+00:00",
+      "url": "https://lithub.com/learning-to-be-chinese-in-america-from-a-chinese-restaurant/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/am-i-the-literary-asshole-for-thinking-books-make-bad-christmas-gifts/",
+      "title": "Am I the Literary Asshole for Thinking Books Make Bad Christmas Gifts?",
+      "source": "Literary Hub",
+      "date": "2026-12-17T08:20:17+00:00",
+      "url": "https://lithub.com/am-i-the-literary-asshole-for-thinking-books-make-bad-christmas-gifts/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/the-annotated-nightstand-what-amelia-ada-is-reading-now-and-next/",
+      "title": "The Annotated Nightstand: What Amelia Ada is Reading Now, and Next",
+      "source": "Literary Hub",
+      "date": "2026-12-17T08:15:33+00:00",
+      "url": "https://lithub.com/the-annotated-nightstand-what-amelia-ada-is-reading-now-and-next/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/the-independent-press-top-40-bestsellers-fiction-46/",
+      "title": "The Independent Press Top 40 Bestsellers: Fiction",
+      "source": "Literary Hub",
+      "date": "2026-12-17T08:06:11+00:00",
+      "url": "https://lithub.com/the-independent-press-top-40-bestsellers-fiction-46/",
+      "category": "Bestsellers",
+      "art": "bestsellers"
+    },
+    {
+      "id": "https://lithub.com/the-independent-press-top-40-bestsellers-nonfiction-46/",
+      "title": "The Independent Press Top 40 Bestsellers: Nonfiction",
+      "source": "Literary Hub",
+      "date": "2026-12-17T08:04:10+00:00",
+      "url": "https://lithub.com/the-independent-press-top-40-bestsellers-nonfiction-46/",
+      "category": "Bestsellers",
+      "art": "bestsellers"
+    },
+    {
+      "id": "https://lithub.com/nick-paumgarten-on-hockey-family-and-memory/",
+      "title": "Nick Paumgarten on Hockey, Family, and Memory",
+      "source": "Literary Hub",
+      "date": "2026-12-17T08:01:23+00:00",
+      "url": "https://lithub.com/nick-paumgarten-on-hockey-family-and-memory/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/music/2026/dec/17/music-sets-you-free-by-ryuichi-sakamoto-review-a-synth-pop-pioneers-testament",
+      "title": "Music Sets You Free by Ryuichi Sakamoto review – a synth pop pioneer’s testament",
+      "source": "Guardian Books",
+      "date": "2026-12-17T07:00:06+00:00",
+      "url": "https://www.theguardian.com/music/2026/dec/17/music-sets-you-free-by-ryuichi-sakamoto-review-a-synth-pop-pioneers-testament",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/14-writers-collaborated-on-a-new-kind-of-climate-story-heres-what-they-learned-298850",
+      "title": "14 writers collaborated on a new kind of climate story – here’s what they learned",
+      "source": "The Conversation",
+      "date": "2026-12-16T22:12:07+00:00",
+      "url": "https://theconversation.com/14-writers-collaborated-on-a-new-kind-of-climate-story-heres-what-they-learned-298850",
+      "category": "Author news",
+      "art": "authors"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+      "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
+      "source": "NPR Books",
+      "date": "2026-12-16T20:51:51+00:00",
+      "url": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+      "category": "Books & culture",
+      "art": "interviews"
+    },
+    {
+      "id": "https://bookriot.com/the-national-book-critics-circle-longlist-for-nonfiction-2026/",
+      "title": "The National Book Critics Circle Longlist for Nonfiction 2026",
+      "source": "Book Riot",
+      "date": "2026-12-16T19:30:53+00:00",
+      "url": "https://bookriot.com/the-national-book-critics-circle-longlist-for-nonfiction-2026/",
+      "category": "Awards",
+      "art": "awards"
+    },
+    {
+      "id": "https://theconversation.com/australia-has-lost-more-than-120-local-news-outlets-since-covid-heres-why-that-matters-296471",
+      "title": "Australia has lost more than 120 local news outlets since COVID. Here’s why that matters",
+      "source": "The Conversation",
+      "date": "2026-12-16T19:09:25+00:00",
+      "url": "https://theconversation.com/australia-has-lost-more-than-120-local-news-outlets-since-covid-heres-why-that-matters-296471",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
+      "title": "Meta planned to scan and destroy books to train AI systems, documents show",
+      "source": "Guardian Books",
+      "date": "2026-12-16T18:39:55+00:00",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/sick-readers-guide-video/",
+      "title": "The Reader’s Guide to Being Sick",
+      "source": "Book Riot",
+      "date": "2026-12-16T17:58:05+00:00",
+      "url": "https://bookriot.com/sick-readers-guide-video/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/downtown-manhattan-is-getting-a-new-bookstore-bar-and-cafe-for-literary-leftists/",
+      "title": "Downtown Manhattan is getting a new bookstore, bar, and cafe for literary leftists.",
+      "source": "Literary Hub",
+      "date": "2026-12-16T17:05:44+00:00",
+      "url": "https://lithub.com/downtown-manhattan-is-getting-a-new-bookstore-bar-and-cafe-for-literary-leftists/",
+      "category": "Publishing",
+      "art": "publishing"
+    },
+    {
+      "id": "https://bookriot.com/the-national-book-critics-circle-longlist-for-poetry-2/",
+      "title": "The National Book Critics Circle Longlist for Poetry",
+      "source": "Book Riot",
+      "date": "2026-12-16T17:04:13+00:00",
+      "url": "https://bookriot.com/the-national-book-critics-circle-longlist-for-poetry-2/",
+      "category": "Awards",
+      "art": "awards"
+    },
     {
       "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-16-2026/",
       "title": "Book Riot’s Deals of the Day for December 16, 2026",
@@ -935,15 +1169,6 @@
       "art": "literary-news"
     },
     {
-      "id": "https://bookriot.com/bestselling-books-december-10-2026/",
-      "title": "The Bestselling Books of the Week, According to All the Lists",
-      "source": "Book Riot",
-      "date": "2026-12-10T11:05:00+00:00",
-      "url": "https://bookriot.com/bestselling-books-december-10-2026/",
-      "category": "Bestsellers",
-      "art": "bestsellers"
-    },
-    {
       "id": "https://bookriot.com/best-latine-books-2026/",
       "title": "New Latine Books Out This Month + the Best Latine Books of 2026",
       "source": "Book Riot",
@@ -1068,24 +1293,6 @@
       "url": "https://lithub.com/krys-malcolm-belc-on-queer-domestic-life-youtube-chefs-and-what-i-made-for-dinner/",
       "category": "Books & culture",
       "art": "literary-news"
-    },
-    {
-      "id": "https://lithub.com/the-independent-press-top-40-bestsellers-fiction-45/",
-      "title": "The Independent Press Top 40 Bestsellers: Fiction",
-      "source": "Literary Hub",
-      "date": "2026-12-10T08:07:20+00:00",
-      "url": "https://lithub.com/the-independent-press-top-40-bestsellers-fiction-45/",
-      "category": "Bestsellers",
-      "art": "bestsellers"
-    },
-    {
-      "id": "https://lithub.com/the-independent-press-top-40-bestsellers-nonfiction-45/",
-      "title": "The Independent Press Top 40 Bestsellers: Nonfiction",
-      "source": "Literary Hub",
-      "date": "2026-12-10T08:05:19+00:00",
-      "url": "https://lithub.com/the-independent-press-top-40-bestsellers-nonfiction-45/",
-      "category": "Bestsellers",
-      "art": "bestsellers"
     },
     {
       "id": "https://lithub.com/rabbit-rabbit/",
