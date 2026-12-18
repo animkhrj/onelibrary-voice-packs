@@ -1,42 +1,258 @@
 {
   "version": 1,
-  "generated": "2026-12-17T13:07:36.982284+00:00",
+  "generated": "2026-12-18T12:47:07.304546+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-17T13:07:36.982284+00:00"
+      "checked": "2026-12-18T12:47:07.304546+00:00"
     },
     "Guardian Books": {
       "ok": true,
-      "count": 26,
-      "checked": "2026-12-17T13:07:36.982284+00:00"
+      "count": 24,
+      "checked": "2026-12-18T12:47:07.304546+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-17T13:07:36.982284+00:00"
+      "checked": "2026-12-18T12:47:07.304546+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-17T13:07:36.982284+00:00"
+      "checked": "2026-12-18T12:47:07.304546+00:00"
     },
     "Global Voices": {
       "ok": true,
       "count": 2,
-      "checked": "2026-12-17T13:07:36.982284+00:00"
+      "checked": "2026-12-18T12:47:07.304546+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-17T13:07:36.982284+00:00"
+      "checked": "2026-12-18T12:47:07.304546+00:00"
     }
   },
   "items": [
     {
+      "id": "https://www.theguardian.com/books/2026/dec/18/the-best-recent-and-thrillers-review-roundup",
+      "title": "The best recent crime and thrillers – review roundup",
+      "source": "Guardian Books",
+      "date": "2026-12-18T12:00:08+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/18/the-best-recent-and-thrillers-review-roundup",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/lit-hub-daily-december-18-2026/",
+      "title": "Lit Hub Daily: December 18, 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-18T11:30:33+00:00",
+      "url": "https://lithub.com/lit-hub-daily-december-18-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/12-book-censorship-posts-to-revisit-december-2026/",
+      "title": "12 Book Censorship Posts to Revisit: December 18, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-18T11:15:00+00:00",
+      "url": "https://bookriot.com/12-book-censorship-posts-to-revisit-december-2026/",
+      "category": "Publishing",
+      "art": "publishing"
+    },
+    {
+      "id": "https://bookriot.com/why-is-sonic-the-hedgehog-still-so-popular/",
+      "title": "Why Is Sonic The Hedgehog Still So Popular?",
+      "source": "Book Riot",
+      "date": "2026-12-18T11:10:00+00:00",
+      "url": "https://bookriot.com/why-is-sonic-the-hedgehog-still-so-popular/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/most-read-books-on-goodreads-december-18-2026/",
+      "title": "The Most Read Books on Goodreads This Week",
+      "source": "Book Riot",
+      "date": "2026-12-18T11:01:00+00:00",
+      "url": "https://bookriot.com/most-read-books-on-goodreads-december-18-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/drumroll-please/",
+      "title": "📚 Drumroll, please",
+      "source": "Book Riot",
+      "date": "2026-12-18T10:30:00+00:00",
+      "url": "https://bookriot.com/drumroll-please/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/18/elizabeth-gilbert-the-chaos-and-perversion-of-alice-in-wonderland-creeped-me-out",
+      "title": "Elizabeth Gilbert: ‘The chaos and perversion of Alice in Wonderland creeped me out’",
+      "source": "Guardian Books",
+      "date": "2026-12-18T10:00:04+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/18/elizabeth-gilbert-the-chaos-and-perversion-of-alice-in-wonderland-creeped-me-out",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/horror-books-in-translation-from-latin-america/",
+      "title": "6 Must-Read Horror Books in Translation From Latin America",
+      "source": "Book Riot",
+      "date": "2026-12-18T10:00:00+00:00",
+      "url": "https://bookriot.com/horror-books-in-translation-from-latin-america/",
+      "category": "Books & culture",
+      "art": "world-literature"
+    },
+    {
+      "id": "https://bookriot.com/unhinged-reading-resolution-ideas-for-2027/",
+      "title": "Unhinged Reading Resolution Ideas for 2027",
+      "source": "Book Riot",
+      "date": "2026-12-18T10:00:00+00:00",
+      "url": "https://bookriot.com/unhinged-reading-resolution-ideas-for-2027/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/best-backlist-books-2026/",
+      "title": "The Best Books We Read in 2026 (That Weren’t Published in 2026)",
+      "source": "Book Riot",
+      "date": "2026-12-18T10:00:00+00:00",
+      "url": "https://bookriot.com/best-backlist-books-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/18/nx-s1-5935519/author-sowmya-krishnamurthy-discusses-her-new-book-the-blueprint",
+      "title": "Author Sowmya Krishnamurthy discusses her new book 'The Blueprint'",
+      "source": "NPR Books",
+      "date": "2026-12-18T09:06:02+00:00",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-5935519/author-sowmya-krishnamurthy-discusses-her-new-book-the-blueprint",
+      "category": "New releases",
+      "art": "new-releases"
+    },
+    {
+      "id": "https://lithub.com/the-award-winning-novels-of-2026/",
+      "title": "The Award-Winning Novels of 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-18T09:00:57+00:00",
+      "url": "https://lithub.com/the-award-winning-novels-of-2026/",
+      "category": "Awards",
+      "art": "awards"
+    },
+    {
+      "id": "https://lithub.com/14-great-queer-books-from-2026/",
+      "title": "14 Great Queer Books from 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-18T08:50:05+00:00",
+      "url": "https://lithub.com/14-great-queer-books-from-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/five-great-parenting-books-that-go-beyond-how-to/",
+      "title": "Five Great Parenting Books That Go Beyond “How To”",
+      "source": "Literary Hub",
+      "date": "2026-12-18T08:45:09+00:00",
+      "url": "https://lithub.com/five-great-parenting-books-that-go-beyond-how-to/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/why-a-confederacy-of-dunces-remains-more-relevant-than-ever/",
+      "title": "Why A Confederacy of Dunces Remains More Relevant Than Ever",
+      "source": "Literary Hub",
+      "date": "2026-12-18T08:40:10+00:00",
+      "url": "https://lithub.com/why-a-confederacy-of-dunces-remains-more-relevant-than-ever/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/how-and-why-to-stay-grounded-when-making-art/",
+      "title": "How (and Why) to Stay Grounded When Making Art",
+      "source": "Literary Hub",
+      "date": "2026-12-18T08:30:14+00:00",
+      "url": "https://lithub.com/how-and-why-to-stay-grounded-when-making-art/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/how-do-you-write-a-book-about-a-movie/",
+      "title": "How Do You Write a Book About a Movie?",
+      "source": "Literary Hub",
+      "date": "2026-12-18T08:20:48+00:00",
+      "url": "https://lithub.com/how-do-you-write-a-book-about-a-movie/",
+      "category": "Adaptations",
+      "art": "adaptations"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/18/the-white-north-has-thy-bones-by-dorian-ravenscroft-review-this-gothic-novel-is-a-delight",
+      "title": "The White North Has Thy Bones by Dorian Ravenscroft review – this gothic novel is a delight",
+      "source": "Guardian Books",
+      "date": "2026-12-18T07:00:02+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/18/the-white-north-has-thy-bones-by-dorian-ravenscroft-review-this-gothic-novel-is-a-delight",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/two-australian-novels-excavate-historical-traumas-to-shed-light-on-our-difficult-present-296933",
+      "title": "Two Australian novels excavate historical traumas to shed light on our difficult present",
+      "source": "The Conversation",
+      "date": "2026-12-17T22:59:32+00:00",
+      "url": "https://theconversation.com/two-australian-novels-excavate-historical-traumas-to-shed-light-on-our-difficult-present-296933",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/these-were-the-most-popular-books-at-the-new-york-public-library-this-year/",
+      "title": "These were the most popular books at the New York Public Library this year.",
+      "source": "Literary Hub",
+      "date": "2026-12-17T20:05:54+00:00",
+      "url": "https://lithub.com/these-were-the-most-popular-books-at-the-new-york-public-library-this-year/",
+      "category": "Publishing",
+      "art": "publishing"
+    },
+    {
+      "id": "https://theconversation.com/friday-essay-the-victims-of-entertainments-bad-boys-are-finally-being-heard-296829",
+      "title": "Friday essay: the victims of entertainment’s ‘bad boys’ are finally being heard",
+      "source": "The Conversation",
+      "date": "2026-12-17T19:08:38+00:00",
+      "url": "https://theconversation.com/friday-essay-the-victims-of-entertainments-bad-boys-are-finally-being-heard-296829",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/most-popular-library-books-new-york-city-2026/",
+      "title": "The Most Popular Library Books in New York City for 2026",
+      "source": "Book Riot",
+      "date": "2026-12-17T17:02:53+00:00",
+      "url": "https://bookriot.com/most-popular-library-books-new-york-city-2026/",
+      "category": "Publishing",
+      "art": "publishing"
+    },
+    {
+      "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-17-2026/",
+      "title": "Book Riot’s Deals of the Day for December 17, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-17T16:10:50+00:00",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-17-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/17/the-winter-guest-by-sarah-moss-audiobook-review-a-festive-tale-of-reckless-confessions",
+      "title": "The Winter Guest by Sarah Moss audiobook review – a festive tale of reckless confessions",
+      "source": "Guardian Books",
+      "date": "2026-12-17T14:00:41+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/17/the-winter-guest-by-sarah-moss-audiobook-review-a-festive-tale-of-reckless-confessions",
+      "category": "Books & culture",
+      "art": "audiobooks"
+    },
+    {
       "id": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
-      "title": "How to stop trying to fix yourself and unlock contentment",
+      "title": "Forget the resolutions. 5 shifts to unlock joy",
       "source": "NPR Books",
       "date": "2026-12-17T12:00:00+00:00",
       "url": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
@@ -958,15 +1174,6 @@
       "source": "Literary Hub",
       "date": "2026-12-11T11:30:56+00:00",
       "url": "https://lithub.com/lit-hub-daily-december-11-2026/",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://bookriot.com/most-read-books-on-goodreads-december-11-2026/",
-      "title": "The Most Read Books on Goodreads This Week",
-      "source": "Book Riot",
-      "date": "2026-12-11T11:05:00+00:00",
-      "url": "https://bookriot.com/most-read-books-on-goodreads-december-11-2026/",
       "category": "Books & culture",
       "art": "literary-news"
     },
