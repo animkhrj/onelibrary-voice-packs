@@ -1,39 +1,120 @@
 {
   "version": 1,
-  "generated": "2026-12-18T12:47:07.304546+00:00",
+  "generated": "2026-12-19T12:09:41.433275+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-18T12:47:07.304546+00:00"
+      "checked": "2026-12-19T12:09:41.433275+00:00"
     },
     "Guardian Books": {
       "ok": true,
       "count": 24,
-      "checked": "2026-12-18T12:47:07.304546+00:00"
+      "checked": "2026-12-19T12:09:41.433275+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-18T12:47:07.304546+00:00"
+      "checked": "2026-12-19T12:09:41.433275+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-18T12:47:07.304546+00:00"
+      "checked": "2026-12-19T12:09:41.433275+00:00"
     },
     "Global Voices": {
       "ok": true,
       "count": 2,
-      "checked": "2026-12-18T12:47:07.304546+00:00"
+      "checked": "2026-12-19T12:09:41.433275+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-18T12:47:07.304546+00:00"
+      "checked": "2026-12-19T12:09:41.433275+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://www.npr.org/2026/12/19/nx-s1-5902248/picture-this-i-wonder-if-im-growing-raffi-jon-klassen",
+      "title": "Raffi's song 'I Wonder If I'm Growing' celebrates 50 years with a new kids' book",
+      "source": "NPR Books",
+      "date": "2026-12-19T12:00:00+00:00",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-5902248/picture-this-i-wonder-if-im-growing-raffi-jon-klassen",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/lit-hub-weekly-december-14-18-2026/",
+      "title": "Lit Hub Weekly: December 14 – 18, 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-19T11:30:50+00:00",
+      "url": "https://lithub.com/lit-hub-weekly-december-14-18-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-19-2026/",
+      "title": "Book Riot’s Deals of the Day for December 19, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-19T11:00:00+00:00",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-19-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/19/kink-wine-or-walking-which-of-the-new-book-clubs-is-right-for-you",
+      "title": "Kink, wine or walking: which of the new book clubs is right for you?",
+      "source": "Guardian Books",
+      "date": "2026-12-19T09:00:32+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/19/kink-wine-or-walking-which-of-the-new-book-clubs-is-right-for-you",
+      "category": "New releases",
+      "art": "new-releases"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/18/nx-s1-6045872/the-intangibles-a-memoir-that-captures-the-magic-of-beer-league-hockey",
+      "title": "'The Intangibles': A memoir that captures the magic of beer league hockey",
+      "source": "NPR Books",
+      "date": "2026-12-18T23:51:54+00:00",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6045872/the-intangibles-a-memoir-that-captures-the-magic-of-beer-league-hockey",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/heres-whats-making-us-happy-this-week-dec1826/",
+      "title": "Here’s what’s making us happy this week.",
+      "source": "Literary Hub",
+      "date": "2026-12-18T19:54:20+00:00",
+      "url": "https://lithub.com/heres-whats-making-us-happy-this-week-dec1826/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-18-2026/",
+      "title": "Book Riot’s Deals of the Day for December 18, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-18T17:24:26+00:00",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-18-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/18/nx-s1-6083903/springsteens-label-was-about-to-drop-him-then-came-born-to-run",
+      "title": "Springsteen's label was about to drop him. Then came 'Born to Run'",
+      "source": "NPR Books",
+      "date": "2026-12-18T13:13:02+00:00",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6083903/springsteens-label-was-about-to-drop-him-then-came-born-to-run",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/18/nx-s1-6060137/gary-shteyngart-the-sensualist-review",
+      "title": "Gary Shteyngart's essays are 'pure pleasure' in 'The Sensualist'",
+      "source": "NPR Books",
+      "date": "2026-12-18T13:11:05+00:00",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6060137/gary-shteyngart-the-sensualist-review",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
     {
       "id": "https://www.theguardian.com/books/2026/dec/18/the-best-recent-and-thrillers-review-roundup",
       "title": "The best recent crime and thrillers – review roundup",
