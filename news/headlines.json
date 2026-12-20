@@ -1,39 +1,66 @@
 {
   "version": 1,
-  "generated": "2026-12-19T12:09:41.433275+00:00",
+  "generated": "2026-12-20T12:18:52.587078+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-19T12:09:41.433275+00:00"
+      "checked": "2026-12-20T12:18:52.587078+00:00"
     },
     "Guardian Books": {
       "ok": true,
       "count": 24,
-      "checked": "2026-12-19T12:09:41.433275+00:00"
+      "checked": "2026-12-20T12:18:52.587078+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-19T12:09:41.433275+00:00"
+      "checked": "2026-12-20T12:18:52.587078+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-19T12:09:41.433275+00:00"
+      "checked": "2026-12-20T12:18:52.587078+00:00"
     },
     "Global Voices": {
       "ok": true,
       "count": 2,
-      "checked": "2026-12-19T12:09:41.433275+00:00"
+      "checked": "2026-12-20T12:18:52.587078+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-19T12:09:41.433275+00:00"
+      "checked": "2026-12-20T12:18:52.587078+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://www.npr.org/2026/12/20/nx-s1-6074598/standout-memoirs-from-nprs-2026-books-we-love-list",
+      "title": "Standout memoirs from NPR's 2026 'Books We Love' list",
+      "source": "NPR Books",
+      "date": "2026-12-20T12:02:41+00:00",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6074598/standout-memoirs-from-nprs-2026-books-we-love-list",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/20/need-a-last-minute-christmas-present-the-best-books-to-give-every-type-of-reader",
+      "title": "Need a last-minute Christmas present? The best books to give every type of reader",
+      "source": "Guardian Books",
+      "date": "2026-12-20T12:00:09+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/20/need-a-last-minute-christmas-present-the-best-books-to-give-every-type-of-reader",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-20-2026/",
+      "title": "Book Riot’s Deals of the Day for December 20, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-20T11:00:00+00:00",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-20-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
     {
       "id": "https://www.npr.org/2026/12/19/nx-s1-5902248/picture-this-i-wonder-if-im-growing-raffi-jon-klassen",
       "title": "Raffi's song 'I Wonder If I'm Growing' celebrates 50 years with a new kids' book",
