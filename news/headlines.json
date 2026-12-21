@@ -1,39 +1,201 @@
 {
   "version": 1,
-  "generated": "2026-12-20T12:18:52.587078+00:00",
+  "generated": "2026-12-21T15:24:30.420338+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-20T12:18:52.587078+00:00"
+      "checked": "2026-12-21T15:24:30.420338+00:00"
     },
     "Guardian Books": {
       "ok": true,
-      "count": 24,
-      "checked": "2026-12-20T12:18:52.587078+00:00"
+      "count": 26,
+      "checked": "2026-12-21T15:24:30.420338+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-20T12:18:52.587078+00:00"
+      "checked": "2026-12-21T15:24:30.420338+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-20T12:18:52.587078+00:00"
+      "checked": "2026-12-21T15:24:30.420338+00:00"
     },
     "Global Voices": {
       "ok": true,
       "count": 2,
-      "checked": "2026-12-20T12:18:52.587078+00:00"
+      "checked": "2026-12-21T15:24:30.420338+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-20T12:18:52.587078+00:00"
+      "checked": "2026-12-21T15:24:30.420338+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://lithub.com/james-hannaham-has-won-the-2026-john-dos-passos-prize/",
+      "title": "James Hannaham has won the 2026 John Dos Passos Prize.",
+      "source": "Literary Hub",
+      "date": "2026-12-21T14:00:16+00:00",
+      "url": "https://lithub.com/james-hannaham-has-won-the-2026-john-dos-passos-prize/",
+      "category": "Awards",
+      "art": "awards"
+    },
+    {
+      "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-21-2026/",
+      "title": "Book Riot’s Deals of the Day for December 21, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-21T14:00:00+00:00",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-21-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/culture/2026/dec/21/impossible-puzzles-love-triangles-and-corpses-in-the-library-agatha-christies-greatest-mysteries-ranked",
+      "title": "Impossible puzzles, love triangles and corpses in the library: Agatha Christie’s greatest mysteries … ranked!",
+      "source": "Guardian Books",
+      "date": "2026-12-21T12:00:34+00:00",
+      "url": "https://www.theguardian.com/culture/2026/dec/21/impossible-puzzles-love-triangles-and-corpses-in-the-library-agatha-christies-greatest-mysteries-ranked",
+      "category": "Publishing",
+      "art": "publishing"
+    },
+    {
+      "id": "https://lithub.com/lit-hub-daily-december-21-2026/",
+      "title": "Lit Hub Daily: December 21, 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-21T11:30:52+00:00",
+      "url": "https://lithub.com/lit-hub-daily-december-21-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2022/feb/23/tell-us-what-have-you-been-reading-this-month",
+      "title": "Tell us: what have you been reading this month?",
+      "source": "Guardian Books",
+      "date": "2026-12-21T11:19:58+00:00",
+      "url": "https://www.theguardian.com/books/2022/feb/23/tell-us-what-have-you-been-reading-this-month",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/queer-and-bipoc-mysteries-you-might-have-missed/",
+      "title": "Queer and BIPOC Mysteries You Might Have Missed",
+      "source": "Book Riot",
+      "date": "2026-12-21T11:02:00+00:00",
+      "url": "https://bookriot.com/queer-and-bipoc-mysteries-you-might-have-missed/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/picture-book-biographies-of-black-women-trailblazers/",
+      "title": "Picture Book Biographies of Black Women Trailblazers",
+      "source": "Book Riot",
+      "date": "2026-12-21T11:01:00+00:00",
+      "url": "https://bookriot.com/picture-book-biographies-of-black-women-trailblazers/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/grumpy-heroes-in-christmas-romance-books/",
+      "title": "He’s a Grinch! 4 Grumpy Heroes in Christmas Romance Books",
+      "source": "Book Riot",
+      "date": "2026-12-21T11:01:00+00:00",
+      "url": "https://bookriot.com/grumpy-heroes-in-christmas-romance-books/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/read-harder-with-the-2027-buzzwordathon/",
+      "title": "Read Harder With the 2027 Buzzwordathon",
+      "source": "Book Riot",
+      "date": "2026-12-21T11:00:00+00:00",
+      "url": "https://bookriot.com/read-harder-with-the-2027-buzzwordathon/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/the-growing-analog-economy/",
+      "title": "📚 The growing analog economy",
+      "source": "Book Riot",
+      "date": "2026-12-21T10:30:00+00:00",
+      "url": "https://bookriot.com/the-growing-analog-economy/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/why-queer-holiday-romance-books-matter/",
+      "title": "Why Queer Holiday Romance Books Matter",
+      "source": "Book Riot",
+      "date": "2026-12-21T10:00:00+00:00",
+      "url": "https://bookriot.com/why-queer-holiday-romance-books-matter/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/21/solace-in-winter-by-mary-lawson-review-the-canadian-elizabeth-strout",
+      "title": "Solace in Winter by Mary Lawson review – ‘the Canadian Elizabeth Strout’",
+      "source": "Guardian Books",
+      "date": "2026-12-21T09:00:30+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/21/solace-in-winter-by-mary-lawson-review-the-canadian-elizabeth-strout",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/a-short-history-of-feminist-biography/",
+      "title": "A Short History of Feminist Biography",
+      "source": "Literary Hub",
+      "date": "2026-12-21T08:50:47+00:00",
+      "url": "https://lithub.com/a-short-history-of-feminist-biography/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/searching-for-ernest-hemingway-and-richard-brautigan-in-idahos-lakes/",
+      "title": "Searching for Ernest Hemingway and Richard Brautigan in Idaho’s Lakes",
+      "source": "Literary Hub",
+      "date": "2026-12-21T08:40:44+00:00",
+      "url": "https://lithub.com/searching-for-ernest-hemingway-and-richard-brautigan-in-idahos-lakes/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/ukrainian-writers-on-navigating-language-in-times-of-war/",
+      "title": "Ukrainian Writers on Navigating Language in Times of War",
+      "source": "Literary Hub",
+      "date": "2026-12-21T08:30:08+00:00",
+      "url": "https://lithub.com/ukrainian-writers-on-navigating-language-in-times-of-war/",
+      "category": "Author news",
+      "art": "authors"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/21/the-absent-woman-by-eve-sneider-review-who-was-janet-malcolm",
+      "title": "The Absent Woman by Eve Sneider review – who was Janet Malcolm?",
+      "source": "Guardian Books",
+      "date": "2026-12-21T07:00:29+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/21/the-absent-woman-by-eve-sneider-review-who-was-janet-malcolm",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/influencer-nara-smith-says-shes-not-a-tradwife-does-her-cookbook-homemade-prove-her-case-296513",
+      "title": "Influencer Nara Smith says she’s not a tradwife. Does her cookbook, Homemade, prove her case?",
+      "source": "The Conversation",
+      "date": "2026-12-20T19:08:14+00:00",
+      "url": "https://theconversation.com/influencer-nara-smith-says-shes-not-a-tradwife-does-her-cookbook-homemade-prove-her-case-296513",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/picture/2026/dec/20/tom-gauld-on-scrooge-cartoon",
+      "title": "Tom Gauld on Scrooge – cartoon",
+      "source": "Guardian Books",
+      "date": "2026-12-20T16:00:09+00:00",
+      "url": "https://www.theguardian.com/books/picture/2026/dec/20/tom-gauld-on-scrooge-cartoon",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
     {
       "id": "https://www.npr.org/2026/12/20/nx-s1-6074598/standout-memoirs-from-nprs-2026-books-we-love-list",
       "title": "Standout memoirs from NPR's 2026 'Books We Love' list",
@@ -1507,15 +1669,6 @@
       "source": "Book Riot",
       "date": "2026-12-10T11:02:00+00:00",
       "url": "https://bookriot.com/2027-read-harder-challenge-romance-recommendations/",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://bookriot.com/picture-book-biographies-of-black-women-trailblazers/",
-      "title": "Picture Book Biographies of Black Women Trailblazers",
-      "source": "Book Riot",
-      "date": "2026-12-10T11:01:00+00:00",
-      "url": "https://bookriot.com/picture-book-biographies-of-black-women-trailblazers/",
       "category": "Books & culture",
       "art": "literary-news"
     },
