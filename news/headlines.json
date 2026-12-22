@@ -1,39 +1,192 @@
 {
   "version": 1,
-  "generated": "2026-12-21T15:24:30.420338+00:00",
+  "generated": "2026-12-22T14:02:06.128379+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-21T15:24:30.420338+00:00"
+      "checked": "2026-12-22T14:02:06.128379+00:00"
     },
     "Guardian Books": {
       "ok": true,
       "count": 26,
-      "checked": "2026-12-21T15:24:30.420338+00:00"
+      "checked": "2026-12-22T14:02:06.128379+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-21T15:24:30.420338+00:00"
+      "checked": "2026-12-22T14:02:06.128379+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-21T15:24:30.420338+00:00"
+      "checked": "2026-12-22T14:02:06.128379+00:00"
     },
     "Global Voices": {
       "ok": true,
       "count": 2,
-      "checked": "2026-12-21T15:24:30.420338+00:00"
+      "checked": "2026-12-22T14:02:06.128379+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-21T15:24:30.420338+00:00"
+      "checked": "2026-12-22T14:02:06.128379+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://www.npr.org/2026/12/22/nx-s1-6044795/romance-2026",
+      "title": "Feel the love with these romantic tales from 2026",
+      "source": "NPR Books",
+      "date": "2026-12-22T12:00:00+00:00",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6044795/romance-2026",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/lit-hub-daily-december-22-2026/",
+      "title": "Lit Hub Daily: December 22, 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-22T11:30:47+00:00",
+      "url": "https://lithub.com/lit-hub-daily-december-22-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/best-book-club-books-of-the-year-2026/",
+      "title": "The Best Book Club Books of the Year",
+      "source": "Book Riot",
+      "date": "2026-12-22T11:10:00+00:00",
+      "url": "https://bookriot.com/best-book-club-books-of-the-year-2026/",
+      "category": "Books & culture",
+      "art": "bookclubs"
+    },
+    {
+      "id": "https://bookriot.com/books-to-help-you-get-to-know-yourself/",
+      "title": "5 New Books to Help You Get to Know Yourself",
+      "source": "Book Riot",
+      "date": "2026-12-22T11:01:00+00:00",
+      "url": "https://bookriot.com/books-to-help-you-get-to-know-yourself/",
+      "category": "New releases",
+      "art": "new-releases"
+    },
+    {
+      "id": "https://bookriot.com/books-like-werwulf/",
+      "title": "4 Books to Read After Watching WERWULF",
+      "source": "Book Riot",
+      "date": "2026-12-22T11:00:00+00:00",
+      "url": "https://bookriot.com/books-like-werwulf/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/empowering-writers-across-all-genres/",
+      "title": "📚 Empowering writers across all genres",
+      "source": "Book Riot",
+      "date": "2026-12-22T10:30:00+00:00",
+      "url": "https://bookriot.com/empowering-writers-across-all-genres/",
+      "category": "Author news",
+      "art": "authors"
+    },
+    {
+      "id": "https://bookriot.com/lgbtq-sports-romance-books/",
+      "title": "Queer Sports Romance Books from the Ring to the Court to the Rink",
+      "source": "Book Riot",
+      "date": "2026-12-22T10:00:00+00:00",
+      "url": "https://bookriot.com/lgbtq-sports-romance-books/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/the-science-behind-this-polar-bear-horror-novel/",
+      "title": "The Real-Life Science Behind This Polar Bear Horror Novel",
+      "source": "Book Riot",
+      "date": "2026-12-22T10:00:00+00:00",
+      "url": "https://bookriot.com/the-science-behind-this-polar-bear-horror-novel/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/best-under-the-radar-releases-of-2026/",
+      "title": "6 of the Best Under-the-Radar Releases of 2026",
+      "source": "Book Riot",
+      "date": "2026-12-22T10:00:00+00:00",
+      "url": "https://bookriot.com/best-under-the-radar-releases-of-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/book-it-surpasses-one-million-readers/",
+      "title": "Pizza Hut’s BOOK IT! Passes 1 Million Readers",
+      "source": "Book Riot",
+      "date": "2026-12-22T10:00:00+00:00",
+      "url": "https://bookriot.com/book-it-surpasses-one-million-readers/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/22/wilderness-songs-by-justin-anderson-review-a-guide-to-the-music-of-nature",
+      "title": "Wilderness Songs by Justin Anderson review – a guide to the music of nature",
+      "source": "Guardian Books",
+      "date": "2026-12-22T09:00:02+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/22/wilderness-songs-by-justin-anderson-review-a-guide-to-the-music-of-nature",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/the-most-popular-lit-hub-stories-of-2026/",
+      "title": "The Most Popular Lit Hub Stories of 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-22T08:50:34+00:00",
+      "url": "https://lithub.com/the-most-popular-lit-hub-stories-of-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/why-america-stopped-being-able-to-build-things/",
+      "title": "Why America Stopped Being Able to Build Things",
+      "source": "Literary Hub",
+      "date": "2026-12-22T08:40:54+00:00",
+      "url": "https://lithub.com/why-america-stopped-being-able-to-build-things/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/all-our-feasts-in-praise-of-writing-about-food-and-hunger/",
+      "title": "All Our Feasts: In Praise of Writing About Food and Hunger",
+      "source": "Literary Hub",
+      "date": "2026-12-22T08:30:18+00:00",
+      "url": "https://lithub.com/all-our-feasts-in-praise-of-writing-about-food-and-hunger/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/how-the-british-press-misleads-the-world/",
+      "title": "How the British Press Misleads the World",
+      "source": "Literary Hub",
+      "date": "2026-12-22T08:10:17+00:00",
+      "url": "https://lithub.com/how-the-british-press-misleads-the-world/",
+      "category": "Books & culture",
+      "art": "world-literature"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/22/the-adventures-of-natsuko-by-yukio-mishima-review-everything-about-the-japanese-greats-early-novel-is-a-surprise",
+      "title": "The Adventures of Natsuko by Yukio Mishima review – everything about the Japanese great’s early novel is a surprise",
+      "source": "Guardian Books",
+      "date": "2026-12-22T07:00:58+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/22/the-adventures-of-natsuko-by-yukio-mishima-review-everything-about-the-japanese-greats-early-novel-is-a-surprise",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/amazon-literary-partnership-grants-2027/",
+      "title": "Applications Open for the 2027 Amazon Literary Partnership Grants",
+      "source": "Book Riot",
+      "date": "2026-12-21T17:58:56+00:00",
+      "url": "https://bookriot.com/amazon-literary-partnership-grants-2027/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
     {
       "id": "https://lithub.com/james-hannaham-has-won-the-2026-john-dos-passos-prize/",
       "title": "James Hannaham has won the 2026 John Dos Passos Prize.",
