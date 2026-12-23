@@ -1,39 +1,165 @@
 {
   "version": 1,
-  "generated": "2026-12-22T14:02:06.128379+00:00",
+  "generated": "2026-12-23T13:50:11.355218+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-22T14:02:06.128379+00:00"
+      "checked": "2026-12-23T13:50:11.355218+00:00"
     },
     "Guardian Books": {
       "ok": true,
       "count": 26,
-      "checked": "2026-12-22T14:02:06.128379+00:00"
+      "checked": "2026-12-23T13:50:11.355218+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-22T14:02:06.128379+00:00"
+      "checked": "2026-12-23T13:50:11.355218+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-22T14:02:06.128379+00:00"
+      "checked": "2026-12-23T13:50:11.355218+00:00"
     },
     "Global Voices": {
       "ok": true,
       "count": 2,
-      "checked": "2026-12-22T14:02:06.128379+00:00"
+      "checked": "2026-12-23T13:50:11.355218+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-22T14:02:06.128379+00:00"
+      "checked": "2026-12-23T13:50:11.355218+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://lithub.com/lit-hub-daily-december-23-2026/",
+      "title": "Lit Hub Daily: December 23, 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-23T11:30:23+00:00",
+      "url": "https://lithub.com/lit-hub-daily-december-23-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/far-flung-thrillers-and-mysteries/",
+      "title": "Far-Flung Thrillers and Mysteries",
+      "source": "Book Riot",
+      "date": "2026-12-23T11:01:00+00:00",
+      "url": "https://bookriot.com/far-flung-thrillers-and-mysteries/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/underrated-2026-ya-books/",
+      "title": "30+ Underrated 2026 YA Books to TBR",
+      "source": "Book Riot",
+      "date": "2026-12-23T11:00:00+00:00",
+      "url": "https://bookriot.com/underrated-2026-ya-books/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/new-lgbtq-graphic-novels-2027/",
+      "title": "9 LGBTQ Graphic Novels Out in 2027 to Preorder Now",
+      "source": "Book Riot",
+      "date": "2026-12-23T11:00:00+00:00",
+      "url": "https://bookriot.com/new-lgbtq-graphic-novels-2027/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/23/hope-house-by-joe-bond-review-an-uplifting-debut-of-troubled-teens",
+      "title": "Hope House by Joe Bond review – an uplifting debut of troubled teens",
+      "source": "Guardian Books",
+      "date": "2026-12-23T09:00:30+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/23/hope-house-by-joe-bond-review-an-uplifting-debut-of-troubled-teens",
+      "category": "New releases",
+      "art": "new-releases"
+    },
+    {
+      "id": "https://lithub.com/our-favorite-lit-hub-stories-from-2026/",
+      "title": "Our Favorite Lit Hub Stories from 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-23T08:55:34+00:00",
+      "url": "https://lithub.com/our-favorite-lit-hub-stories-from-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/bringing-the-mind-to-life-mrs-dalloway-on-screen/",
+      "title": "Bringing the Mind to Life: Mrs Dalloway on Screen",
+      "source": "Literary Hub",
+      "date": "2026-12-23T08:55:17+00:00",
+      "url": "https://lithub.com/bringing-the-mind-to-life-mrs-dalloway-on-screen/",
+      "category": "Adaptations",
+      "art": "adaptations"
+    },
+    {
+      "id": "https://lithub.com/what-nathaniel-hawthornes-notebooks-reveal-about-his-creative-process/",
+      "title": "What Nathaniel Hawthorne’s Notebooks Reveal About His Creative Process",
+      "source": "Literary Hub",
+      "date": "2026-12-23T08:30:33+00:00",
+      "url": "https://lithub.com/what-nathaniel-hawthornes-notebooks-reveal-about-his-creative-process/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/whats-up-with-all-the-eve-babitz-references-on-the-lowdown/",
+      "title": "What’s Up With All the Eve Babitz References on “The Lowdown”?",
+      "source": "Literary Hub",
+      "date": "2026-12-23T08:20:41+00:00",
+      "url": "https://lithub.com/whats-up-with-all-the-eve-babitz-references-on-the-lowdown/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/23/illuminati-by-michael-taylor-review-how-did-we-get-so-obsessed-with-this-secret-society",
+      "title": "Illuminati by Michael Taylor review – how did we get so obsessed with this secret society?",
+      "source": "Guardian Books",
+      "date": "2026-12-23T07:00:26+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/23/illuminati-by-michael-taylor-review-how-did-we-get-so-obsessed-with-this-secret-society",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/calgary-flames-goalie-devin-cooley-traded-a-puck-for-some-kierkegaard/",
+      "title": "Calgary Flames goalie Devin Cooley traded a puck for some Kierkegaard.",
+      "source": "Literary Hub",
+      "date": "2026-12-22T19:29:52+00:00",
+      "url": "https://lithub.com/calgary-flames-goalie-devin-cooley-traded-a-puck-for-some-kierkegaard/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/guide-to-the-classics-james-joyces-the-dead-summons-all-the-anxiety-inducing-possibilities-of-the-holiday-season-296147",
+      "title": "Guide to the classics: James Joyce’s The Dead summons all the anxiety-inducing possibilities of the holiday season",
+      "source": "The Conversation",
+      "date": "2026-12-22T18:32:41+00:00",
+      "url": "https://theconversation.com/guide-to-the-classics-james-joyces-the-dead-summons-all-the-anxiety-inducing-possibilities-of-the-holiday-season-296147",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/22/puzzle-book-murdoku-is-uk-christmas-no-1-bestseller",
+      "title": "Puzzle book Murdoku is UK Christmas No 1 bestseller",
+      "source": "Guardian Books",
+      "date": "2026-12-22T15:51:34+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/22/puzzle-book-murdoku-is-uk-christmas-no-1-bestseller",
+      "category": "Bestsellers",
+      "art": "bestsellers"
+    },
+    {
+      "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-22-2026/",
+      "title": "Book Riot’s Deals of the Day for December 22, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-22T14:00:00+00:00",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-22-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
     {
       "id": "https://www.npr.org/2026/12/22/nx-s1-6044795/romance-2026",
       "title": "Feel the love with these romantic tales from 2026",
