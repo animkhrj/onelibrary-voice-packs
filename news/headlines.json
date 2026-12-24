@@ -1,39 +1,102 @@
 {
   "version": 1,
-  "generated": "2026-12-23T13:50:11.355218+00:00",
+  "generated": "2026-12-24T13:54:10.885553+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-23T13:50:11.355218+00:00"
+      "checked": "2026-12-24T13:54:10.885553+00:00"
     },
     "Guardian Books": {
       "ok": true,
       "count": 26,
-      "checked": "2026-12-23T13:50:11.355218+00:00"
+      "checked": "2026-12-24T13:54:10.885553+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-23T13:50:11.355218+00:00"
+      "checked": "2026-12-24T13:54:10.885553+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-23T13:50:11.355218+00:00"
+      "checked": "2026-12-24T13:54:10.885553+00:00"
     },
     "Global Voices": {
       "ok": true,
       "count": 2,
-      "checked": "2026-12-23T13:50:11.355218+00:00"
+      "checked": "2026-12-24T13:54:10.885553+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-23T13:50:11.355218+00:00"
+      "checked": "2026-12-24T13:54:10.885553+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/24/the-adventures-of-cliff-booth-by-quentin-tarantino-review-spot-the-differences-from-the-film",
+      "title": "The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film",
+      "source": "Guardian Books",
+      "date": "2026-12-24T07:00:56+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/24/the-adventures-of-cliff-booth-by-quentin-tarantino-review-spot-the-differences-from-the-film",
+      "category": "Adaptations",
+      "art": "adaptations"
+    },
+    {
+      "id": "https://theconversation.com/a-bloody-beheading-and-an-awkward-bedroom-encounter-the-festive-tale-of-sir-gawain-and-the-green-knight-297383",
+      "title": "A bloody beheading and an awkward bedroom encounter: the festive tale of Sir Gawain and the Green Knight",
+      "source": "The Conversation",
+      "date": "2026-12-23T19:12:39+00:00",
+      "url": "https://theconversation.com/a-bloody-beheading-and-an-awkward-bedroom-encounter-the-festive-tale-of-sir-gawain-and-the-green-knight-297383",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/23/michael-holroyd-literary-biography-dies-aged-91",
+      "title": "Michael Holroyd, ‘wise and witty godfather of modern literary biography’, dies aged 91",
+      "source": "Guardian Books",
+      "date": "2026-12-23T16:49:11+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/23/michael-holroyd-literary-biography-dies-aged-91",
+      "category": "Author news",
+      "art": "authors"
+    },
+    {
+      "id": "https://theconversation.com/why-we-cant-get-enough-of-dystopian-stories-299351",
+      "title": "Why we can’t get enough of dystopian stories",
+      "source": "The Conversation",
+      "date": "2026-12-23T16:05:31+00:00",
+      "url": "https://theconversation.com/why-we-cant-get-enough-of-dystopian-stories-299351",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-23-2026/",
+      "title": "Book Riot’s Deals of the Day for December 23, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-23T15:53:46+00:00",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-23-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+      "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+      "source": "NPR Books",
+      "date": "2026-12-23T15:06:47+00:00",
+      "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+      "category": "Author news",
+      "art": "authors"
+    },
+    {
+      "id": "https://bookriot.com/popular-library-books-2026-video/",
+      "title": "The Most Popular Library Books of 2026 – Video",
+      "source": "Book Riot",
+      "date": "2026-12-23T14:05:41+00:00",
+      "url": "https://bookriot.com/popular-library-books-2026-video/",
+      "category": "Publishing",
+      "art": "publishing"
+    },
     {
       "id": "https://lithub.com/lit-hub-daily-december-23-2026/",
       "title": "Lit Hub Daily: December 23, 2026",
