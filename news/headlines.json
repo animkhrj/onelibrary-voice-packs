@@ -1,39 +1,75 @@
 {
   "version": 1,
-  "generated": "2026-12-24T13:54:10.885553+00:00",
+  "generated": "2026-12-25T13:48:43.428904+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-24T13:54:10.885553+00:00"
+      "checked": "2026-12-25T13:48:43.428904+00:00"
     },
     "Guardian Books": {
       "ok": true,
-      "count": 26,
-      "checked": "2026-12-24T13:54:10.885553+00:00"
+      "count": 25,
+      "checked": "2026-12-25T13:48:43.428904+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-24T13:54:10.885553+00:00"
+      "checked": "2026-12-25T13:48:43.428904+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-24T13:54:10.885553+00:00"
+      "checked": "2026-12-25T13:48:43.428904+00:00"
     },
     "Global Voices": {
       "ok": true,
       "count": 2,
-      "checked": "2026-12-24T13:54:10.885553+00:00"
+      "checked": "2026-12-25T13:48:43.428904+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-24T13:54:10.885553+00:00"
+      "checked": "2026-12-25T13:48:43.428904+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/25/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
+      "title": "Children’s and teens roundup – the best new picture books and novels",
+      "source": "Guardian Books",
+      "date": "2026-12-25T12:00:51+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/25/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
+      "category": "Books & culture",
+      "art": "children"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/25/how-to-begin-by-edmund-de-waal-review-what-does-it-take-to-become-an-artist",
+      "title": "How to Begin by Edmund de Waal review – what does it take to become an artist?",
+      "source": "Guardian Books",
+      "date": "2026-12-25T07:00:48+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/25/how-to-begin-by-edmund-de-waal-review-what-does-it-take-to-become-an-artist",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/how-mysterious-persian-astrologers-became-the-three-kings-of-christmas-298008",
+      "title": "How mysterious Persian astrologers became the ‘three kings’ of Christmas",
+      "source": "The Conversation",
+      "date": "2026-12-24T20:02:17+00:00",
+      "url": "https://theconversation.com/how-mysterious-persian-astrologers-became-the-three-kings-of-christmas-298008",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/24/wintering-by-katherine-may-audiobook-review-finding-joy-in-the-season",
+      "title": "Wintering by Katherine May audiobook review – finding joy in the season",
+      "source": "Guardian Books",
+      "date": "2026-12-24T15:00:26+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/24/wintering-by-katherine-may-audiobook-review-finding-joy-in-the-season",
+      "category": "Books & culture",
+      "art": "audiobooks"
+    },
     {
       "id": "https://www.theguardian.com/books/2026/dec/24/the-adventures-of-cliff-booth-by-quentin-tarantino-review-spot-the-differences-from-the-film",
       "title": "The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film",
@@ -2418,15 +2454,6 @@
       "url": "https://www.theguardian.com/books/2026/nov/29/are-we-in-the-middle-of-a-crisis-of-relational-intelligence",
       "category": "Books & culture",
       "art": "literary-news"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/nov/27/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
-      "title": "Children’s and teens roundup – the best new picture books and novels",
-      "source": "Guardian Books",
-      "date": "2026-11-27T12:00:12+00:00",
-      "url": "https://www.theguardian.com/books/2026/nov/27/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
-      "category": "Books & culture",
-      "art": "children"
     },
     {
       "id": "https://www.theguardian.com/books/2026/nov/27/the-metaphor-zoo-by-jeremy-butterfield-review-how-animals-influence-our-language",
