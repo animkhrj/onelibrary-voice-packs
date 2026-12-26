@@ -1,39 +1,75 @@
 {
   "version": 1,
-  "generated": "2026-12-25T13:48:43.428904+00:00",
+  "generated": "2026-12-26T13:04:50.358135+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-25T13:48:43.428904+00:00"
+      "checked": "2026-12-26T13:04:50.358135+00:00"
     },
     "Guardian Books": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-25T13:48:43.428904+00:00"
+      "checked": "2026-12-26T13:04:50.358135+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-25T13:48:43.428904+00:00"
+      "checked": "2026-12-26T13:04:50.358135+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-25T13:48:43.428904+00:00"
+      "checked": "2026-12-26T13:04:50.358135+00:00"
     },
     "Global Voices": {
       "ok": true,
       "count": 2,
-      "checked": "2026-12-25T13:48:43.428904+00:00"
+      "checked": "2026-12-26T13:04:50.358135+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-25T13:48:43.428904+00:00"
+      "checked": "2026-12-26T13:04:50.358135+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://www.npr.org/2026/12/26/nx-s1-6076861/5-standout-nonfiction-picks-from-nprs-books-we-love",
+      "title": "5 standout nonfiction picks from NPR's Books We Love",
+      "source": "NPR Books",
+      "date": "2026-12-26T12:38:10+00:00",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6076861/5-standout-nonfiction-picks-from-nprs-books-we-love",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://lithub.com/lit-hub-weekly-december-21-25-2026/",
+      "title": "Lit Hub Weekly: December 21 – 25, 2026",
+      "source": "Literary Hub",
+      "date": "2026-12-26T11:30:54+00:00",
+      "url": "https://lithub.com/lit-hub-weekly-december-21-25-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-26-2026/",
+      "title": "Book Riot’s Deals of the Day for December 26, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-26T11:00:00+00:00",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-26-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/26/the-big-books-quiz-of-2026",
+      "title": "The big books quiz of 2026",
+      "source": "Guardian Books",
+      "date": "2026-12-26T09:00:18+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/26/the-big-books-quiz-of-2026",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
     {
       "id": "https://www.theguardian.com/books/2026/dec/25/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
       "title": "Children’s and teens roundup – the best new picture books and novels",
@@ -2695,24 +2731,6 @@
       "source": "Guardian Books",
       "date": "2026-11-05T12:30:23+00:00",
       "url": "https://www.theguardian.com/books/2026/nov/05/where-to-start-with-john-berger",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/nov/02/pay-attention-by-laura-kuenssberg-review-a-bbc-reporters-howl-of-frustration",
-      "title": "Pay Attention by Laura Kuenssberg review – a BBC reporter’s howl of frustration",
-      "source": "Guardian Books",
-      "date": "2026-11-02T07:00:35+00:00",
-      "url": "https://www.theguardian.com/books/2026/nov/02/pay-attention-by-laura-kuenssberg-review-a-bbc-reporters-howl-of-frustration",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/oct/31/being-hated-is-very-bracing-helen-garner-on-surviving-three-marriages-and-being-called-a-rotten-feminist",
-      "title": "‘Being hated is very bracing’: Helen Garner on surviving three marriages and being called a ‘rotten feminist’",
-      "source": "Guardian Books",
-      "date": "2026-10-31T09:00:39+00:00",
-      "url": "https://www.theguardian.com/books/2026/oct/31/being-hated-is-very-bracing-helen-garner-on-surviving-three-marriages-and-being-called-a-rotten-feminist",
       "category": "Books & culture",
       "art": "literary-news"
     }
