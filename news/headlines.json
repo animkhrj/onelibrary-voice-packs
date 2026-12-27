@@ -1,39 +1,57 @@
 {
   "version": 1,
-  "generated": "2026-12-26T13:04:50.358135+00:00",
+  "generated": "2026-12-27T13:18:51.307010+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-26T13:04:50.358135+00:00"
+      "checked": "2026-12-27T13:18:51.307010+00:00"
     },
     "Guardian Books": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-26T13:04:50.358135+00:00"
+      "checked": "2026-12-27T13:18:51.307010+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-26T13:04:50.358135+00:00"
+      "checked": "2026-12-27T13:18:51.307010+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-26T13:04:50.358135+00:00"
+      "checked": "2026-12-27T13:18:51.307010+00:00"
     },
     "Global Voices": {
       "ok": true,
       "count": 2,
-      "checked": "2026-12-26T13:04:50.358135+00:00"
+      "checked": "2026-12-27T13:18:51.307010+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-26T13:04:50.358135+00:00"
+      "checked": "2026-12-27T13:18:51.307010+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://www.npr.org/2026/12/27/nx-s1-6081079/npr-staffers-recommend-their-fiction-picks-of-2026",
+      "title": "NPR staffers recommend their fiction picks of 2026",
+      "source": "NPR Books",
+      "date": "2026-12-27T13:09:47+00:00",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6081079/npr-staffers-recommend-their-fiction-picks-of-2026",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-27-2026/",
+      "title": "Book Riot’s Deals of the Day for December 27, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-27T12:30:00+00:00",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-27-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
     {
       "id": "https://www.npr.org/2026/12/26/nx-s1-6076861/5-standout-nonfiction-picks-from-nprs-books-we-love",
       "title": "5 standout nonfiction picks from NPR's Books We Love",
@@ -2715,24 +2733,6 @@
       "url": "https://globalvoices.org/2026/11/09/the-dreamer-who-wants-the-world-to-read-nepali-literature/",
       "category": "Books & culture",
       "art": "world-literature"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/nov/08/no-tech-no-texts-just-childhood-author-liz-pichon-on-the-secrets-behind-her-multi-million-selling-tom-gates-series",
-      "title": "‘No tech, no texts, just childhood’: author Liz Pichon on the secrets behind her multi-million selling Tom Gates series",
-      "source": "Guardian Books",
-      "date": "2026-11-08T12:00:39+00:00",
-      "url": "https://www.theguardian.com/books/2026/nov/08/no-tech-no-texts-just-childhood-author-liz-pichon-on-the-secrets-behind-her-multi-million-selling-tom-gates-series",
-      "category": "Author news",
-      "art": "authors"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/nov/05/where-to-start-with-john-berger",
-      "title": "Where to start with: John Berger",
-      "source": "Guardian Books",
-      "date": "2026-11-05T12:30:23+00:00",
-      "url": "https://www.theguardian.com/books/2026/nov/05/where-to-start-with-john-berger",
-      "category": "Books & culture",
-      "art": "literary-news"
     }
   ]
 }
