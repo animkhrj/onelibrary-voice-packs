@@ -1,39 +1,138 @@
 {
   "version": 1,
-  "generated": "2026-12-27T13:18:51.307010+00:00",
+  "generated": "2026-12-28T16:41:02.787750+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-27T13:18:51.307010+00:00"
+      "checked": "2026-12-28T16:41:02.787750+00:00"
     },
     "Guardian Books": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-27T13:18:51.307010+00:00"
+      "checked": "2026-12-28T16:41:02.787750+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-27T13:18:51.307010+00:00"
+      "checked": "2026-12-28T16:41:02.787750+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-27T13:18:51.307010+00:00"
+      "checked": "2026-12-28T16:41:02.787750+00:00"
     },
     "Global Voices": {
       "ok": true,
       "count": 2,
-      "checked": "2026-12-27T13:18:51.307010+00:00"
+      "checked": "2026-12-28T16:41:02.787750+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-27T13:18:51.307010+00:00"
+      "checked": "2026-12-28T16:41:02.787750+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://www.npr.org/2026/12/28/nx-s1-6094006/here-i-am-my-full-authentic-self-murray-hill-charts-his-own-course-in-showbiz",
+      "title": "'Here I am, my full, authentic self': Murray Hill charts his own course in 'Showbiz!'",
+      "source": "NPR Books",
+      "date": "2026-12-28T16:06:35+00:00",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094006/here-i-am-my-full-authentic-self-murray-hill-charts-his-own-course-in-showbiz",
+      "category": "Bestsellers",
+      "art": "bestsellers"
+    },
+    {
+      "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-28-2026/",
+      "title": "Book Riot’s Deals of the Day for December 28, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-28T14:00:00+00:00",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-28-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/28/nx-s1-6044797/top-mystery-thriller-books-2026",
+      "title": "10 mystery, thriller, and horror books from 2026 to keep your heart pounding",
+      "source": "NPR Books",
+      "date": "2026-12-28T12:00:00+00:00",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6044797/top-mystery-thriller-books-2026",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/horror-books-in-translation-from-latin-america/",
+      "title": "6 Must-Read Horror Books in Translation From Latin America",
+      "source": "Book Riot",
+      "date": "2026-12-28T11:10:00+00:00",
+      "url": "https://bookriot.com/horror-books-in-translation-from-latin-america/",
+      "category": "Books & culture",
+      "art": "world-literature"
+    },
+    {
+      "id": "https://bookriot.com/cozy-winter-mystery-novels/",
+      "title": "8 Cozy Winter Mysteries to Curl Up With This Week",
+      "source": "Book Riot",
+      "date": "2026-12-28T11:00:00+00:00",
+      "url": "https://bookriot.com/cozy-winter-mystery-novels/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/lgbtq-sports-romance-books/",
+      "title": "Queer Sports Romance Books from the Ring to the Court to the Rink",
+      "source": "Book Riot",
+      "date": "2026-12-28T10:00:00+00:00",
+      "url": "https://bookriot.com/lgbtq-sports-romance-books/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/2027-read-harder-tracker/",
+      "title": "The 2027 Read Harder Challenge Tracker – All Access Exclusive",
+      "source": "Book Riot",
+      "date": "2026-12-28T10:00:00+00:00",
+      "url": "https://bookriot.com/2027-read-harder-tracker/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/28/the-slip-by-lucas-schaefer-review-does-this-hit-us-debut-pack-a-punch",
+      "title": "The Slip by Lucas Schaefer review – does this hit US debut pack a punch?",
+      "source": "Guardian Books",
+      "date": "2026-12-28T09:00:15+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/28/the-slip-by-lucas-schaefer-review-does-this-hit-us-debut-pack-a-punch",
+      "category": "New releases",
+      "art": "new-releases"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/28/birth-of-a-culture-by-grandmaster-flash-and-scoop-jackson-review-hip-hops-origin-story",
+      "title": "Birth of a Culture by Grandmaster Flash and Scoop Jackson review – hip-hop’s origin story",
+      "source": "Guardian Books",
+      "date": "2026-12-28T07:00:13+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/28/birth-of-a-culture-by-grandmaster-flash-and-scoop-jackson-review-hip-hops-origin-story",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://theconversation.com/am-i-a-psychopath-yes-patricia-highsmith-toyed-with-murder-in-life-but-committed-it-on-the-page-295972",
+      "title": "‘Am I a psychopath? Yes’: Patricia Highsmith toyed with murder in life, but committed it on the page",
+      "source": "The Conversation",
+      "date": "2026-12-27T18:41:26+00:00",
+      "url": "https://theconversation.com/am-i-a-psychopath-yes-patricia-highsmith-toyed-with-murder-in-life-but-committed-it-on-the-page-295972",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/picture/2026/dec/27/tom-gaulds-bookish-board-game-cartoon",
+      "title": "Tom Gauld’s bookish board game – cartoon",
+      "source": "Guardian Books",
+      "date": "2026-12-27T16:00:54+00:00",
+      "url": "https://www.theguardian.com/books/picture/2026/dec/27/tom-gaulds-bookish-board-game-cartoon",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
     {
       "id": "https://www.npr.org/2026/12/27/nx-s1-6081079/npr-staffers-recommend-their-fiction-picks-of-2026",
       "title": "NPR staffers recommend their fiction picks of 2026",
@@ -366,15 +465,6 @@
       "url": "https://bookriot.com/empowering-writers-across-all-genres/",
       "category": "Author news",
       "art": "authors"
-    },
-    {
-      "id": "https://bookriot.com/lgbtq-sports-romance-books/",
-      "title": "Queer Sports Romance Books from the Ring to the Court to the Rink",
-      "source": "Book Riot",
-      "date": "2026-12-22T10:00:00+00:00",
-      "url": "https://bookriot.com/lgbtq-sports-romance-books/",
-      "category": "Books & culture",
-      "art": "literary-news"
     },
     {
       "id": "https://bookriot.com/the-science-behind-this-polar-bear-horror-novel/",
@@ -798,15 +888,6 @@
       "url": "https://www.theguardian.com/books/2026/dec/18/elizabeth-gilbert-the-chaos-and-perversion-of-alice-in-wonderland-creeped-me-out",
       "category": "Books & culture",
       "art": "literary-news"
-    },
-    {
-      "id": "https://bookriot.com/horror-books-in-translation-from-latin-america/",
-      "title": "6 Must-Read Horror Books in Translation From Latin America",
-      "source": "Book Riot",
-      "date": "2026-12-18T10:00:00+00:00",
-      "url": "https://bookriot.com/horror-books-in-translation-from-latin-america/",
-      "category": "Books & culture",
-      "art": "world-literature"
     },
     {
       "id": "https://bookriot.com/unhinged-reading-resolution-ideas-for-2027/",
@@ -2652,87 +2733,6 @@
       "url": "https://www.theguardian.com/books/2026/nov/20/green-kingdom-by-ben-dark-review-a-luscious-natural-history-of-plant-life",
       "category": "Books & culture",
       "art": "literary-news"
-    },
-    {
-      "id": "https://theconversation.com/friday-essay-nostalgia-or-neoliberal-collapse-john-birmingham-investigates-pauline-hansons-appeal-295662",
-      "title": "Friday essay: nostalgia or neoliberal collapse? – John Birmingham investigates Pauline Hanson’s appeal",
-      "source": "The Conversation",
-      "date": "2026-11-19T19:05:04+00:00",
-      "url": "https://theconversation.com/friday-essay-nostalgia-or-neoliberal-collapse-john-birmingham-investigates-pauline-hansons-appeal-295662",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://theconversation.com/oil-100-years-ago-upton-sinclair-wrote-the-great-american-anti-capitalist-epic-277491",
-      "title": "Oil! – 100 years ago, Upton Sinclair wrote the great American anti-capitalist epic",
-      "source": "The Conversation",
-      "date": "2026-11-18T19:11:48+00:00",
-      "url": "https://theconversation.com/oil-100-years-ago-upton-sinclair-wrote-the-great-american-anti-capitalist-epic-277491",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://theconversation.com/celebrity-ghostwriters-are-now-selling-points-not-secrets-is-ai-a-factor-296514",
-      "title": "Celebrity ghostwriters are now selling points, not secrets. Is AI a factor?",
-      "source": "The Conversation",
-      "date": "2026-11-17T19:09:29+00:00",
-      "url": "https://theconversation.com/celebrity-ghostwriters-are-now-selling-points-not-secrets-is-ai-a-factor-296514",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://theconversation.com/sentinels-is-an-urgent-call-to-action-on-bird-flu-and-capitalism-gone-wild-its-also-a-joy-to-read-293348",
-      "title": "Sentinels is an urgent call to action on bird flu, and capitalism gone wild. It’s also a joy to read",
-      "source": "The Conversation",
-      "date": "2026-11-16T18:24:34+00:00",
-      "url": "https://theconversation.com/sentinels-is-an-urgent-call-to-action-on-bird-flu-and-capitalism-gone-wild-its-also-a-joy-to-read-293348",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://theconversation.com/what-would-world-collapse-look-like-these-six-post-apocalyptic-novels-imagine-it-very-differently-295078",
-      "title": "What would world collapse look like? These six post-apocalyptic novels imagine it very differently",
-      "source": "The Conversation",
-      "date": "2026-11-15T23:39:36+00:00",
-      "url": "https://theconversation.com/what-would-world-collapse-look-like-these-six-post-apocalyptic-novels-imagine-it-very-differently-295078",
-      "category": "Books & culture",
-      "art": "world-literature"
-    },
-    {
-      "id": "https://www.theguardian.com/books/ng-interactive/2026/nov/13/the-best-books-to-read-in-november-and-december-new-paperbacks-from-benjamin-myers-jeanette-winterson-and-john-updike",
-      "title": "The best books to read in November and December: new paperbacks from Benjamin Myers, Jeanette Winterson and John Updike",
-      "source": "Guardian Books",
-      "date": "2026-11-13T09:30:14+00:00",
-      "url": "https://www.theguardian.com/books/ng-interactive/2026/nov/13/the-best-books-to-read-in-november-and-december-new-paperbacks-from-benjamin-myers-jeanette-winterson-and-john-updike",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://theconversation.com/becoming-a-man-has-good-advice-but-as-a-manosphere-expert-i-wish-it-wasnt-so-gendered-294246",
-      "title": "Becoming a Man has good advice – but as a manosphere expert, I wish it wasn’t so gendered",
-      "source": "The Conversation",
-      "date": "2026-11-12T23:52:11+00:00",
-      "url": "https://theconversation.com/becoming-a-man-has-good-advice-but-as-a-manosphere-expert-i-wish-it-wasnt-so-gendered-294246",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/nov/11/m-john-harrison-booker-prize-winner-sci-fi-alien-invasion-kent",
-      "title": "‘We are dream-walking into a desperate situation’: the Booker prize winner on his sci-fi alien invasion wakeup call",
-      "source": "Guardian Books",
-      "date": "2026-11-11T05:00:30+00:00",
-      "url": "https://www.theguardian.com/books/2026/nov/11/m-john-harrison-booker-prize-winner-sci-fi-alien-invasion-kent",
-      "category": "Awards",
-      "art": "awards"
-    },
-    {
-      "id": "https://globalvoices.org/2026/11/09/the-dreamer-who-wants-the-world-to-read-nepali-literature/",
-      "title": "The dreamer who wants the world to read Nepali literature",
-      "source": "Global Voices",
-      "date": "2026-11-09T05:00:27+00:00",
-      "url": "https://globalvoices.org/2026/11/09/the-dreamer-who-wants-the-world-to-read-nepali-literature/",
-      "category": "Books & culture",
-      "art": "world-literature"
     }
   ]
 }
