@@ -1,39 +1,147 @@
 {
   "version": 1,
-  "generated": "2026-12-28T16:41:02.787750+00:00",
+  "generated": "2026-12-29T15:01:46.479841+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-28T16:41:02.787750+00:00"
+      "checked": "2026-12-29T15:01:46.479841+00:00"
     },
     "Guardian Books": {
       "ok": true,
-      "count": 25,
-      "checked": "2026-12-28T16:41:02.787750+00:00"
+      "count": 27,
+      "checked": "2026-12-29T15:01:46.479841+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-28T16:41:02.787750+00:00"
+      "checked": "2026-12-29T15:01:46.479841+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-28T16:41:02.787750+00:00"
+      "checked": "2026-12-29T15:01:46.479841+00:00"
     },
     "Global Voices": {
       "ok": true,
       "count": 2,
-      "checked": "2026-12-28T16:41:02.787750+00:00"
+      "checked": "2026-12-29T15:01:46.479841+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-28T16:41:02.787750+00:00"
+      "checked": "2026-12-29T15:01:46.479841+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-29-2026/",
+      "title": "Book Riot’s Deals of the Day for December 29, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-29T14:00:00+00:00",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-29-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/more-of-best-under-the-radar-releases-of-2026/",
+      "title": "New Books Out This Week, Plus More of the Best Under-the-Radar Releases of 2026",
+      "source": "Book Riot",
+      "date": "2026-12-29T11:10:00+00:00",
+      "url": "https://bookriot.com/more-of-best-under-the-radar-releases-of-2026/",
+      "category": "New releases",
+      "art": "new-releases"
+    },
+    {
+      "id": "https://bookriot.com/your-favorite-queer-books-of-2026/",
+      "title": "Your Favorite Queer Books of 2026",
+      "source": "Book Riot",
+      "date": "2026-12-29T11:03:00+00:00",
+      "url": "https://bookriot.com/your-favorite-queer-books-of-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/the-current-realities-of-prison-censorship/",
+      "title": "The Current Realities of Prison Censorship",
+      "source": "Book Riot",
+      "date": "2026-12-29T11:01:00+00:00",
+      "url": "https://bookriot.com/the-current-realities-of-prison-censorship/",
+      "category": "Publishing",
+      "art": "publishing"
+    },
+    {
+      "id": "https://bookriot.com/new-sff-short-story-collections/",
+      "title": "9 Must-Read New Sci-Fi and Fantasy Short Story Collections",
+      "source": "Book Riot",
+      "date": "2026-12-29T11:00:00+00:00",
+      "url": "https://bookriot.com/new-sff-short-story-collections/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/a-little-nudge/",
+      "title": "📚 A little nudge",
+      "source": "Book Riot",
+      "date": "2026-12-29T10:30:00+00:00",
+      "url": "https://bookriot.com/a-little-nudge/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/sara-raasch-romance-recommendations/",
+      "title": "Sara Raasch Recommends Mythology and Superhero Romances",
+      "source": "Book Riot",
+      "date": "2026-12-29T10:00:00+00:00",
+      "url": "https://bookriot.com/sara-raasch-romance-recommendations/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/libro-fm-2027-reading-challenge/",
+      "title": "Expand your Horizons with Libro.fm’s 2027 Reading Challenge",
+      "source": "Book Riot",
+      "date": "2026-12-29T10:00:00+00:00",
+      "url": "https://bookriot.com/libro-fm-2027-reading-challenge/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/pachinko-guided-read-along/",
+      "title": "Join our PACHINKO Guided Read-Along",
+      "source": "Book Riot",
+      "date": "2026-12-29T10:00:00+00:00",
+      "url": "https://bookriot.com/pachinko-guided-read-along/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/29/the-phantom-mind-by-baland-jalal-review-the-science-of-nightmares",
+      "title": "The Phantom Mind by Baland Jalal review – the science of nightmares",
+      "source": "Guardian Books",
+      "date": "2026-12-29T09:00:44+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/29/the-phantom-mind-by-baland-jalal-review-the-science-of-nightmares",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/29/compensation-by-augustine-cerf-review-a-savagely-funny-debut-about-surrogacy",
+      "title": "Compensation by Augustine Cerf review – a savagely funny debut about surrogacy",
+      "source": "Guardian Books",
+      "date": "2026-12-29T07:00:42+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/29/compensation-by-augustine-cerf-review-a-savagely-funny-debut-about-surrogacy",
+      "category": "New releases",
+      "art": "new-releases"
+    },
+    {
+      "id": "https://bookriot.com/libbys-most-popular-books-of-2026/",
+      "title": "Libby’s Most Popular Books of 2026",
+      "source": "Book Riot",
+      "date": "2026-12-28T19:16:31+00:00",
+      "url": "https://bookriot.com/libbys-most-popular-books-of-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
     {
       "id": "https://www.npr.org/2026/12/28/nx-s1-6094006/here-i-am-my-full-authentic-self-murray-hill-charts-his-own-course-in-showbiz",
       "title": "'Here I am, my full, authentic self': Murray Hill charts his own course in 'Showbiz!'",
@@ -2623,114 +2731,6 @@
       "source": "Guardian Books",
       "date": "2026-11-26T07:00:48+00:00",
       "url": "https://www.theguardian.com/books/2026/nov/26/honey-by-elizabeth-jenkins-review-a-rediscovered-60s-classic-of-sex-money-and-power",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://theconversation.com/memoir-of-a-troubled-jew-the-ghosts-of-the-holocaust-and-the-nakba-haunt-david-lesers-book-294257",
-      "title": "Memoir of a troubled Jew: the ghosts of the Holocaust and the Nakba haunt David Leser’s book",
-      "source": "The Conversation",
-      "date": "2026-11-25T19:07:55+00:00",
-      "url": "https://theconversation.com/memoir-of-a-troubled-jew-the-ghosts-of-the-holocaust-and-the-nakba-haunt-david-lesers-book-294257",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/nov/25/vaim-hotel-by-jon-fosse-review-not-your-typical-ghost-story",
-      "title": "Vaim Hotel by Jon Fosse review – not your typical ghost story",
-      "source": "Guardian Books",
-      "date": "2026-11-25T09:00:10+00:00",
-      "url": "https://www.theguardian.com/books/2026/nov/25/vaim-hotel-by-jon-fosse-review-not-your-typical-ghost-story",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/nov/25/secrets-by-bob-woodward-with-claire-mcmullen-review-the-worlds-most-famous-reporter-reveals-all",
-      "title": "Secrets by Bob Woodward review – the world’s most famous reporter reveals all",
-      "source": "Guardian Books",
-      "date": "2026-11-25T07:00:08+00:00",
-      "url": "https://www.theguardian.com/books/2026/nov/25/secrets-by-bob-woodward-with-claire-mcmullen-review-the-worlds-most-famous-reporter-reveals-all",
-      "category": "Books & culture",
-      "art": "world-literature"
-    },
-    {
-      "id": "https://theconversation.com/i-diagnose-human-cruelty-australian-and-nz-medical-workers-on-treating-palestinians-in-gaza-293222",
-      "title": "‘I diagnose human cruelty’: Australian and NZ medical workers on treating Palestinians in Gaza",
-      "source": "The Conversation",
-      "date": "2026-11-24T19:10:38+00:00",
-      "url": "https://theconversation.com/i-diagnose-human-cruelty-australian-and-nz-medical-workers-on-treating-palestinians-in-gaza-293222",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/nov/24/from-sovereigns-to-servants-by-alexandra-prokopenko-review-putin-and-his-yes-men",
-      "title": "From Sovereigns to Servants by Alexandra Prokopenko review – Putin and his yes men",
-      "source": "Guardian Books",
-      "date": "2026-11-24T09:00:11+00:00",
-      "url": "https://www.theguardian.com/books/2026/nov/24/from-sovereigns-to-servants-by-alexandra-prokopenko-review-putin-and-his-yes-men",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/nov/24/the-song-of-stork-and-dromedary-by-anjet-daanje-review-dont-miss-this-glorious-epic-inspired-by-emily-bronte",
-      "title": "The Song of Stork and Dromedary by Anjet Daanje review – don’t miss this glorious epic inspired by Emily Brontë",
-      "source": "Guardian Books",
-      "date": "2026-11-24T07:00:09+00:00",
-      "url": "https://www.theguardian.com/books/2026/nov/24/the-song-of-stork-and-dromedary-by-anjet-daanje-review-dont-miss-this-glorious-epic-inspired-by-emily-bronte",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://theconversation.com/cold-comfort-on-copyright-for-australian-creatives-in-new-ai-committee-report-297291",
-      "title": "Cold comfort on copyright for Australian creatives in new AI committee report",
-      "source": "The Conversation",
-      "date": "2026-11-24T06:11:56+00:00",
-      "url": "https://theconversation.com/cold-comfort-on-copyright-for-australian-creatives-in-new-ai-committee-report-297291",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://theconversation.com/guide-to-the-classics-how-andre-gides-the-counterfeiters-subverted-the-traditional-novel-277492",
-      "title": "Guide to the classics: how André Gide’s The Counterfeiters subverted the traditional novel",
-      "source": "The Conversation",
-      "date": "2026-11-23T19:18:33+00:00",
-      "url": "https://theconversation.com/guide-to-the-classics-how-andre-gides-the-counterfeiters-subverted-the-traditional-novel-277492",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/nov/23/bill-wymans-rock-roll-lists-review-greatest-hits-and-biggest-misses",
-      "title": "Bill Wyman’s Rock & Roll Lists review – greatest hits and biggest misses",
-      "source": "Guardian Books",
-      "date": "2026-11-23T09:24:18+00:00",
-      "url": "https://www.theguardian.com/books/2026/nov/23/bill-wymans-rock-roll-lists-review-greatest-hits-and-biggest-misses",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://theconversation.com/how-is-gen-z-changing-what-we-eat-these-writers-found-out-by-asking-over-20-000-young-people-286243",
-      "title": "How is Gen Z changing what we eat? These writers found out by asking over 20,000 young people",
-      "source": "The Conversation",
-      "date": "2026-11-22T18:39:38+00:00",
-      "url": "https://theconversation.com/how-is-gen-z-changing-what-we-eat-these-writers-found-out-by-asking-over-20-000-young-people-286243",
-      "category": "Author news",
-      "art": "authors"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/nov/20/jodi-picoult-reading-ta-nehisi-coates-made-me-rethink-racism",
-      "title": "Jodi Picoult: ‘Reading Ta-Nehisi Coates made me rethink racism’",
-      "source": "Guardian Books",
-      "date": "2026-11-20T10:00:27+00:00",
-      "url": "https://www.theguardian.com/books/2026/nov/20/jodi-picoult-reading-ta-nehisi-coates-made-me-rethink-racism",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/nov/20/green-kingdom-by-ben-dark-review-a-luscious-natural-history-of-plant-life",
-      "title": "Green Kingdom by Ben Dark review – a luscious natural history of plant life",
-      "source": "Guardian Books",
-      "date": "2026-11-20T07:00:26+00:00",
-      "url": "https://www.theguardian.com/books/2026/nov/20/green-kingdom-by-ben-dark-review-a-luscious-natural-history-of-plant-life",
       "category": "Books & culture",
       "art": "literary-news"
     }
