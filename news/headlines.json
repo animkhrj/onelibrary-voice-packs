@@ -1,39 +1,120 @@
 {
   "version": 1,
-  "generated": "2026-12-29T15:01:46.479841+00:00",
+  "generated": "2026-12-30T14:20:54.723901+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-29T15:01:46.479841+00:00"
+      "checked": "2026-12-30T14:20:54.723901+00:00"
     },
     "Guardian Books": {
       "ok": true,
       "count": 27,
-      "checked": "2026-12-29T15:01:46.479841+00:00"
+      "checked": "2026-12-30T14:20:54.723901+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-29T15:01:46.479841+00:00"
+      "checked": "2026-12-30T14:20:54.723901+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-29T15:01:46.479841+00:00"
+      "checked": "2026-12-30T14:20:54.723901+00:00"
     },
     "Global Voices": {
       "ok": true,
-      "count": 2,
-      "checked": "2026-12-29T15:01:46.479841+00:00"
+      "count": 3,
+      "checked": "2026-12-30T14:20:54.723901+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-29T15:01:46.479841+00:00"
+      "checked": "2026-12-30T14:20:54.723901+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://bookriot.com/best-ya-thrillers-2026/",
+      "title": "The Best YA Thrillers To Get Your Heart Racing",
+      "source": "Book Riot",
+      "date": "2026-12-30T11:10:00+00:00",
+      "url": "https://bookriot.com/best-ya-thrillers-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/the-rest-of-the-best-of-the-century-ya-edition/",
+      "title": "The Rest of the Best of the Century: YA Edition",
+      "source": "Book Riot",
+      "date": "2026-12-30T11:02:00+00:00",
+      "url": "https://bookriot.com/the-rest-of-the-best-of-the-century-ya-edition/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/fictionalized-graphic-memoirs-for-teens/",
+      "title": "The Rise of Autobiofictionalgraphy Graphic Novels: A Guest Post by Huda Fahmy",
+      "source": "Book Riot",
+      "date": "2026-12-30T11:00:00+00:00",
+      "url": "https://bookriot.com/fictionalized-graphic-memoirs-for-teens/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/30/nx-s1-6087867/john-powers-year-end-list",
+      "title": "8 things that inspire optimism as we head into 2027",
+      "source": "NPR Books",
+      "date": "2026-12-30T10:00:00+00:00",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6087867/john-powers-year-end-list",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/30/deaths-a-bitch-by-eloise-rodger-review-a-deal-with-death-drives-a-darkly-fun-debut",
+      "title": "Death’s a Bitch by Eloise Rodger review – a deal with Death drives a darkly fun debut",
+      "source": "Guardian Books",
+      "date": "2026-12-30T09:00:17+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/30/deaths-a-bitch-by-eloise-rodger-review-a-deal-with-death-drives-a-darkly-fun-debut",
+      "category": "New releases",
+      "art": "new-releases"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/30/the-last-best-place-on-the-internet-by-richard-cooke-review-how-wikipedia-conquered-the-world",
+      "title": "The Last Best Place on the Internet by Richard Cooke review – how Wikipedia conquered the world",
+      "source": "Guardian Books",
+      "date": "2026-12-30T07:00:14+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/30/the-last-best-place-on-the-internet-by-richard-cooke-review-how-wikipedia-conquered-the-world",
+      "category": "Books & culture",
+      "art": "world-literature"
+    },
+    {
+      "id": "https://globalvoices.org/2026/12/29/how-romance-author-kit-rocha-turned-a-fandom-into-a-force-for-change/",
+      "title": "How romance author Kit Rocha turned a fandom into a force for change",
+      "source": "Global Voices",
+      "date": "2026-12-29T20:21:35+00:00",
+      "url": "https://globalvoices.org/2026/12/29/how-romance-author-kit-rocha-turned-a-fandom-into-a-force-for-change/",
+      "category": "Author news",
+      "art": "authors"
+    },
+    {
+      "id": "https://theconversation.com/what-will-you-read-on-the-beach-this-summer-6-expert-readers-share-their-book-piles-297821",
+      "title": "What will you read on the beach this summer? 6 expert readers share their book piles",
+      "source": "The Conversation",
+      "date": "2026-12-29T18:38:29+00:00",
+      "url": "https://theconversation.com/what-will-you-read-on-the-beach-this-summer-6-expert-readers-share-their-book-piles-297821",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/29/nx-s1-6088005/short-books-novellas",
+      "title": "Short on time? Here are some enticing mini-masterpieces",
+      "source": "NPR Books",
+      "date": "2026-12-29T16:38:33+00:00",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6088005/short-books-novellas",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
     {
       "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-29-2026/",
       "title": "Book Riot’s Deals of the Day for December 29, 2026",
@@ -2652,87 +2733,6 @@
       "url": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
       "category": "Author news",
       "art": "authors"
-    },
-    {
-      "id": "https://theconversation.com/from-petrol-companies-to-biscuit-brands-how-marketers-once-infiltrated-kids-books-295161",
-      "title": "From petrol companies to biscuit brands: how marketers once infiltrated kids’ books",
-      "source": "The Conversation",
-      "date": "2026-12-01T19:15:10+00:00",
-      "url": "https://theconversation.com/from-petrol-companies-to-biscuit-brands-how-marketers-once-infiltrated-kids-books-295161",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/dec/01/what-were-reading-min-jin-lee-benjamin-myers-yiyun-li-and-guardian-readers-on-the-books-they-enjoyed-in-november",
-      "title": "What we’re reading: Min Jin Lee, Benjamin Myers, Yiyun Li and Guardian readers on the books they enjoyed in November",
-      "source": "Guardian Books",
-      "date": "2026-12-01T15:30:46+00:00",
-      "url": "https://www.theguardian.com/books/2026/dec/01/what-were-reading-min-jin-lee-benjamin-myers-yiyun-li-and-guardian-readers-on-the-books-they-enjoyed-in-november",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://theconversation.com/best-books-of-2026-our-expert-readers-share-their-picks-296493",
-      "title": "Best books of 2026: our expert readers share their picks",
-      "source": "The Conversation",
-      "date": "2026-11-30T19:10:00+00:00",
-      "url": "https://theconversation.com/best-books-of-2026-our-expert-readers-share-their-picks-296493",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://theconversation.com/the-strangers-an-animal-consoles-a-grieving-author-in-this-gloriously-odd-mix-of-memoir-and-fiction-294242",
-      "title": "The Strangers: an animal consoles a grieving author in this gloriously odd mix of memoir and fiction",
-      "source": "The Conversation",
-      "date": "2026-11-30T00:13:47+00:00",
-      "url": "https://theconversation.com/the-strangers-an-animal-consoles-a-grieving-author-in-this-gloriously-odd-mix-of-memoir-and-fiction-294242",
-      "category": "Author news",
-      "art": "authors"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/nov/29/are-we-in-the-middle-of-a-crisis-of-relational-intelligence",
-      "title": "Are we in the middle of a crisis of relational intelligence?",
-      "source": "Guardian Books",
-      "date": "2026-11-29T12:00:08+00:00",
-      "url": "https://www.theguardian.com/books/2026/nov/29/are-we-in-the-middle-of-a-crisis-of-relational-intelligence",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/nov/27/the-metaphor-zoo-by-jeremy-butterfield-review-how-animals-influence-our-language",
-      "title": "The Metaphor Zoo by Jeremy Butterfield review – how animals influence our language",
-      "source": "Guardian Books",
-      "date": "2026-11-27T07:00:56+00:00",
-      "url": "https://www.theguardian.com/books/2026/nov/27/the-metaphor-zoo-by-jeremy-butterfield-review-how-animals-influence-our-language",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://theconversation.com/in-the-digital-age-the-abc-is-more-important-than-ever-margaret-simons-new-book-reveals-why-296838",
-      "title": "In the digital age, the ABC is more important than ever. Margaret Simons’ new book reveals why",
-      "source": "The Conversation",
-      "date": "2026-11-27T00:16:26+00:00",
-      "url": "https://theconversation.com/in-the-digital-age-the-abc-is-more-important-than-ever-margaret-simons-new-book-reveals-why-296838",
-      "category": "New releases",
-      "art": "new-releases"
-    },
-    {
-      "id": "https://theconversation.com/friday-essay-what-if-the-imaginative-adventure-of-reading-alternative-histories-286662",
-      "title": "Friday essay: What if …? The imaginative adventure of reading alternative histories",
-      "source": "The Conversation",
-      "date": "2026-11-26T19:15:02+00:00",
-      "url": "https://theconversation.com/friday-essay-what-if-the-imaginative-adventure-of-reading-alternative-histories-286662",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/nov/26/honey-by-elizabeth-jenkins-review-a-rediscovered-60s-classic-of-sex-money-and-power",
-      "title": "Honey by Elizabeth Jenkins review – a rediscovered 60s classic of sex, money and power",
-      "source": "Guardian Books",
-      "date": "2026-11-26T07:00:48+00:00",
-      "url": "https://www.theguardian.com/books/2026/nov/26/honey-by-elizabeth-jenkins-review-a-rediscovered-60s-classic-of-sex-money-and-power",
-      "category": "Books & culture",
-      "art": "literary-news"
     }
   ]
 }
