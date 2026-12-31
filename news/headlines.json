@@ -1,39 +1,93 @@
 {
   "version": 1,
-  "generated": "2026-12-30T14:20:54.723901+00:00",
+  "generated": "2026-12-31T14:33:24.219757+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-30T14:20:54.723901+00:00"
+      "checked": "2026-12-31T14:33:24.219757+00:00"
     },
     "Guardian Books": {
       "ok": true,
-      "count": 27,
-      "checked": "2026-12-30T14:20:54.723901+00:00"
+      "count": 26,
+      "checked": "2026-12-31T14:33:24.219757+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-30T14:20:54.723901+00:00"
+      "checked": "2026-12-31T14:33:24.219757+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-30T14:20:54.723901+00:00"
+      "checked": "2026-12-31T14:33:24.219757+00:00"
     },
     "Global Voices": {
       "ok": true,
       "count": 3,
-      "checked": "2026-12-30T14:20:54.723901+00:00"
+      "checked": "2026-12-31T14:33:24.219757+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-30T14:20:54.723901+00:00"
+      "checked": "2026-12-31T14:33:24.219757+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://www.npr.org/2026/12/31/nx-s1-6044802/kids-books-2026",
+      "title": "12 picture books to keep your kids busy during winter break",
+      "source": "NPR Books",
+      "date": "2026-12-31T12:00:00+00:00",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6044802/kids-books-2026",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/31/what-were-reading-writers-and-readers-on-the-books-they-enjoyed-in-december",
+      "title": "What we’re reading: writers and readers on the books they enjoyed in December",
+      "source": "Guardian Books",
+      "date": "2026-12-31T11:30:48+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/31/what-were-reading-writers-and-readers-on-the-books-they-enjoyed-in-december",
+      "category": "Author news",
+      "art": "authors"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/31/books-to-look-out-for-in-2027-fiction",
+      "title": "Books to look out for in 2027 – fiction",
+      "source": "Guardian Books",
+      "date": "2026-12-31T09:00:47+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/31/books-to-look-out-for-in-2027-fiction",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/31/the-shame-by-makenna-goodman-review-a-profound-portrait-of-a-womans-inner-life",
+      "title": "The Shame by Makenna Goodman review – a profound portrait of a woman’s inner life",
+      "source": "Guardian Books",
+      "date": "2026-12-31T07:00:44+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/31/the-shame-by-makenna-goodman-review-a-profound-portrait-of-a-womans-inner-life",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/book-riots-deals-of-the-day-for-december-30-2026/",
+      "title": "Book Riot’s Deals of the Day for December 30, 2026",
+      "source": "Book Riot",
+      "date": "2026-12-30T17:45:41+00:00",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-december-30-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/30/nx-s1-6073206/in-the-battle-for-top-library-checkouts-its-the-correspondent-vs-everyone-else",
+      "title": "In the battle for top library checkouts, it's 'The Correspondent' vs. everyone else",
+      "source": "NPR Books",
+      "date": "2026-12-30T17:10:12+00:00",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6073206/in-the-battle-for-top-library-checkouts-its-the-correspondent-vs-everyone-else",
+      "category": "Publishing",
+      "art": "publishing"
+    },
     {
       "id": "https://bookriot.com/best-ya-thrillers-2026/",
       "title": "The Best YA Thrillers To Get Your Heart Racing",
@@ -87,6 +141,15 @@
       "url": "https://www.theguardian.com/books/2026/dec/30/the-last-best-place-on-the-internet-by-richard-cooke-review-how-wikipedia-conquered-the-world",
       "category": "Books & culture",
       "art": "world-literature"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/22/nx-s1-6062425/audiobooks-2026",
+      "title": "Listen up: Here are the audiobooks that people spent the most hours with in 2026",
+      "source": "NPR Books",
+      "date": "2026-12-29T21:44:56+00:00",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6062425/audiobooks-2026",
+      "category": "Books & culture",
+      "art": "audiobooks"
     },
     {
       "id": "https://globalvoices.org/2026/12/29/how-romance-author-kit-rocha-turned-a-fandom-into-a-force-for-change/",
@@ -2670,69 +2733,6 @@
       "url": "https://www.npr.org/2026/12/05/nx-s1-6065799/netflix-pride-and-prejudice-review",
       "category": "Books & culture",
       "art": "literary-news"
-    },
-    {
-      "id": "https://theconversation.com/a-sharp-flash-of-light-the-lost-memoir-of-a-hiroshima-survivor-vividly-recalls-the-blast-296512",
-      "title": "‘A sharp flash of light’: the lost memoir of a Hiroshima survivor vividly recalls the blast",
-      "source": "The Conversation",
-      "date": "2026-12-03T22:19:34+00:00",
-      "url": "https://theconversation.com/a-sharp-flash-of-light-the-lost-memoir-of-a-hiroshima-survivor-vividly-recalls-the-blast-296512",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://theconversation.com/friday-essay-literary-feuds-are-often-personal-but-they-are-evidence-of-a-culture-that-takes-literature-seriously-280720",
-      "title": "Friday essay: literary feuds are often personal, but they are evidence of a culture that takes literature seriously",
-      "source": "The Conversation",
-      "date": "2026-12-03T19:14:49+00:00",
-      "url": "https://theconversation.com/friday-essay-literary-feuds-are-often-personal-but-they-are-evidence-of-a-culture-that-takes-literature-seriously-280720",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/dec/03/vigil-by-george-saunders-audiobook-review-darkly-comic-tale-of-an-oil-tycoons-reckoning",
-      "title": "Vigil by George Saunders audiobook review – darkly comic tale of an oil tycoon’s reckoning",
-      "source": "Guardian Books",
-      "date": "2026-12-03T15:00:18+00:00",
-      "url": "https://www.theguardian.com/books/2026/dec/03/vigil-by-george-saunders-audiobook-review-darkly-comic-tale-of-an-oil-tycoons-reckoning",
-      "category": "Books & culture",
-      "art": "audiobooks"
-    },
-    {
-      "id": "https://theconversation.com/calls-to-remove-a-classic-novel-from-the-high-school-curriculum-misconstrue-the-meaning-of-its-violence-298137",
-      "title": "Calls to remove a classic novel from the high school curriculum misconstrue the meaning of its violence",
-      "source": "The Conversation",
-      "date": "2026-12-03T02:38:09+00:00",
-      "url": "https://theconversation.com/calls-to-remove-a-classic-novel-from-the-high-school-curriculum-misconstrue-the-meaning-of-its-violence-298137",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/02/nx-s1-6036583/nprs-books-we-love-romance-and-sci-fi",
-      "title": "NPR's Books We Love: Romance and sci-fi",
-      "source": "NPR Books",
-      "date": "2026-12-02T22:33:04+00:00",
-      "url": "https://www.npr.org/2026/12/02/nx-s1-6036583/nprs-books-we-love-romance-and-sci-fi",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://theconversation.com/how-ancient-sanskrit-poem-the-ramaya-a-became-a-religious-and-political-epic-297518",
-      "title": "How ancient Sanskrit poem the Rāmāyaṇa became a religious and political epic",
-      "source": "The Conversation",
-      "date": "2026-12-02T18:54:21+00:00",
-      "url": "https://theconversation.com/how-ancient-sanskrit-poem-the-ramaya-a-became-a-religious-and-political-epic-297518",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
-      "title": "'The Havana Syndrome' authors detail mysterious attacks on U.S. diplomats and spies",
-      "source": "NPR Books",
-      "date": "2026-12-02T17:16:12+00:00",
-      "url": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
-      "category": "Author news",
-      "art": "authors"
     }
   ]
 }
