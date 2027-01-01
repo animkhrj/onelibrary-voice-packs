@@ -1,39 +1,102 @@
 {
   "version": 1,
-  "generated": "2026-12-31T14:33:24.219757+00:00",
+  "generated": "2027-01-01T14:58:16.098230+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-31T14:33:24.219757+00:00"
+      "checked": "2027-01-01T14:58:16.098230+00:00"
     },
     "Guardian Books": {
       "ok": true,
-      "count": 26,
-      "checked": "2026-12-31T14:33:24.219757+00:00"
+      "count": 24,
+      "checked": "2027-01-01T14:58:16.098230+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-31T14:33:24.219757+00:00"
+      "checked": "2027-01-01T14:58:16.098230+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2026-12-31T14:33:24.219757+00:00"
+      "checked": "2027-01-01T14:58:16.098230+00:00"
     },
     "Global Voices": {
       "ok": true,
-      "count": 3,
-      "checked": "2026-12-31T14:33:24.219757+00:00"
+      "count": 4,
+      "checked": "2027-01-01T14:58:16.098230+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2026-12-31T14:33:24.219757+00:00"
+      "checked": "2027-01-01T14:58:16.098230+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://www.theguardian.com/books/2027/jan/01/the-best-recent-poetry-review-roundup",
+      "title": "The best recent poetry – review roundup",
+      "source": "Guardian Books",
+      "date": "2027-01-01T12:00:18+00:00",
+      "url": "https://www.theguardian.com/books/2027/jan/01/the-best-recent-poetry-review-roundup",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.npr.org/2027/01/01/nx-s1-6095403/joy-of-cooking-irma-rombauer-jose-andres",
+      "title": "'The Joy of Cooking' enters the public domain — with banter and Prohibition-era cocktails",
+      "source": "NPR Books",
+      "date": "2027-01-01T12:00:00+00:00",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6095403/joy-of-cooking-irma-rombauer-jose-andres",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2027/jan/01/alice-winn-bridget-joness-diary-is-still-one-of-the-funniest-books-ive-ever-read",
+      "title": "Alice Winn: ‘Bridget Jones’s Diary is still one of the funniest books I’ve ever read’",
+      "source": "Guardian Books",
+      "date": "2027-01-01T10:00:16+00:00",
+      "url": "https://www.theguardian.com/books/2027/jan/01/alice-winn-bridget-joness-diary-is-still-one-of-the-funniest-books-ive-ever-read",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/culture/2027/jan/01/books-to-look-out-for-in-2027-nonfiction",
+      "title": "Books to look out for in 2027 – nonfiction",
+      "source": "Guardian Books",
+      "date": "2027-01-01T09:00:14+00:00",
+      "url": "https://www.theguardian.com/culture/2027/jan/01/books-to-look-out-for-in-2027-nonfiction",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2027/jan/01/fleeting-encounters-on-london-buses-by-michele-roberts-review-a-brilliant-portrait-of-connection",
+      "title": "Fleeting: Encounters on London Buses by Michèle Roberts review – a brilliant portrait of connection",
+      "source": "Guardian Books",
+      "date": "2027-01-01T07:00:12+00:00",
+      "url": "https://www.theguardian.com/books/2027/jan/01/fleeting-encounters-on-london-buses-by-michele-roberts-review-a-brilliant-portrait-of-connection",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature/",
+      "title": "Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature",
+      "source": "Global Voices",
+      "date": "2026-12-31T20:36:11+00:00",
+      "url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/2026/dec/31/how-to-be-hopeful-by-caitlin-moran-audiobook-review-advice-for-a-sunnier-outlook",
+      "title": "How to Be Hopeful by Caitlin Moran audiobook review – advice for a sunnier outlook",
+      "source": "Guardian Books",
+      "date": "2026-12-31T15:00:53+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/31/how-to-be-hopeful-by-caitlin-moran-audiobook-review-advice-for-a-sunnier-outlook",
+      "category": "Books & culture",
+      "art": "audiobooks"
+    },
     {
       "id": "https://www.npr.org/2026/12/31/nx-s1-6044802/kids-books-2026",
       "title": "12 picture books to keep your kids busy during winter break",
@@ -2668,69 +2731,6 @@
       "source": "Guardian Books",
       "date": "2026-12-08T07:00:52+00:00",
       "url": "https://www.theguardian.com/books/2026/dec/08/arendal-by-karl-ove-knausgard-review-a-tantalising-addition-to-the-morning-star-series",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/07/nx-s1-6036134/nprs-books-we-love-thrillers-and-historical-fiction",
-      "title": "NPR's Books We Love: Thrillers and historical fiction",
-      "source": "NPR Books",
-      "date": "2026-12-07T22:01:05+00:00",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6036134/nprs-books-we-love-thrillers-and-historical-fiction",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://theconversation.com/evan-gershkovichs-memoir-condemns-laughs-and-humanises-life-in-putins-prisons-295746",
-      "title": "Evan Gershkovich’s memoir condemns, laughs and humanises life in Putin’s prisons",
-      "source": "The Conversation",
-      "date": "2026-12-07T19:11:51+00:00",
-      "url": "https://theconversation.com/evan-gershkovichs-memoir-condemns-laughs-and-humanises-life-in-putins-prisons-295746",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/dec/07/high-tide-by-livia-franchini-review-a-90s-art-scene-noir-that-pays-tribute-to-literary-titans",
-      "title": "High Tide by Livia Franchini review – a 90s art-scene noir that pays tribute to literary titans",
-      "source": "Guardian Books",
-      "date": "2026-12-07T09:00:19+00:00",
-      "url": "https://www.theguardian.com/books/2026/dec/07/high-tide-by-livia-franchini-review-a-90s-art-scene-noir-that-pays-tribute-to-literary-titans",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear",
-      "title": "Magnifica Humanitas by Pope Leo review – an urgent message on AI that everyone should hear",
-      "source": "Guardian Books",
-      "date": "2026-12-07T07:00:18+00:00",
-      "url": "https://www.theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/06/nx-s1-6061955/npr-staffers-share-their-favorite-fiction-reads-of-2026",
-      "title": "NPR staffers share their favorite fiction reads of 2026",
-      "source": "NPR Books",
-      "date": "2026-12-06T13:35:55+00:00",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6061955/npr-staffers-share-their-favorite-fiction-reads-of-2026",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/05/nx-s1-6057177/npr-staff-recommend-standout-fantasy-reads-from-this-years-books-we-love",
-      "title": "NPR staff recommend standout fantasy reads from this year's Books We Love",
-      "source": "NPR Books",
-      "date": "2026-12-05T12:39:44+00:00",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6057177/npr-staff-recommend-standout-fantasy-reads-from-this-years-books-we-love",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/05/nx-s1-6065799/netflix-pride-and-prejudice-review",
-      "title": "It's not easy being Mr. Darcy",
-      "source": "NPR Books",
-      "date": "2026-12-05T12:00:00+00:00",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6065799/netflix-pride-and-prejudice-review",
       "category": "Books & culture",
       "art": "literary-news"
     }
