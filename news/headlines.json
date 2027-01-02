@@ -1,39 +1,75 @@
 {
   "version": 1,
-  "generated": "2027-01-01T14:58:16.098230+00:00",
+  "generated": "2027-01-02T13:45:15.571968+00:00",
   "sources": {
     "Book Riot": {
       "ok": true,
       "count": 10,
-      "checked": "2027-01-01T14:58:16.098230+00:00"
+      "checked": "2027-01-02T13:45:15.571968+00:00"
     },
     "Guardian Books": {
       "ok": true,
-      "count": 24,
-      "checked": "2027-01-01T14:58:16.098230+00:00"
+      "count": 26,
+      "checked": "2027-01-02T13:45:15.571968+00:00"
     },
     "NPR Books": {
       "ok": true,
       "count": 10,
-      "checked": "2027-01-01T14:58:16.098230+00:00"
+      "checked": "2027-01-02T13:45:15.571968+00:00"
     },
     "Literary Hub": {
       "ok": true,
       "count": 10,
-      "checked": "2027-01-01T14:58:16.098230+00:00"
+      "checked": "2027-01-02T13:45:15.571968+00:00"
     },
     "Global Voices": {
       "ok": true,
       "count": 4,
-      "checked": "2027-01-01T14:58:16.098230+00:00"
+      "checked": "2027-01-02T13:45:15.571968+00:00"
     },
     "The Conversation": {
       "ok": true,
       "count": 25,
-      "checked": "2027-01-01T14:58:16.098230+00:00"
+      "checked": "2027-01-02T13:45:15.571968+00:00"
     }
   },
   "items": [
+    {
+      "id": "https://bookriot.com/book-riots-deals-of-the-day-for-january-2-2027/",
+      "title": "Book Riot’s Deals of the Day for January 2, 2027",
+      "source": "Book Riot",
+      "date": "2027-01-02T13:30:00+00:00",
+      "url": "https://bookriot.com/book-riots-deals-of-the-day-for-january-2-2027/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://bookriot.com/lgbtq-books-2026/",
+      "title": "1,200+ LGBTQ Books That Came Out in 2026",
+      "source": "Book Riot",
+      "date": "2027-01-02T11:05:00+00:00",
+      "url": "https://bookriot.com/lgbtq-books-2026/",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/books/ng-interactive/2027/jan/02/the-books-to-look-out-for-in-2027",
+      "title": "The books to look out for in 2027",
+      "source": "Guardian Books",
+      "date": "2027-01-02T09:00:45+00:00",
+      "url": "https://www.theguardian.com/books/ng-interactive/2027/jan/02/the-books-to-look-out-for-in-2027",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
+    {
+      "id": "https://www.theguardian.com/culture/2027/jan/02/books-to-look-out-for-in-2027-debuts",
+      "title": "Books to look out for in 2027 – debuts",
+      "source": "Guardian Books",
+      "date": "2027-01-02T09:00:44+00:00",
+      "url": "https://www.theguardian.com/culture/2027/jan/02/books-to-look-out-for-in-2027-debuts",
+      "category": "Books & culture",
+      "art": "literary-news"
+    },
     {
       "id": "https://www.theguardian.com/books/2027/jan/01/the-best-recent-poetry-review-roundup",
       "title": "The best recent poetry – review roundup",
@@ -2695,42 +2731,6 @@
       "source": "The Conversation",
       "date": "2026-12-09T01:07:26+00:00",
       "url": "https://theconversation.com/why-are-pauline-hansons-advisers-called-svengalis-the-answer-lies-in-an-antisemitic-novel-from-1894-298494",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://theconversation.com/kyle-maclachlan-was-always-drawn-to-disturbing-worlds-like-his-kindred-spirit-david-lynch-295755",
-      "title": "Kyle MacLachlan was always drawn to disturbing worlds – like his ‘kindred spirit’ David Lynch",
-      "source": "The Conversation",
-      "date": "2026-12-08T19:09:07+00:00",
-      "url": "https://theconversation.com/kyle-maclachlan-was-always-drawn-to-disturbing-worlds-like-his-kindred-spirit-david-lynch-295755",
-      "category": "Books & culture",
-      "art": "world-literature"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/08/nx-s1-6047660/best-author-book-debuts-2026",
-      "title": "Looking for new authors? Check out this collection of 2026 debuts",
-      "source": "NPR Books",
-      "date": "2026-12-08T13:31:18+00:00",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6047660/best-author-book-debuts-2026",
-      "category": "New releases",
-      "art": "new-releases"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/dec/08/in-romes-long-shadow-by-jamie-gianoutsos-review-the-surprising-afterlife-of-an-empire",
-      "title": "In Rome’s Long Shadow by Jamie Gianoutsos review – the surprising afterlife of an empire",
-      "source": "Guardian Books",
-      "date": "2026-12-08T09:00:55+00:00",
-      "url": "https://www.theguardian.com/books/2026/dec/08/in-romes-long-shadow-by-jamie-gianoutsos-review-the-surprising-afterlife-of-an-empire",
-      "category": "Books & culture",
-      "art": "literary-news"
-    },
-    {
-      "id": "https://www.theguardian.com/books/2026/dec/08/arendal-by-karl-ove-knausgard-review-a-tantalising-addition-to-the-morning-star-series",
-      "title": "Arendal by Karl Ove Knausgård review – a tantalising addition to the Morning Star series",
-      "source": "Guardian Books",
-      "date": "2026-12-08T07:00:52+00:00",
-      "url": "https://www.theguardian.com/books/2026/dec/08/arendal-by-karl-ove-knausgard-review-a-tantalising-addition-to-the-morning-star-series",
       "category": "Books & culture",
       "art": "literary-news"
     }
